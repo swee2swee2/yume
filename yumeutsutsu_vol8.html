@@ -1,0 +1,584 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f3e8">
+  <title>夢うつつ茶屋 八の巻 ～種明かしの夜～</title>
+  <link rel="stylesheet" href="reader.css" id="page-style">
+  <script data-runtime="reader.js">
+    (() => {
+      const runtime = document.currentScript.dataset.runtime;
+      const preference = "yumeutsutsu.asset-revision";
+      const url = new URL(location.href);
+      let revision = url.searchParams.get("assets");
+      try {
+        revision ??= sessionStorage.getItem(preference);
+      } catch {}
+      const resource = (path) => /^\d{13}$/.test(revision) ? path + "?v=" + revision : path;
+      const style = document.getElementById("page-style");
+      style.href = resource(style.getAttribute("href"));
+
+      document.addEventListener("DOMContentLoaded", () => {
+        const refresh = document.querySelector(".refresh-assets");
+        refresh.hidden = false;
+        refresh.addEventListener("click", () => {
+          const version = String(Date.now());
+          try {
+            sessionStorage.setItem(preference, version);
+          } catch {}
+          url.hash = location.hash;
+          url.searchParams.set("assets", version);
+          location.replace(url.href);
+        });
+
+        const script = document.createElement("script");
+        script.src = resource(runtime);
+        document.head.append(script);
+      }, { once: true });
+    })();
+  </script>
+</head>
+<body>
+<a class="skip-link" href="#chapter-1">本文へ移動</a>
+<header class="reader-header">
+  <div class="header-inner">
+    <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true">夢</span><span>夢うつつ茶屋</span></a>
+    <div class="header-nav">
+      <a class="library-link" href="index.html#library"><span class="library-icon" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span>巻の一覧</span></a>
+      <details class="quick-toc"><summary>章目次</summary><nav class="quick-nav" aria-label="章目次">
+<a href="#chapter-1"><small>第一話</small><span>種はどこだ</span></a>
+<a href="#chapter-2"><small>第二話</small><span>山師三人</span></a>
+<a href="#chapter-3"><small>第三話</small><span>竹の灯</span></a>
+<a href="#chapter-4"><small>終章</small><span>明かさぬ種</span></a>
+      </nav></details>
+
+      <details class="reader-options" hidden>
+        <summary>読書設定</summary>
+        <div class="reader-options-panel">
+          <fieldset>
+            <legend>文字の向き</legend>
+            <div class="writing-options">
+              <label><input type="radio" name="writing" value="vertical" checked><span>縦書き</span></label>
+              <label><input type="radio" name="writing" value="horizontal"><span>横書き</span></label>
+            </div>
+          </fieldset>
+          <button type="button" class="refresh-assets" hidden>JS・CSSを再読み込み</button>
+        </div>
+      </details>
+    </div>
+  </div>
+</header>
+<main>
+  <div class="volume-intro" id="volume"><div class="volume-layout">
+    <div class="volume-copy"><p class="volume-label">八の巻</p><h1>種明かしの夜</h1>
+    <p class="volume-guests"><ruby>平賀源内<rp>（</rp><rt>ひらがげんない</rt><rp>）</rp></ruby>・トーマス・エジソン・ハリー・フーディーニ</p>
+    <p class="volume-counts"><span>本文 10,066字</span><span>注釈 2,586字</span></p>
+    <a class="read-start" href="#chapter-1"><span class="book-icon" aria-hidden="true"></span>読みはじめる</a></div>
+    <figure class="volume-plate"><img width="1280" height="720" src="assets/art/vol-8-01.jpg" alt="八の巻 扉　炉ばたでひとり、入口のほうを見るばく" fetchpriority="high"></figure>
+  </div></div>
+  <div class="reading-layout">
+    <aside class="chapter-rail"><h2>この巻の目次</h2><nav class="rail-nav" aria-label="この巻の目次">
+<a href="#chapter-1"><small>第一話</small><span>種はどこだ</span></a>
+<a href="#chapter-2"><small>第二話</small><span>山師三人</span></a>
+<a href="#chapter-3"><small>第三話</small><span>竹の灯</span></a>
+<a href="#chapter-4"><small>終章</small><span>明かさぬ種</span></a>
+    </nav></aside>
+    <article aria-label="八の巻　種明かしの夜">
+<section class="chapter" aria-labelledby="heading-1">
+<h2 id="heading-1"><span class="part">第一話</span>　<span class="chapter-title">種はどこだ</span></h2>
+<p class="strip-help">右から左へ。横スクロールか ← → キーで読み進めます。</p>
+<div class="reading-strip prose-strip" id="chapter-1" role="region" aria-labelledby="heading-1" tabindex="0">
+<div class="prose vertical-flow">
+<p class="prose-title" aria-hidden="true">八の巻</p>
+<p class="prose-title" aria-hidden="true">第一話　種はどこだ</p>
+<p class="scene">一</p>
+<p>棚の品は七つになっていた。</p>
+<p>ばくは炉に炭をひとつ足した。火箸で灰をならし、鉄瓶をかけた鉤の位置を、少しだけずらす。それから碗をひとつずつ手に取って、布でふいた。ふき終えた碗は炉ばたに伏せて並べていく。客の来ない晩も、することは同じだった。</p>
+<p>碗を並べ終えると、壁の棚の前に立った。</p>
+<p>左から順に数える。赤い落ち葉。たたんだ手ぬぐい。伏せたままの、細長い紙の切れ端。竹の茶杓。赤いチョークのかけら。小さな札。短い鉛筆。</p>
+<p class="dialogue">「七つだねぇ」</p>
+<p>ばくはのれんのほうを見た。藍色の布はまっすぐに垂れたまま、揺れもしない。鉄瓶の湯はまだ、ちいさく鳴りはじめたばかりだった。</p>
+<p>ばくはさっきから、ずっとここにいた。炭を足すあいだも、碗をふくあいだも、茶屋の中には、ばくのほかに、だれもいなかった。来ないうちは、来ないままでいい。待つのは、きらいじゃなかった。</p>
+<p>ばくは急須にふたをした。</p>
+<p class="scene">二</p>
+<p>そのとき、のれんの裾がふくらんだ。</p>
+<p>ふつう、のれんは人の顔の高さで割れる。けれど、いま揺れたのは、ずっと低いところだった。床に近い裾が内側へ押されて、そこからまず手が出てきた。</p>
+<p>ひとりの男が這うようにして入ってきた。</p>
+<p>男は四つんばいのまま、しばらくじっとしていた。それからそろそろと立ちあがろうとして、途中で止まった。頭の上を、手でさぐる。何にも当たらない。男はきまり悪そうに咳ばらいをして、背をのばした。</p>
+<p>着たきりらしい、くたびれた小袖。のびた<ruby>月代<rp>（</rp><rt>さかやき</rt><rp>）</rp></ruby>に、無精ひげ。男は炉の火をまぶしそうに手でさえぎった。長いこと暗いところにいた人の目だった。</p>
+<p>男は鼻をうごめかした。</p>
+<p class="dialogue">「……茶のにおいじゃ」</p>
+<p class="dialogue">「いらっしゃい」</p>
+<p>ばくが言うと、男は目をむいた。</p>
+<p class="scene">三</p>
+<p>男がまともに口をきいたのは、それからだいぶたってからだった。</p>
+<p>その前に男は、ばくをすみずみまで調べた。炉ばたに座らせ、前足を取って、指を一本ずつ数える。長い鼻をつまんで、根もとから先まで指で寸法をとる。口を開けさせて、歯をのぞく。</p>
+<p class="dialogue">「お客さんに歯を見られるのは、はじめてだねぇ」</p>
+<p class="dialogue">「黙っておれ。いま奥歯を見ておる」</p>
+<p>男は、ばくの口から手を放すと、腕を組んだ。</p>
+<p class="dialogue">「指は前に四本、うしろに三本。鼻は象に似て短く、歯は草を食むものの歯じゃ。……じゃが、物を言う獣など、本草のどの書にも載っておらぬ」</p>
+<p>男はしばらく、ばくの顔をにらんでいた。それからふっと肩の力を抜いた。</p>
+<p class="dialogue">「夢か。……夢なら、写しておかねば損じゃ」</p>
+<p>男は炉の火箸を取ると、灰の上に、ばくの姿を描きはじめた。鼻の線を引いては首をかしげ、消して、また引く。</p>
+<p>そのうち男は火箸を置いて、ばくの背に顔を寄せた。毛に鼻を押しあてて、深く息を吸う。もう一度吸って、眉を寄せた。</p>
+<p class="dialogue">「妙な獣じゃ。けもののにおいが、まるでせぬ」</p>
+<p class="dialogue">「そうかねぇ」</p>
+<p class="dialogue">「墨と、古い紙のにおいがする。蔵の書物のような」</p>
+<p class="dialogue">「お茶のにおいだと思うけどねぇ」</p>
+<p>ばくは笑って、前足で自分の胸の毛をなでた。男は「ふむ」と言ったきり、また灰の絵にもどった。</p>
+<p class="scene">四</p>
+<p>そのとき、奥の戸棚がかたりと鳴った。</p>
+<p>壁ぎわの、引き戸のついた低い戸棚である。茶の壺や古い茶筅をしまってあるだけで、人なら膝をかかえても入れそうにない。その引き戸が、内側からもう一度かたりと鳴った。</p>
+<p>男とばくは、顔を見合わせた。</p>
+<p>引き戸が少しずつすべった。すきまからまず指先が出た。それから手首、それから肩。小柄な男が、折りたたんでいた体を一つずつほどくようにして、戸棚から出てきた。</p>
+<p>黒い夜会服にほこりひとつ付いていない。白髪まじりの巻き毛が火の明かりに光った。両手には、縁の欠けた土色の碗を、割らないように大事そうに持っている。戸棚の手前にしまってあった碗だった。</p>
+<figure class="illust-img"><img width="1280" height="720" src="assets/art/vol-8-02.jpg" alt="低い戸棚から碗を持って出てくるフーディーニ" loading="lazy" decoding="async"><figcaption aria-hidden="true">低い戸棚から碗を持って出てくるフーディーニ</figcaption></figure>
+<p>夜会服の男は碗をばくにさしだして、言った。</p>
+<p class="dialogue">「錠もない戸棚に閉じこめるとは、ばかにしている」</p>
+<p>だれも、閉じこめてはいなかった。ばくは碗を受けとって、戸棚の手前にもどした。</p>
+<p>月代の男が口を半びらきにしていた。</p>
+<p class="dialogue">「……おぬし、いま、何と申した」</p>
+<p class="dialogue">「錠もない戸棚に、と」</p>
+<p class="dialogue">「それよ。南蛮の御仁であろう。それが、なんでわしにするする分かる」</p>
+<p>月代の男は自分の耳をつまんだ。</p>
+<p class="dialogue">「わしは長崎まで行って、<ruby>阿蘭陀<rp>（</rp><rt>オランダ</rt><rp>）</rp></ruby>の言葉をとうとうものにできなんだ。それが、このしゃべり方は何じゃ。……夢でなければ、長崎で払った金を返してもらいたいわい」<sup><a class="note-ref" id="ref-v8c1n1" href="#v8c1n1" aria-label="注釈 一　阿蘭陀の言葉">一</a></sup></p>
+<p>夜会服の男はその言葉を聞いていなかった。ばくを見ていたのである。</p>
+<p class="dialogue">「いましゃべったのは、その動物ですか」</p>
+<p class="dialogue">「そうだねぇ。いらっしゃい」</p>
+<p>夜会服の男の目が、すっと細くなった。</p>
+<p>ばくは、生まれてはじめて、鼻を引っぱられていた。</p>
+<p>男は、ばくの鼻の先をつまんで、ぐいと引き、放して、また引いた。それから背中にまわって、毛のあいだに糸がないか、指でさぐる。床に這いつくばって、炉の下に人が隠れられそうなすきまをのぞく。障子の陰をのぞく。出てきたばかりの戸棚の中を、もう一度のぞく。</p>
+<p class="dialogue">「腹話術だ。どこかに相棒がいる」</p>
+<p>男はくるりと振り向いて、月代の男を指さした。</p>
+<p class="dialogue">「あなたですね」</p>
+<p class="dialogue">「たわけ。わしは本草家じゃ。腹で物は言わん」</p>
+<p>月代の男が真っ赤になって怒鳴った。夜会服の男は怒鳴り声には目もくれず、月代の男の喉のあたりをじっと見て、それからあっさり首を横にふった。</p>
+<p>何も、出てこなかった。</p>
+<p class="dialogue">「種が見つからないなら、夢だ。夢なら、種は、わたしの頭の中にある」</p>
+<p>夜会服の男は炉ばたに腰をおろした。座るとき、少し片足をかばった。</p>
+<p class="dialogue">「足を、どうかしたのかねぇ」</p>
+<p class="dialogue">「舞台で、少しやりました」</p>
+<p>男は、それだけ言った。目は、急須を持つばくの前足から離れなかった。</p>
+<p class="dialogue">「……だが、手品師は、手を見るものです」</p>
+<p class="scene">五</p>
+<p class="dialogue">「相棒は、どこだ！」</p>
+<p>男がふいに、腹の底から声を張りあげた。舞台で何千もの客にとどかせてきた声だった。梁がふるえ、鉄瓶のふたがかたりと鳴った。</p>
+<p>すると炉の向こうの暗がりで、だれかが咳をした。</p>
+<p>三人は、そろってそちらを見た。</p>
+<p>炉の明かりがとどかない柱の陰に、白髪の老人が座っていた。太い眉。薬品のしみが残る、ゆったりした灰色の上着。老人は柱に背をあずけて、うたた寝をしていたらしい。いま目をしばたたいて、こちらを見ていた。</p>
+<p>いつからいたのか、だれも知らなかった。</p>
+<p class="dialogue">「いつ来たのかねぇ」</p>
+<p>ばくが、首をかしげた。</p>
+<p class="dialogue">「ぼく、ずっとここにいたのにねぇ」</p>
+<p>老人は、ばくを見た。しばらく見ていた。それから、のそのそと炉をまわってきて、ばくの胸に、片耳をぴたりと当てた。</p>
+<p class="dialogue">「中に、蓄音機が仕込んであるのか」</p>
+<p class="dialogue">「ぼくは、ぼくだねぇ」</p>
+<p>老人は耳を当てたまま、眉を上げた。</p>
+<p class="dialogue">「声を出すのは、どこだ」</p>
+<p class="dialogue">「口だねぇ」</p>
+<p class="dialogue">「何を食う」</p>
+<p class="dialogue">「お客さんが来たら、いっしょにお茶を飲むねぇ。……お客さんも、一杯どうかねぇ」</p>
+<p>老人は、ばくの胸から耳を離した。</p>
+<p class="dialogue">「蓄音機は、返事をしない」</p>
+<p>老人はしばらく考えて、ひとりでうなずいた。</p>
+<p class="dialogue">「……ふむ。夢か」</p>
+<p class="scene">六</p>
+<p>夜会服の男は動けなくなっていた。</p>
+<p>男は老人の顔を、穴があくほど見つめていた。</p>
+<p class="dialogue">「……ミスター・エジソン」<sup><a class="note-ref" id="ref-v8c1n2" href="#v8c1n2" aria-label="注釈 二　トーマス・エジソン">二</a></sup></p>
+<p>老人が、耳に手を当てた。</p>
+<p class="dialogue">「ミスター・エジソン、ですね。トーマス・エジソン」</p>
+<p class="dialogue">「そうだが」</p>
+<p>夜会服の男は膝をすべらせるようにして、老人の前へ進んだ。</p>
+<p class="dialogue">「わたしは子どものころ、ミルウォーキーで新聞を売っていました。靴もみがきました。そのころ、あなたの話を読んだんです。汽車の中で新聞を売っていた少年が、汽車の中で、自分の新聞を刷った。わたしも、いつか、と思いました」</p>
+<p>男の声は少しふるえていた。</p>
+<p class="dialogue">「あなたの会社の機械に、わたしの声を吹きこんだことがあります」<sup><a class="note-ref" id="ref-v8c1n3" href="#v8c1n3" aria-label="注釈 三　フーディーニの声">三</a></sup></p>
+<p>老人は耳に手を当てたまま、顔をしかめた。</p>
+<p class="dialogue">「すまんが、もう少し大きな声で」</p>
+<p>夜会服の男は、ひと息吸った。それから背すじをのばし、両手をひろげて、舞台の声で言いはじめた。</p>
+<p class="dialogue">「紳士淑女の皆さま。これよりご覧に入れますのは……」</p>
+<p>水を満たしたガラスの箱に、足を枷で留められ、逆さに吊るされて沈む。どれほどのあいだ息を止めていられるか。万一のときは、助手が斧で箱を割る。男は蓄音機に吹きこんだとおりの口上を、ひとこともまちがえずに、まるごと言ってみせた。</p>
+<p>言い終わると、茶屋の中がしんとした。</p>
+<p>老人が、笑った。</p>
+<p class="dialogue">「よく聞こえる。蓄音機は、いらんな」</p>
+<p>老人は両手をのばして、夜会服の男の手を握った。男の目が、うるんだ。</p>
+<figure class="illust-img"><img width="1280" height="720" src="assets/art/vol-8-03.jpg" alt="目をうるませてエジソンの手を握るフーディーニ" loading="lazy" decoding="async"><figcaption aria-hidden="true">目をうるませてエジソンの手を握るフーディーニ</figcaption></figure>
+<p class="dialogue">「わたしも、君を知っているよ。新聞で、何度も読んだ。手錠でも、牢でも、何からでも抜けてしまう男。……フーディーニ君」<sup><a class="note-ref" id="ref-v8c1n4" href="#v8c1n4" aria-label="注釈 四　ハリー・フーディーニ">四</a></sup></p>
+<p>老人は手を握ったまま、しばらく、フーディーニの顔を見つめていた。何か言いかけて、口をひらき、そのまま、閉じた。</p>
+<p class="dialogue">「……夢だな」</p>
+<p>老人は小さくつぶやいて、手を放した。</p>
+<p class="scene">七</p>
+<p class="dialogue">「これ、わしを置いて盛りあがるでない」</p>
+<p>月代の男が二人のあいだに割って入った。</p>
+<p class="dialogue">「だいたいわしが一番乗りじゃったはずじゃ」</p>
+<p class="dialogue">「わたしは、ずっと前からここにいた気がする」</p>
+<p>エジソンが言った。</p>
+<p class="dialogue">「そうだねぇ」</p>
+<p>ばくはどちらにも、そう言った。</p>
+<p>月代の男は、ふん、と鼻を鳴らして、居ずまいを正した。</p>
+<p class="dialogue">「名乗りがまだであったな。讃岐の生まれ、平賀源内。本草家じゃ」<sup><a class="note-ref" id="ref-v8c1n5" href="#v8c1n5" aria-label="注釈 五　平賀源内">五</a></sup></p>
+<p>ばくが、前足の指を一本折った。</p>
+<p class="dialogue">「それから、戯作者。浄瑠璃も書く。絵も描く。山も掘る。焼き物も焼かせた。燃えぬ布もこしらえた。それから……」</p>
+<p>源内が肩書きを並べるたびに、ばくが指を折る。前足の指は四本しかない。両方の前足を使いきり、うしろ足まで折りかけて、ばくは困った顔で、フーディーニの手をちらりと見た。</p>
+<p class="dialogue">「……山師、とも言われる」</p>
+<p>源内は最後だけ、少し小さな声で言った。</p>
+<p class="dialogue">「どちらから、いらしたんです」</p>
+<p>フーディーニが聞いた。</p>
+<p class="dialogue">「江戸じゃ。安永の八年」</p>
+<p class="dialogue">「安永の、八年……」</p>
+<p>エジソンが口の中でくり返した。妙なことに、その年は、エジソンの耳には、自分の国の暦の数で聞こえていた。エジソンは指で膝をたたいて、引き算をした。</p>
+<p class="dialogue">「百五十年前だ」</p>
+<p>フーディーニが口をひらいたまま、言葉をなくした。百五十年前の人と、同じ炉をかこんで、同じ湯の音を聞いている。フーディーニは源内の顔と、ばくの前足とを、何度も見くらべた。</p>
+<p>源内のほうはおかまいなしだった。二人の洋服の袖を両手でつまんで、指先でこする。</p>
+<p class="dialogue">「よい生地じゃ。<ruby>羅紗<rp>（</rp><rt>らしゃ</rt><rp>）</rp></ruby>か。わしも羅紗を織らせてみたことがある」<sup><a class="note-ref" id="ref-v8c1n6" href="#v8c1n6" aria-label="注釈 六　羅紗の試し織り">六</a></sup></p>
+<p class="dialogue">「あなたは、いったい、何者なんです」</p>
+<p>フーディーニが聞いた。</p>
+<p class="dialogue">「さあのう。わしにも分からん」</p>
+<p>源内はからからと笑った。</p>
+<a class="chapter-continuation" href="#chapter-2">
+  <span>次の話へ</span><strong>山師三人</strong>
+</a>
+</div>
+</div>
+<details class="chapter-notes" open>
+<summary><span class="notes-title">第一話の注釈</span><span class="note-count">（6件）</span></summary>
+<div class="reading-strip notes-strip" role="region" aria-label="章末の注釈" tabindex="0">
+<dl class="vertical-flow">
+<div><dt id="v8c1n1"><span class="note-name">一　阿蘭陀の言葉</span><a class="back-ref" href="#ref-v8c1n1" aria-label="注釈 一　阿蘭陀の言葉 の本文へ">本文へ</a></dt>
+<dd><span class="tag hist">時代考証</span>源内は、宝暦二年（一七五二）ごろと明和七年（一七七〇）の少なくとも二度、長崎へ遊学したとされます。オランダの書物や器械を手に入れることには熱心でしたが、自分ではオランダ語の読み書きができず、<ruby>通詞<rp>（</rp><rt>つうじ</rt><rp>）</rp></ruby>（通訳）の助けを借りていたと考えられています。</dd></div>
+<div><dt id="v8c1n2"><span class="note-name">二　トーマス・エジソン</span><a class="back-ref" href="#ref-v8c1n2" aria-label="注釈 二　トーマス・エジソン の本文へ">本文へ</a></dt>
+<dd><span class="tag hist">史料</span>トーマス・アルバ・エジソンは、一八四七年二月十一日、アメリカのオハイオ州ミランで生まれた発明家です。十二歳ごろから鉄道の車内で新聞や菓子を売り、一八六二年には、貨物車に持ちこんだ印刷機で、自分の新聞『グランド・トランク・ヘラルド』を刷って売りました。少年のころから耳が遠く、年とともに、ほとんど聞こえなくなりました。一九三一年十月十八日（西暦）、ニュージャージー州ウェストオレンジの自宅グレンモントで、病のため亡くなりました。八十四歳でした。</dd></div>
+<div><dt id="v8c1n3"><span class="note-name">三　フーディーニの声</span><a class="back-ref" href="#ref-v8c1n3" aria-label="注釈 三　フーディーニの声 の本文へ">本文へ</a></dt>
+<dd><span class="tag hist">史料</span>一九一四年十月二十九日、フーディーニは、エジソンの会社の<ruby>蝋管<rp>（</rp><rt>ろうかん</rt><rp>）</rp></ruby>蓄音機に、水を満たした箱から抜け出す芸「水責め箱」の口上を吹きこみました。フーディーニの肉声を伝える録音は、このとき作られたもののほかには知られていません。</dd></div>
+<div><dt id="v8c1n4"><span class="note-name">四　ハリー・フーディーニ</span><a class="back-ref" href="#ref-v8c1n4" aria-label="注釈 四　ハリー・フーディーニ の本文へ">本文へ</a></dt>
+<dd><span class="tag hist">史料</span>ハリー・フーディーニは、本名をエーリッヒ・ヴァイスといい、一八七四年三月二十四日、ハンガリーのブダペストで、ユダヤ教のラビの家に生まれました。幼いころ一家でアメリカへ渡り、貧しいなかで、ミルウォーキーなどで新聞売りや靴みがきをして家計を助けました。芸名は、フランスの奇術師ロベール＝ウーダンにちなみます。手錠や牢、水槽からの脱出芸で名を知られ、「脱出王」と呼ばれました。一九二六年十月、ニューヨーク州オールバニーの舞台で足首を折りましたが、そのまま公演を続けました。同じ月の三十一日（西暦）、デトロイトの病院で、腹膜炎のため亡くなりました。五十二歳でした。</dd></div>
+<div><dt id="v8c1n5"><span class="note-name">五　<ruby>平賀源内<rp>（</rp><rt>ひらがげんない</rt><rp>）</rp></ruby></span><a class="back-ref" href="#ref-v8c1n5" aria-label="注釈 五　平賀源内 の本文へ">本文へ</a></dt>
+<dd><span class="tag hist">史料</span>平賀源内は、享保十三年（一七二八）、讃岐国の志度（今の香川県さぬき市）に生まれました。生まれた月日は分かっていません。本草学（薬になる草木や鉱物を調べる学問）を修め、戯作や浄瑠璃を書き、鉱山の開発や焼き物、燃えない布「火浣布」づくり、西洋風の絵にまで手を広げました。安永八年旧暦十二月十八日（一七八〇年一月二十四日）、江戸<ruby>小伝馬町<rp>（</rp><rt>こでんまちょう</rt><rp>）</rp></ruby>の牢の中で、病のため亡くなりました。数えで五十二歳でした。</dd></div>
+<div><dt id="v8c1n6"><span class="note-name">六　羅紗の試し織り</span><a class="back-ref" href="#ref-v8c1n6" aria-label="注釈 六　羅紗の試し織り の本文へ">本文へ</a></dt>
+<dd><span class="tag hist">史料</span>羅紗は、輸入にたよっていた厚手の毛織物です。源内は安永元年（一七七二）ごろ、これを国内で作ろうと、郷里の讃岐で試しに織らせました。この織物は、源内の名（国倫）をとって「国倫織」と呼ばれます。</dd></div>
+</dl>
+</div>
+</details>
+</section>
+<section class="chapter" aria-labelledby="heading-2">
+<h2 id="heading-2"><span class="part">第二話</span>　<span class="chapter-title">山師三人</span></h2>
+<p class="strip-help">右から左へ。横スクロールか ← → キーで読み進めます。</p>
+<div class="reading-strip prose-strip" id="chapter-2" role="region" aria-labelledby="heading-2" tabindex="0">
+<div class="prose vertical-flow">
+<p class="prose-title" aria-hidden="true">第二話　山師三人</p>
+<p class="scene">一</p>
+<p>ばくが三つの碗に茶をついだ。</p>
+<p>フーディーニは受けとった碗を、口もつけずに膝の前へ置いた。目は、急須を持つばくの前足に向いたままだった。</p>
+<p class="dialogue">「わしの<ruby>引札<rp>（</rp><rt>ひきふだ</rt><rp>）</rp></ruby>はな、江戸じゅうで評判をとったものじゃ」</p>
+<p>源内が胸をそらした。</p>
+<p class="dialogue">「引札？」</p>
+<p class="dialogue">「ちらしじゃ。店の品をほめて、人に配る。わしは<ruby>漱石香<rp>（</rp><rt>そうせきこう</rt><rp>）</rp></ruby>という歯みがきの引札を頼まれてな。おかしな口上をこれでもかと並べてやった。読んだ者が笑い転げて、笑ったついでに買うていく」<sup><a class="note-ref" id="ref-v8c2n1" href="#v8c2n1" aria-label="注釈 一　漱石香の引札">一</a></sup></p>
+<p class="dialogue">「新聞なら、わたしは自分で刷ったぞ」</p>
+<p>エジソンが負けじと言った。</p>
+<p class="dialogue">「汽車の荷物車に印刷機を持ちこんでな。駅で聞いたばかりの話を、その場で刷って、次の駅で売る。どこの新聞より早かった」</p>
+<p class="dialogue">「わたしは、新聞記者を集めて、その前で手錠を外してみせました」</p>
+<p>フーディーニも前足から目を離さないまま、口をはさんだ。</p>
+<p class="dialogue">「警察の手錠でも、牢でも、何でも持ってこいと言うんです。次の朝には、どの新聞にも、わたしの名前が大きく出ていました」</p>
+<p class="dialogue">「わしの引札のほうが、笑えたわい」</p>
+<p class="dialogue">「わたしの新聞のほうが、早かった」</p>
+<p class="dialogue">「わたしのほうが、大きく出ました」</p>
+<p>三人ともゆずらなかった。ばくは三人の碗に、順に湯をたした。</p>
+<p class="scene">二</p>
+<p class="dialogue">「見世物というならな」</p>
+<p>源内が急に声をひそめた。</p>
+<p class="dialogue">「両国に屁ひり男というのが出ておってな」</p>
+<p class="dialogue">「へひり？」</p>
+<p class="dialogue">「屁じゃ。屁で三番叟の<ruby>囃子<rp>（</rp><rt>はやし</rt><rp>）</rp></ruby>を鳴らす。鶏の声もやる。水車の音もやる。わしはあれをほめちぎる本を書いた。人のまねばかりしておる学者どもより、あの屁のほうが、よほど本物の芸じゃ、とな」<sup><a class="note-ref" id="ref-v8c2n2" href="#v8c2n2" aria-label="注釈 二　『放屁論』">二</a></sup></p>
+<p>フーディーニが、ぷっとふきだした。それから腹をかかえて、床に転がりそうになって笑った。</p>
+<p>エジソンは、笑わなかった。本気でくやしそうに太い眉を寄せていた。</p>
+<p class="dialogue">「蓄音機に、残したかった」</p>
+<p class="dialogue">「そこかねぇ」</p>
+<p>ばくが言うと、源内まで笑いだした。</p>
+<p class="scene">三</p>
+<p class="dialogue">「そもそも、おぬしの芸というのはどういうものじゃ」</p>
+<p>源内が自分の帯の紐をほどいた。</p>
+<p class="dialogue">「手を出せ」</p>
+<p>フーディーニは言われるまま両手をそろえてさしだした。源内はその手首に紐をぐるぐると巻きつけ、きつく結んで、さらに結び目を二重にした。</p>
+<p class="dialogue">「さあ、抜けてみい」</p>
+<p class="dialogue">「どうぞ、お茶を」</p>
+<p>フーディーニが、ばくに言った。ばくは急須を取って、源内の碗に茶をついだ。湯が碗にたまって、湯気が立つ。</p>
+<p>そのあいだに、紐は源内の膝の上にのっていた。結び目もそのままだった。</p>
+<p class="dialogue">「……なんと」</p>
+<p>源内は紐をつかみ、結び目をひっくり返し、フーディーニの手首をつかんで、ねじったり、なでたりした。</p>
+<figure class="illust-img"><img width="1280" height="720" src="assets/art/vol-8-04.jpg" alt="ほどいた紐を掲げるフーディーニと、その手首をつかむ平賀源内" loading="lazy" decoding="async"><figcaption aria-hidden="true">ほどいた紐を掲げるフーディーニと、その手首をつかむ平賀源内</figcaption></figure>
+<p class="dialogue">「関節を外したか。いや、結び目が……いや、そもそも、いつ……」</p>
+<p class="dialogue">「種は、言いません」</p>
+<p>フーディーニはすましていた。</p>
+<p>源内は紐を握ったまま、ふと笑うのをやめた。</p>
+<p class="dialogue">「その手、わしにも教えてほしいもんじゃ。いまのわしの宿は、外からしか開かぬ」</p>
+<p>二人が、源内を見た。</p>
+<p class="dialogue">「牢じゃ。わしの短気のせいじゃ」<sup><a class="note-ref" id="ref-v8c2n3" href="#v8c2n3" aria-label="注釈 三　源内の入牢">三</a></sup></p>
+<p>源内は、それだけ言った。エジソンも、フーディーニも、それ以上は聞かなかった。</p>
+<p>炭がぱちりとはねた。</p>
+<p class="dialogue">「牢なら、わたしも入りました」</p>
+<p>フーディーニが明るい声で言った。</p>
+<p class="dialogue">「ワシントンの監獄です。裸にされて、大統領を撃った男が入っていた房に閉じこめられました。わたしは房を抜けて、ついでにほかの囚人たちの房の錠も開けて、みんなの部屋を入れ替えておいたんです。看守が朝来たら、どの房にも、ちがう男が寝ていた」<sup><a class="note-ref" id="ref-v8c2n4" href="#v8c2n4" aria-label="注釈 四　ワシントンの牢">四</a></sup></p>
+<p>源内が、ぶはっとふきだした。エジソンも口もとを見て話を追いかけ、少しおくれて肩をゆらした。</p>
+<p>フーディーニは笑いがおさまるのを待って、少しだけまじめな顔になった。</p>
+<p class="dialogue">「どんな錠にも、種があります。でも、いちばん抜けにくいのは、自分でかけた錠です」</p>
+<p>源内は、ふん、と鼻で笑った。それきり黙って茶をすすった。</p>
+<p class="scene">四</p>
+<p class="dialogue">「しかし、妙なところじゃ」</p>
+<p>源内が碗を置いて言った。</p>
+<p class="dialogue">「南蛮の言葉も、わしの言葉も、ここではだれの言葉でも通じる」</p>
+<p>フーディーニが膝の上で手を組んだ。</p>
+<p class="dialogue">「母は、英語が書けませんでした」</p>
+<p>ぽつりと言った。</p>
+<p class="dialogue">「わたしの国の言葉で、手紙をくれたことは、一度もありません。母が話すのは、生まれた国の言葉でした。わたしは、ヨーロッパを回っていたときに、母が亡くなったと知らせを受けました。読んだとたんに、倒れたそうです。自分では覚えていません」<sup><a class="note-ref" id="ref-v8c2n5" href="#v8c2n5" aria-label="注釈 五　母セシリア">五</a></sup></p>
+<p>フーディーニの指が、組んだまま、少し動いた。</p>
+<p class="dialogue">「母に頼まれた毛糸の上ばきを、向こうで買ってあったんです。渡せませんでした」</p>
+<p>ばくは、急須を持ったまま、黙って聞いていた。</p>
+<p class="dialogue">「それから、母の声を聞かせてくれるという人を、何人も訪ねました。霊媒です。暗い部屋で、机が鳴る。ラッパが浮く。どれも、種がありました。わたしは、ひとつ残らず見つけて、ひとつ残らずあばきました」</p>
+<p>フーディーニは、小さく笑った。</p>
+<p class="dialogue">「ある名高い霊媒が、母からだという手紙を、わたしの前で書いてくれたことがあります。長い、心のこもった手紙でした。英語で」</p>
+<p>フーディーニは、目を伏せた。</p>
+<p class="dialogue">「母は、英語を書けなかったんです」<sup><a class="note-ref" id="ref-v8c2n6" href="#v8c2n6" aria-label="注釈 六　英語の手紙">六</a></sup></p>
+<p>茶屋の中が、静かになった。</p>
+<p class="dialogue">「ここなら、母の言葉も、わたしの言葉も、通じるんでしょうね」</p>
+<p>だれも、すぐには答えなかった。</p>
+<p>エジソンはフーディーニの口もとを、ずっと見ていた。片手を耳に当てて、ひとことも聞きもらすまいとしていた。その手を下ろすと、エジソンは、ぐっと身を乗りだした。</p>
+<p class="dialogue">「わたしは、亡くなった人と話せるかもしれない機械を、考えたことがある」</p>
+<p>大きな声だった。耳の遠い人の、大きな声だった。</p>
+<p class="dialogue">「ラジオより、ずっと感度のいい装置だ。もし、向こうに何かが残っているなら、それを拾えるくらいのものを。……まだ、できていない」</p>
+<p>エジソンは、フーディーニの目をまっすぐに見た。</p>
+<p class="dialogue">「だが、いつか、だれかがきっと作る。そうしたら、あなたは、お母さんの声が聞ける」<sup><a class="note-ref" id="ref-v8c2n7" href="#v8c2n7" aria-label="注釈 七　亡くなった人と話す機械">七</a></sup></p>
+<p>急須を持つばくの前足が、止まった。</p>
+<figure class="illust-img"><img width="1280" height="720" src="assets/art/vol-8-05.jpg" alt="急須を持ったまま止まったばくの前足と、それを見るフーディーニ" loading="lazy" decoding="async"><figcaption aria-hidden="true">急須を持ったまま止まったばくの前足と、それを見るフーディーニ</figcaption></figure>
+<p>注ぎかけた湯が、口のところで切れた。ほんのひと呼吸のあいだのことだった。</p>
+<p>フーディーニは、それを見ていた。</p>
+<p>一晩じゅう、見ていたのである。霊媒の手が、答えを知らないときに止まるのを、何百回も見てきた目だった。フーディーニは、ばくの前足を見て、それから、エジソンを見た。</p>
+<p>いつもなら、ここで種をあばく。</p>
+<p>源内は目を輝かせてエジソンを見ていた。エジソンはフーディーニの口もとを見て、返事を待っていた。</p>
+<p>フーディーニは、口をひらいた。</p>
+<p class="dialogue">「……ありがとう、エジソンさん」</p>
+<p>それだけ言った。</p>
+<p>ばくの前足が、また動いた。湯が、碗にたまっていく。</p>
+<p>フーディーニは、ばくの前足から、そっと目をそらした。それから、膝の前に置いたままだった碗を取って、はじめて、自分から茶を飲んだ。</p>
+<a class="chapter-continuation" href="#chapter-3">
+  <span>次の話へ</span><strong>竹の灯</strong>
+</a>
+</div>
+</div>
+<details class="chapter-notes" open>
+<summary><span class="notes-title">第二話の注釈</span><span class="note-count">（7件）</span></summary>
+<div class="reading-strip notes-strip" role="region" aria-label="章末の注釈" tabindex="0">
+<dl class="vertical-flow">
+<div><dt id="v8c2n1"><span class="note-name">一　漱石香の引札</span><a class="back-ref" href="#ref-v8c2n1" aria-label="注釈 一　漱石香の引札 の本文へ">本文へ</a></dt>
+<dd><span class="tag hist">史料</span>明和六年（一七六九）、源内は、歯みがき粉「漱石香」の引札（宣伝のちらし）を書きました。おどけた口上で品を売りこむ文は評判を呼び、日本の広告文の早い例として知られています。</dd></div>
+<div><dt id="v8c2n2"><span class="note-name">二　『放屁論』</span><a class="back-ref" href="#ref-v8c2n2" aria-label="注釈 二　『放屁論』 の本文へ">本文へ</a></dt>
+<dd><span class="tag hist">史料</span>安永三年（一七七四）、源内は『放屁論』を書きました。両国の見世物小屋で、屁で囃子や鶏の声をまねてみせる男の芸をほめたたえた戯文です。工夫をこらした屁の芸をほめるかたちで、古い書物をなぞるばかりの学者たちを皮肉っています。</dd></div>
+<div><dt id="v8c2n3"><span class="note-name">三　源内の入牢</span><a class="back-ref" href="#ref-v8c2n3" aria-label="注釈 三　源内の入牢 の本文へ">本文へ</a></dt>
+<dd><span class="tag hist">史料</span>安永八年旧暦十一月二十一日、源内は、人を斬って傷つけたとして捕らえられ、小伝馬町の牢に入れられました。</dd></div>
+<div><dt id="v8c2n4"><span class="note-name">四　ワシントンの牢</span><a class="back-ref" href="#ref-v8c2n4" aria-label="注釈 四　ワシントンの牢 の本文へ">本文へ</a></dt>
+<dd><span class="tag hist">史料</span>一九〇六年一月六日、フーディーニは、ワシントンの合衆国監獄で、裸にされて房に閉じこめられ、そこから抜け出してみせました。その房は、一八八一年にガーフィールド大統領を撃ったギトーが入っていた房でした。フーディーニは、ついでにほかの囚人たちの房を開け、別の房へ入れ替えておきました。</dd></div>
+<div><dt id="v8c2n5"><span class="note-name">五　母セシリア</span><a class="back-ref" href="#ref-v8c2n5" aria-label="注釈 五　母セシリア の本文へ">本文へ</a></dt>
+<dd><span class="tag hist">史料</span>フーディーニの母セシリアは、一九一三年七月十七日（西暦）、ニューヨークで亡くなりました。フーディーニは巡業先のコペンハーゲンで知らせを受け、その場で気を失ったと伝えられます。母に頼まれてヨーロッパで買っておいた毛糸の上ばきは、棺に納められました。</dd></div>
+<div><dt id="v8c2n6"><span class="note-name">六　英語の手紙</span><a class="back-ref" href="#ref-v8c2n6" aria-label="注釈 六　英語の手紙 の本文へ">本文へ</a></dt>
+<dd><span class="tag hist">史料</span>一九二二年六月、アトランティックシティで、フーディーニは、友人の作家コナン・ドイルの妻ジーンの「自動書記」に立ち会いました。ジーンは、フーディーニの母からだという長い手紙を英語で書き、手紙のはじめには十字のしるしがありました。母は英語の読み書きができず、ユダヤ教のラビの妻だったので、フーディーニは、これは母からではないと考えました。</dd></div>
+<div><dt id="v8c2n7"><span class="note-name">七　亡くなった人と話す機械</span><a class="back-ref" href="#ref-v8c2n7" aria-label="注釈 七　亡くなった人と話す機械 の本文へ">本文へ</a></dt>
+<dd><span class="tag hist">史料</span>一九二〇年、エジソンは、雑誌『アメリカン・マガジン』や『サイエンティフィック・アメリカン』の取材に、亡くなった人が何かを残せるのなら、それを受けとれるほど感度のよい装置を考えている、と語りました。</dd></div>
+</dl>
+</div>
+</details>
+</section>
+<section class="chapter" aria-labelledby="heading-3">
+<h2 id="heading-3"><span class="part">第三話</span>　<span class="chapter-title">竹の灯</span></h2>
+<p class="strip-help">右から左へ。横スクロールか ← → キーで読み進めます。</p>
+<div class="reading-strip prose-strip" id="chapter-3" role="region" aria-labelledby="heading-3" tabindex="0">
+<div class="prose vertical-flow">
+<p class="prose-title" aria-hidden="true">第三話　竹の灯</p>
+<p class="scene">一</p>
+<p class="dialogue">「エレキというのを、知っておるか」</p>
+<p>源内が言った。エジソンが、耳に手を当てて身を乗りだした。</p>
+<p class="dialogue">「エレキテルじゃ。阿蘭陀渡りの箱でな。取っ手をまわすと、中でぱちぱちと火花が飛ぶ。長崎で壊れたのを手に入れた。だれも直し方を知らん。書物も読めん。わしは何年もかけて、ひとりで直した」<sup><a class="note-ref" id="ref-v8c3n1" href="#v8c3n1" aria-label="注釈 一　エレキテル">一</a></sup></p>
+<p>源内は両手で、見えない箱の取っ手をまわしてみせた。</p>
+<p class="dialogue">「直したら、えらい騒ぎじゃった。大名屋敷にも呼ばれた。お歴々の前で取っ手をまわして火花を見せる。皆、目を丸うして、手をたたいて、礼をくれた」</p>
+<p>源内の手が、止まった。</p>
+<p class="dialogue">「じゃが、だれも、それが何の役に立つのか、聞かなんだ。わしにも、よう分かっておらなんだ。……見世物で終わったわ」</p>
+<p>源内は、碗の底を見た。</p>
+<p class="dialogue">「去年の暮れに、句を詠んだ。功ならず、名ばかり遂げて……」<sup><a class="note-ref" id="ref-v8c3n2" href="#v8c3n2" aria-label="注釈 二　功ならず">二</a></sup></p>
+<p>そこで源内は口を閉じた。続きは言わなかった。</p>
+<p>エジソンが、声をあげて笑った。</p>
+<p class="dialogue">「わたしも、山師と呼ばれたよ」</p>
+<p>源内が、顔を上げた。</p>
+<p class="dialogue">「電灯なんぞ、できるわけがない、とな。学者先生たちが、新聞に書きたてた。あいつは、ほら吹きだと」</p>
+<p class="dialogue">「おぬしもか」</p>
+<p class="dialogue">「わたしもだ」</p>
+<p class="scene">二</p>
+<p>それから二人の話は止まらなくなった。</p>
+<p class="dialogue">「わしはな、湯島で物産会というのを開いた。国じゅうから薬草やら石やら、千も集めて並べて、一つずつ比べたのじゃ」<sup><a class="note-ref" id="ref-v8c3n3" href="#v8c3n3" aria-label="注釈 三　物産会">三</a></sup></p>
+<p class="dialogue">「わたしは、電球の芯を探した。電気を通すと光る、細い糸だ。すぐ焼けてしまっては役に立たん。だから、世界じゅうの草木を集めて、片っぱしから焼いて試した。何千とな」<sup><a class="note-ref" id="ref-v8c3n4" href="#v8c3n4" aria-label="注釈 四　竹にたどりつくまで">四</a></sup></p>
+<p class="dialogue">「同じことをしておる！」</p>
+<p>源内が、膝を打った。エジソンも、源内の膝を打ち返した。フーディーニは二人のあいだで、碗を持ったまま、目を細めていた。</p>
+<p class="dialogue">「それで、いちばんよかったのは何じゃ」</p>
+<p class="dialogue">「竹だ」</p>
+<p>エジソンは、指を一本立てた。</p>
+<p class="dialogue">「はじめは、扇の骨の竹で試した。それが、ほかのどれより長く灯った。それから人をやって、竹を探させた。いちばん長く灯ったのは、日本の竹だ。京都のそばの、ヤワタという所の竹だった」<sup><a class="note-ref" id="ref-v8c3n5" href="#v8c3n5" aria-label="注釈 五　八幡の竹">五</a></sup></p>
+<p>源内が、動かなくなった。</p>
+<p class="dialogue">「八幡……石清水の、男山か」</p>
+<p class="dialogue">「そう、そんな名だった」</p>
+<p>源内の声が、ふるえた。</p>
+<p class="dialogue">「日の本の竹が……海の向こうの、夜を、灯しておったのか」</p>
+<p>エジソンは、上着の胸のポケットに手を入れた。そして、ガラスの球をひとつ、取りだした。</p>
+<p class="dialogue">「昔の研究所に、残っていたものだ」</p>
+<p>手のひらにのるほどの、古い電球だった。ガラスの中に、髪の毛ほどの細い芯がU字に曲がって入っている。源内はエジソンの手のひらに額をくっつけるようにして、その芯をのぞきこんだ。</p>
+<figure class="illust-img"><img width="1280" height="720" src="assets/art/vol-8-06.jpg" alt="エジソンの手のひらの電球をのぞきこむ平賀源内" loading="lazy" decoding="async"><figcaption aria-hidden="true">エジソンの手のひらの電球をのぞきこむ平賀源内</figcaption></figure>
+<p class="dialogue">「これが、竹か」</p>
+<p class="dialogue">「竹だ」</p>
+<p class="scene">三</p>
+<p class="dialogue">「灯は、暗いところで見るものです」</p>
+<p>フーディーニが静かに言った。舞台の上で、何千もの客の目を、ひとところに集めてきた人の声だった。</p>
+<p>ばくはうなずいて、火箸を取った。炭に灰をかけていく。赤い火が一つずつ灰の下に埋もれて、茶屋が、ゆっくりと暗くなった。</p>
+<p>最後に、炉の真ん中に、残り火だけが、小さく赤く残った。</p>
+<p>源内はエジソンから電球を受けとった。両手で包むようにして、そっと、残り火の上にかざした。</p>
+<p>ガラスの中で、細い竹の筋が、赤く浮かんだ。</p>
+<figure class="illust-img"><img width="1280" height="720" src="assets/art/vol-8-07.jpg" alt="残り火に電球をかざし、うつむく平賀源内" loading="lazy" decoding="async"><figcaption aria-hidden="true">残り火に電球をかざし、うつむく平賀源内</figcaption></figure>
+<p>本当に灯ったのではない。残り火が映っただけだった。けれど、暗い茶屋の中で、それは、たしかに灯っているように見えた。</p>
+<p>だれも、しばらく、ものを言わなかった。</p>
+<p class="dialogue">「わたしの国では、もう、だれもこれをありがたがらない」</p>
+<p>エジソンが当たり前のことのように言った。少し、自慢げだった。</p>
+<p class="dialogue">「子どもが、壁のつまみをひねる。それだけで、部屋が昼になる。どこの家でもだ。電気は、ただの道具になった」</p>
+<p>源内は電球をかざしたまま、エジソンを見た。</p>
+<p class="dialogue">「その、エレキというのは……」</p>
+<p>声が、かすれていた。</p>
+<p class="dialogue">「わしの箱の中で、ぱちぱち鳴っていたあれと、同じものか」</p>
+<p class="dialogue">「同じだ」</p>
+<p>エジソンは迷わずに答えた。</p>
+<p class="dialogue">「雷も、君の火花も、この灯も、みな同じ電気だ」</p>
+<p class="scene">四</p>
+<p>源内は、電球を見つめていた。</p>
+<p>箱の中で、ぱちりと飛んだ、小さな青い火花。お歴々が手をたたいて、それきり忘れてしまった火花。何の役に立つのか、だれも聞かず、自分でも答えられなかった火花。</p>
+<p>あれは、見世物ではなかった。</p>
+<p>本物の、火だった。</p>
+<p>それが、海の向こうで、だれもありがたがらないほど、当たり前の灯になっている。子どもが、つまみひとつで、部屋を昼にする。その灯の芯に、日の本の竹が、使われていた。</p>
+<p>源内は、電球を両手で包んで、うつむいた。</p>
+<p class="dialogue">「功ならず、か」</p>
+<p>肩が、ふるえた。</p>
+<p class="dialogue">「……成っておったわい。わしの知らぬところで」</p>
+<p>ぽたり、と、しずくが灰に落ちた。源内は、声を殺して、泣いた。</p>
+<p>エジソンは、なぜ源内が泣くのか、分からなかった。分からないまま、源内の肩に、大きな手を置いた。</p>
+<p class="dialogue">「本物だとも」</p>
+<p>それだけ言った。</p>
+<p>フーディーニは、黙って、二人を見ていた。ばくは、火箸を持ったまま、残り火の番をしていた。</p>
+<a class="chapter-continuation" href="#chapter-4">
+  <span>次の話へ</span><strong>明かさぬ種</strong>
+</a>
+</div>
+</div>
+<details class="chapter-notes" open>
+<summary><span class="notes-title">第三話の注釈</span><span class="note-count">（5件）</span></summary>
+<div class="reading-strip notes-strip" role="region" aria-label="章末の注釈" tabindex="0">
+<dl class="vertical-flow">
+<div><dt id="v8c3n1"><span class="note-name">一　エレキテル</span><a class="back-ref" href="#ref-v8c3n1" aria-label="注釈 一　エレキテル の本文へ">本文へ</a></dt>
+<dd><span class="tag hist">史料</span>エレキテルは、ガラスなどをこすって静電気をおこし、火花を飛ばす西洋の器械です。源内は長崎で壊れたものを手に入れ、安永五年（一七七六）旧暦十一月に、江戸で直しあげました。大名や裕福な人の屋敷で火花を見せて評判になり、謝礼も得ましたが、病を治す道具として世に広めるまでには至りませんでした。</dd></div>
+<div><dt id="v8c3n2"><span class="note-name">二　功ならず</span><a class="back-ref" href="#ref-v8c3n2" aria-label="注釈 二　功ならず の本文へ">本文へ</a></dt>
+<dd><span class="tag hist">史料</span>「功ならず名ばかり遂げて年暮れぬ」は、源内が安永七年（一七七八）の暮れに詠んだとされる句です。辞世の句ではありません。</dd></div>
+<div><dt id="v8c3n3"><span class="note-name">三　物産会</span><a class="back-ref" href="#ref-v8c3n3" aria-label="注釈 三　物産会 の本文へ">本文へ</a></dt>
+<dd><span class="tag hist">史料</span>宝暦十二年（一七六二）、源内は江戸の湯島で「東都薬品会」を開き、全国から千三百点あまりの薬草や鉱物を集めて並べました。翌年には、そのなかから選んだものを解説した『物類品隲』を著しています。</dd></div>
+<div><dt id="v8c3n4"><span class="note-name">四　竹にたどりつくまで</span><a class="back-ref" href="#ref-v8c3n4" aria-label="注釈 四　竹にたどりつくまで の本文へ">本文へ</a></dt>
+<dd><span class="tag lore">伝承</span>エジソンの助手だったフランシス・ジェールの回想では、研究所にあった扇の縁の竹を裂いて芯にしてみたのが、竹を使うきっかけだったといいます。芯の材料を求めて試した草木は「六千種」ともいわれますが、資料によって数はまちまちです。</dd></div>
+<div><dt id="v8c3n5"><span class="note-name">五　八幡の竹</span><a class="back-ref" href="#ref-v8c3n5" aria-label="注釈 五　八幡の竹 の本文へ">本文へ</a></dt>
+<dd><span class="tag hist">史料</span>一八八〇年、エジソンの研究員ウィリアム・H・ムーアが来日しました。京都府知事の<ruby>槇村正直<rp>（</rp><rt>まきむらまさなお</rt><rp>）</rp></ruby>らの助言を受けて、八幡（今の京都府八幡市）の真竹を集めて送り、これが芯として長くもつことが分かりました。竹の芯の電球は、一八九四年ごろまで作られました。石清水八幡宮には、今もエジソンの記念碑があります。</dd></div>
+</dl>
+</div>
+</details>
+</section>
+<section class="chapter" aria-labelledby="heading-4">
+<h2 id="heading-4"><span class="part">終章</span>　<span class="chapter-title">明かさぬ種</span></h2>
+<p class="strip-help">右から左へ。横スクロールか ← → キーで読み進めます。</p>
+<div class="reading-strip prose-strip" id="chapter-4" role="region" aria-labelledby="heading-4" tabindex="0">
+<div class="prose vertical-flow">
+<p class="prose-title" aria-hidden="true">終章　明かさぬ種</p>
+<p class="scene">一</p>
+<p>ばくが灰を払って、炭をおこし直した。茶屋にゆっくりと明かりがもどってきた。</p>
+<p>源内はまだ電球を両手で包んでいた。エジソンがその手を、上から軽くたたいた。</p>
+<p class="dialogue">「持っていきなさい」</p>
+<p>源内は、電球を見下ろした。少し考えて、それから、ばくのほうへさしだした。</p>
+<p class="dialogue">「わしの宿には、灯を置くところがない。ここに置いてくれ。ここなら、いつまでも灯っておる気がする」</p>
+<p>ばくは両方の前足で、電球を受けとった。</p>
+<p class="dialogue">「あずかるねぇ」</p>
+<p>源内は袖で顔をぐいとふいて、いつもの早口にもどった。</p>
+<p class="dialogue">「礼にこの茶屋の引札を書いてやろう。わしが書けば、客が門前に列をなすぞ」</p>
+<p>源内は火箸を取ると、灰の上にさらさらと字を書きはじめた。</p>
+<p class="dialogue">「お客さんが来すぎたら、困るねぇ」</p>
+<p>ばくは笑って、それから、うっかり口をすべらせた。</p>
+<p class="dialogue">「鰻屋さんに頼まれたら、『丑の日』って書いてあげるといいねぇ」<sup><a class="note-ref" id="ref-v8c4n1" href="#v8c4n1" aria-label="注釈 一　丑の日の鰻">一</a></sup></p>
+<p>源内の火箸が止まった。</p>
+<p class="dialogue">「丑の日？ なんじゃ、それは」</p>
+<p class="dialogue">「なんでもないねぇ」</p>
+<p>源内は、首をかしげた。灰の字を見て、ばくを見て、また灰の字を見た。</p>
+<p class="dialogue">「……妙に、売れそうな気はするのう」</p>
+<p>ばくは、急須で顔をかくした。</p>
+<p class="scene">二</p>
+<p>障子が、白みはじめた。</p>
+<p>エジソンが膝に手をついて、立ちあがろうとした。その前に、もう一度、フーディーニの手を握った。さっきより、少し長く。</p>
+<p class="dialogue">「会えてよかった、フーディーニ君」</p>
+<p>エジソンは、わけを言わなかった。フーディーニも、聞かなかった。ただ、その手を、同じ強さで握りかえした。</p>
+<p>それからフーディーニは、ばくの前に来て、膝をついた。小柄な体をさらにかがめて、ばくと、目の高さをそろえた。</p>
+<p class="dialogue">「さっき、エジソンさんが話していたとき」</p>
+<p>低い声だった。舞台の声ではなかった。</p>
+<p class="dialogue">「あなたの手が、止まりましたね」</p>
+<p class="dialogue">「そうだったかねぇ」</p>
+<p>ばくは急須を持ったまま、きょとんとした顔をした。</p>
+<p>フーディーニは、少しだけ笑った。</p>
+<p class="dialogue">「種は、聞きません」</p>
+<p>フーディーニは、ばくの前足を見た。それから、ばくの目を見た。</p>
+<p class="dialogue">「わたしは一生、人の嘘をあばいてきました。でも、あなたのは、嘘じゃない。黙っているだけだ」</p>
+<p>フーディーニは人さし指を、そっと自分の口に当てた。</p>
+<p class="dialogue">「……手品師は、仲間の種を明かさないものです」</p>
+<figure class="illust-img"><img width="1280" height="720" src="assets/art/vol-8-08.jpg" alt="ばくの前に膝をつき、口に指を当てるフーディーニ" loading="lazy" decoding="async"><figcaption aria-hidden="true">ばくの前に膝をつき、口に指を当てるフーディーニ</figcaption></figure>
+<p class="scene">三</p>
+<p>フーディーニは立ちあがり、少し足を引きずりながら、白んでいく障子のほうへ歩いていった。歩きながら、小さく、歌を口ずさんでいた。</p>
+<p>やさしい、古い歌だった。</p>
+<p class="dialogue">「いい歌だねぇ」</p>
+<p>ばくが言うと、フーディーニは振り向かずに答えた。</p>
+<p class="dialogue">「妻が、はじめて会った日に歌っていた歌です。ローザベル」<sup><a class="note-ref" id="ref-v8c4n2" href="#v8c4n2" aria-label="注釈 二　ローザベル">二</a></sup></p>
+<p>エジソンは離れたところで、自分の手のひらを見ていた。さっきまで電球がのっていたところを、指でなぞっている。耳の遠いエジソンには、歌は聞こえていなかった。</p>
+<p>源内が灰の引札をのぞきこんで、満足そうにうなずいた。</p>
+<p>障子が、白くなった。</p>
+<p>三人の姿は、いつのまにか、なくなっていた。</p>
+<p class="scene">四</p>
+<p>ばくは電球を棚に置いた。</p>
+<p>左から、赤い落ち葉。たたんだ手ぬぐい。伏せた紙の切れ端。竹の茶杓。赤いチョークのかけら。小さな札。短い鉛筆。そして、古い電球。</p>
+<figure class="illust-img"><img width="1280" height="720" src="assets/art/vol-8-09.jpg" alt="八つの品が並んだ茶屋の棚と、端に置かれた古い電球" loading="lazy" decoding="async"><figcaption aria-hidden="true">八つの品が並んだ茶屋の棚と、端に置かれた古い電球</figcaption></figure>
+<p>ばくは茶杓と電球とを見くらべた。どちらにも、竹が入っている。</p>
+<p class="dialogue">「竹が、二つになったねぇ」</p>
+<p>炉の灰には、源内の書いた引札の字がまだ残っていた。ばくは、それを消さずに、そっと炭を足した。</p>
+<p>鼻をひとつ持ち上げて、のれんのほうを見やる。</p>
+<p class="dialogue">「次は、どなたかねぇ」</p>
+<p class="scene">（第八巻　了）</p>
+<a class="chapter-continuation" href="yumeutsutsu_vol9.html#chapter-1">
+  <span>次の巻へ</span><strong>九の巻　夢路の夜</strong>
+</a>
+</div>
+</div>
+<details class="chapter-notes" open>
+<summary><span class="notes-title">終章の注釈</span><span class="note-count">（2件）</span></summary>
+<div class="reading-strip notes-strip" role="region" aria-label="章末の注釈" tabindex="0">
+<dl class="vertical-flow">
+<div><dt id="v8c4n1"><span class="note-name">一　丑の日の鰻</span><a class="back-ref" href="#ref-v8c4n1" aria-label="注釈 一　丑の日の鰻 の本文へ">本文へ</a></dt>
+<dd><span class="tag myth">俗説</span>夏の土用の丑の日に鰻を食べる習わしは、源内が鰻屋に頼まれて「本日丑の日」と書いた貼り紙から始まった、という話が広く知られています。けれど、源内が考えたことを示す確かな出典は見つかっていません。</dd></div>
+<div><dt id="v8c4n2"><span class="note-name">二　ローザベル</span><a class="back-ref" href="#ref-v8c4n2" aria-label="注釈 二　ローザベル の本文へ">本文へ</a></dt>
+<dd><span class="tag hist">史料</span>「ローザベル」は、フーディーニと妻ベスが出会ったころ、ベスが歌っていた歌です。二人は、先に亡くなったほうが、もし本当に何かを伝えられるなら、「ローザベル、信じよ」という合図の言葉を送ろう、と約束していました。ベスは夫の死後、毎年のように交霊会を開きましたが、合図は届かず、一九三六年に会をやめました。</dd></div>
+</dl>
+</div>
+</details>
+</section>
+    </article>
+  </div>
+</main>
+<footer class="volume-end"><div class="volume-end-inner"><a class="next-volume" href="yumeutsutsu_vol9.html"><small>次の巻</small><strong>九の巻　夢路の夜</strong></a><a class="library-link" href="index.html#library"><span class="library-icon" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span>巻の一覧</span></a></div></footer>
+<dialog class="note-dialog" aria-labelledby="note-title"><div class="note-dialog-inner">
+  <div class="note-tools"><p class="note-context"></p><button type="button" class="close-note" autofocus>本文に戻る</button></div>
+  <div class="reading-strip note-strip" role="region" aria-labelledby="note-title" tabindex="0">
+    <div class="note-copy vertical-flow"><h2 id="note-title"></h2><div class="note-content"></div></div>
+  </div>
+</div></dialog>
+</body>
+</html>

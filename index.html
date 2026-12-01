@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#182724">
+  <meta name="description" content="時のはざまの茶屋で、歴史の人物たちが一夜をともにする連作小説。挿絵と注釈を添えて、全十巻。">
+  <title>夢うつつ茶屋｜挿絵と注釈で読む歴史小説</title>
+  <link rel="stylesheet" href="library.css" id="page-style">
+  <script data-runtime="library.js">
+    (() => {
+      const runtime = document.currentScript.dataset.runtime;
+      const preference = "yumeutsutsu.asset-revision";
+      const url = new URL(location.href);
+      let revision = url.searchParams.get("assets");
+      try {
+        revision ??= sessionStorage.getItem(preference);
+      } catch {}
+      const resource = (path) => /^\d{13}$/.test(revision) ? path + "?v=" + revision : path;
+      const style = document.getElementById("page-style");
+      style.href = resource(style.getAttribute("href"));
+
+      document.addEventListener("DOMContentLoaded", () => {
+        const refresh = document.querySelector(".refresh-assets");
+        refresh.hidden = false;
+        refresh.addEventListener("click", () => {
+          const version = String(Date.now());
+          try {
+            sessionStorage.setItem(preference, version);
+          } catch {}
+          url.hash = location.hash;
+          url.searchParams.set("assets", version);
+          location.replace(url.href);
+        });
+
+        const script = document.createElement("script");
+        script.src = resource(runtime);
+        document.head.append(script);
+      }, { once: true });
+    })();
+  </script>
+</head>
+<body id="top">
+  <a class="skip-link" href="#library">巻の目録へ</a>
+  <header class="masthead">
+    <div class="wrap topbar">
+      <a class="brand" href="#top" aria-label="夢うつつ茶屋 表紙"><span class="seal" aria-hidden="true">夢</span><span>夢うつつ茶屋</span></a>
+      <nav aria-label="表紙の案内">
+        <a class="header-link" href="#library">巻の目録</a>
+        <a class="header-link shelf-nav" href="#shelf">ばくの棚</a>
+        <details class="guide">
+          <summary><span class="book-icon" aria-hidden="true"></span>読書案内</summary>
+          <div class="guide-paper">
+            <h2>読書案内</h2>
+            <h3>巻を選ぶ</h3>
+            <p>各巻ごとに客が入れ替わります。初めての方は、茶屋の主・ばくがのれんを掛ける一の巻からどうぞ。</p>
+            <h3>文字の向きを選ぶ</h3>
+            <p>本文と注釈は縦書きで、右から左へ読み進めます。各巻の「読書設定」で横書きにも切り替えられます。</p>
+            <h3>言葉の背景を読む</h3>
+            <p>本文の肩にある漢数字を選ぶと、その場で注釈が開きます。「史料」「伝承」「本作の創作」などの印で、物語の背景をたどれます。</p>
+            <a href="yumeutsutsu_vol1.html#chapter-1">序「のれんの灯」を読む</a>
+            <button type="button" class="refresh-assets" hidden>JS・CSSを再読み込み</button>
+          </div>
+        </details>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-stage">
+        <img class="hero-art" id="hero-art" src="assets/art/vol-1-01.jpg" alt="夜の茶屋と、のれんの奥のばく" width="1280" height="720" fetchpriority="high">
+      </div>
+      <div class="hero-shade"></div>
+      <div class="wrap hero-layout">
+        <div class="hero-copy">
+          <p class="genre"><span aria-hidden="true"></span>挿絵と注釈で読む歴史小説</p>
+          <h1 id="hero-title">夢うつつ茶屋</h1>
+          <p class="intro">時のはざまに、一軒の茶屋がある。<br>今宵も、時代のちがう三人の客が、<br>夢の中で一服する。</p>
+          <div class="hero-actions">
+            <a class="start-reading" href="yumeutsutsu_vol1.html#chapter-1"><span class="book-icon" aria-hidden="true"></span>一の巻を読む</a>
+            <a class="choose" href="#library">巻を選ぶ</a>
+          </div>
+        </div>
+        <div class="hero-plates">
+          <p class="plate-caption" id="plate-caption" aria-live="polite">一の巻より<span></span>夜の茶屋</p>
+          <div class="plates" role="group" aria-label="表紙の挿絵を選ぶ" hidden>
+            <button type="button" aria-pressed="true" aria-label="一枚目、夜の茶屋"></button>
+            <button type="button" aria-pressed="false" aria-label="二枚目、囲炉裏を囲んで"></button>
+            <button type="button" aria-pressed="false" aria-label="三枚目、夜明けののれん"></button>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="library wrap" id="library" aria-labelledby="library-title">
+      <div class="section-head">
+        <div class="section-title"><span class="spines" aria-hidden="true"><i></i><i></i><i></i></span><h2 id="library-title">巻の目録</h2><span class="total">全十巻</span></div>
+        <div class="filters" role="group" aria-label="巻の絞り込み" hidden>
+          <button type="button" data-filter="all" aria-pressed="true">すべて</button>
+          <button type="button" data-filter="main" aria-pressed="false">本編</button>
+          <button type="button" data-filter="extra" aria-pressed="false">番外編</button>
+        </div>
+      </div>
+      <span class="sr-only" id="filter-result" role="status"></span>
+      <div class="volumes">
+      <article class="volume" data-kind="main">
+        <a class="volume-link" href="yumeutsutsu_vol1.html">
+          <div class="cover">
+            <img src="assets/art/vol-1-03.jpg" alt="囲炉裏の前で塩むすびを差し出す謙信" width="1280" height="720" loading="lazy" decoding="async">
+            <span class="volume-tag">一の巻</span>
+          </div>
+          <div class="volume-info">
+            <div class="volume-meta">本編<i></i>全5章<i></i>注釈36項</div>
+            <h3>時のはざまで一服を</h3>
+            <p>上杉謙信・<wbr>マリー・<wbr>アントワネット・<wbr>北条政子</p>
+            <p class="volume-counts" data-volume="1"><span>本文 12,062字</span><span>注釈 3,029字</span></p>
+          </div>
+        </a>
+      </article>
+      <article class="volume" data-kind="main">
+        <a class="volume-link" href="yumeutsutsu_vol2.html">
+          <div class="cover">
+            <img src="assets/art/vol-2-08.jpg" alt="鬨の声をあげる三人とばく" width="1280" height="720" loading="lazy" decoding="async">
+            <span class="volume-tag">二の巻</span>
+          </div>
+          <div class="volume-info">
+            <div class="volume-meta">本編<i></i>全4章<i></i>注釈27項</div>
+            <h3>前へ退く夜</h3>
+            <p>野口英世・<wbr>ナポレオン・<wbr>島津義弘</p>
+            <p class="volume-counts" data-volume="2"><span>本文 14,135字</span><span>注釈 2,413字</span></p>
+          </div>
+        </a>
+      </article>
+      <article class="volume" data-kind="main">
+        <a class="volume-link" href="yumeutsutsu_vol3.html">
+          <div class="cover">
+            <img src="assets/art/vol-3-02.jpg" alt="腰を押さえてのれんをくぐるチンギスと、外の馬" width="1280" height="720" loading="lazy" decoding="async">
+            <span class="volume-tag">三の巻</span>
+          </div>
+          <div class="volume-info">
+            <div class="volume-meta">本編<i></i>全4章<i></i>注釈29項</div>
+            <h3>海の名の夜</h3>
+            <p>清少納言・<wbr>チンギス・<wbr>ハーン・<wbr>ダライ・<wbr>ラマ五世</p>
+            <p class="volume-counts" data-volume="3"><span>本文 12,863字</span><span>注釈 2,885字</span></p>
+          </div>
+        </a>
+      </article>
+      <article class="volume" data-kind="main">
+        <a class="volume-link" href="yumeutsutsu_vol4.html">
+          <div class="cover">
+            <img src="assets/art/vol-4-08.jpg" alt="茶の水面に映る夏侯惇の片目" width="1280" height="720" loading="lazy" decoding="async">
+            <span class="volume-tag">四の巻</span>
+          </div>
+          <div class="volume-info">
+            <div class="volume-meta">本編<i></i>全4章<i></i>注釈21項</div>
+            <h3>一碗の夜</h3>
+            <p>千利休・<wbr>夏侯惇・<wbr>徳川吉宗</p>
+            <p class="volume-counts" data-volume="4"><span>本文 9,967字</span><span>注釈 1,986字</span></p>
+          </div>
+        </a>
+      </article>
+      <article class="volume" data-kind="main">
+        <a class="volume-link" href="yumeutsutsu_vol5.html">
+          <div class="cover">
+            <img src="assets/art/vol-5-05.jpg" alt="紐でばくの鼻を測るレオナルドと、くすぐったがるばく" width="1280" height="720" loading="lazy" decoding="async">
+            <span class="volume-tag">五の巻</span>
+          </div>
+          <div class="volume-info">
+            <div class="volume-meta">本編<i></i>全4章<i></i>注釈21項</div>
+            <h3>夢路の夜</h3>
+            <p>大伴家持・<wbr>レオナルド・<wbr>ダ・<wbr>ヴィンチ・<wbr>フランシス・<wbr>ドレーク</p>
+            <p class="volume-counts" data-volume="5"><span>本文 10,251字</span><span>注釈 2,295字</span></p>
+          </div>
+        </a>
+      </article>
+      <article class="volume" data-kind="main">
+        <a class="volume-link" href="yumeutsutsu_vol6.html">
+          <div class="cover">
+            <img src="assets/art/vol-6-06.jpg" alt="合わせた手の上のかすかな光を語るキュリー夫人" width="1280" height="720" loading="lazy" decoding="async">
+            <span class="volume-tag">六の巻</span>
+          </div>
+          <div class="volume-info">
+            <div class="volume-meta">本編<i></i>全4章<i></i>注釈20項</div>
+            <h3>名残の夜</h3>
+            <p>一遍・<wbr>森鷗外・<wbr>マリ・<wbr>キュリー</p>
+            <p class="volume-counts" data-volume="6"><span>本文 9,771字</span><span>注釈 1,889字</span></p>
+          </div>
+        </a>
+      </article>
+      <article class="volume" data-kind="extra">
+        <a class="volume-link" href="yumeutsutsu_vol6_5.html">
+          <div class="cover">
+            <img src="assets/art/vol-6-5-08.jpg" alt="門の内側から、旅立つ父を見送る清少納言" width="1280" height="720" loading="lazy" decoding="async">
+            <span class="volume-tag">六・五の巻</span>
+          </div>
+          <div class="volume-info">
+            <div class="volume-meta">番外編<i></i>全6章<i></i>注釈20項</div>
+            <h3>父の名</h3>
+            <p>清少納言・<wbr>清原元輔</p>
+            <p class="volume-counts" data-volume="6_5"><span>本文 10,376字</span><span>注釈 1,908字</span></p>
+          </div>
+        </a>
+      </article>
+      <article class="volume" data-kind="main">
+        <a class="volume-link" href="yumeutsutsu_vol7.html">
+          <div class="cover">
+            <img src="assets/art/vol-7-06.jpg" alt="利休の茶杓を指でなぞる今井宗久" width="1280" height="720" loading="lazy" decoding="async">
+            <span class="volume-tag">七の巻</span>
+          </div>
+          <div class="volume-info">
+            <div class="volume-meta">本編<i></i>全4章<i></i>注釈20項</div>
+            <h3>松風の夜</h3>
+            <p>芥川龍之介・<wbr>ベートーヴェン・<wbr>今井宗久</p>
+            <p class="volume-counts" data-volume="7"><span>本文 11,097字</span><span>注釈 2,310字</span></p>
+          </div>
+        </a>
+      </article>
+      <article class="volume" data-kind="main">
+        <a class="volume-link" href="yumeutsutsu_vol8.html">
+          <div class="cover">
+            <img src="assets/art/vol-8-04.jpg" alt="ほどいた紐を掲げるフーディーニと、その手首をつかむ平賀源内" width="1280" height="720" loading="lazy" decoding="async">
+            <span class="volume-tag">八の巻</span>
+          </div>
+          <div class="volume-info">
+            <div class="volume-meta">本編<i></i>全4章<i></i>注釈20項</div>
+            <h3>種明かしの夜</h3>
+            <p>平賀源内・<wbr>トーマス・エジソン・<wbr>ハリー・フーディーニ</p>
+            <p class="volume-counts" data-volume="8"><span>本文 10,066字</span><span>注釈 2,586字</span></p>
+          </div>
+        </a>
+      </article>
+      <article class="volume" data-kind="main">
+        <a class="volume-link" href="yumeutsutsu_vol9.html">
+          <div class="cover">
+            <img src="assets/art/vol-9-04.jpg" alt="扇を手にした小町を迎え、炉を囲む妹子、真淵とばく" width="1280" height="720" loading="lazy" decoding="async">
+            <span class="volume-tag">九の巻</span>
+          </div>
+          <div class="volume-info">
+            <div class="volume-meta">本編<i></i>全4章<i></i>注釈20項</div>
+            <h3>夢路の夜</h3>
+            <p>小野妹子・<wbr>賀茂真淵・<wbr>小野小町</p>
+            <p class="volume-counts" data-volume="9"><span>本文 10,172字</span><span>注釈 3,247字</span></p>
+          </div>
+        </a>
+      </article>
+      </div>
+    </section>
+    <section class="shelf-section" id="shelf" aria-labelledby="shelf-title">
+      <div class="wrap shelf-layout">
+        <div class="shelf-copy"><h2 id="shelf-title">ばくの棚</h2>
+          <p>客が去ったあと、茶屋には小さな品が残ります。<br>棚に並んだ品から、その夜の物語へ。</p>
+          <ul class="keepsakes">
+            <li><a href="yumeutsutsu_vol1.html"><span>赤い落ち葉</span><small>一の巻</small></a></li>
+            <li><a href="yumeutsutsu_vol2.html"><span>手ぬぐい</span><small>二の巻</small></a></li>
+            <li><a href="yumeutsutsu_vol3.html"><span>紙の切れ端</span><small>三の巻</small></a></li>
+            <li><a href="yumeutsutsu_vol4.html"><span>竹の茶杓</span><small>四の巻</small></a></li>
+          </ul>
+        </div>
+        <div class="shelf-art">
+          <img src="assets/art/shelf.jpg" width="1280" height="720" loading="lazy" alt="ばくの棚。右から、赤い落ち葉、手ぬぐい、紙の切れ端、竹の茶杓">
+          <a class="object leaf" href="yumeutsutsu_vol1.html" aria-label="赤い落ち葉から一の巻へ"></a>
+          <a class="object cloth" href="yumeutsutsu_vol2.html" aria-label="手ぬぐいから二の巻へ"></a>
+          <a class="object scrap" href="yumeutsutsu_vol3.html" aria-label="紙の切れ端から三の巻へ"></a>
+          <a class="object scoop" href="yumeutsutsu_vol4.html" aria-label="竹の茶杓から四の巻へ"></a>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer><div class="wrap footer-row"><a class="brand" href="#top"><span class="seal" aria-hidden="true">夢</span><span>夢うつつ茶屋</span></a><a class="footer-link" href="#top">表紙の先頭へ</a></div></footer>
+</body>
+</html>

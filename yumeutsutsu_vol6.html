@@ -1,0 +1,558 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f3e8">
+  <title>夢うつつ茶屋 六の巻 ～名残の夜～</title>
+  <link rel="stylesheet" href="reader.css" id="page-style">
+  <script data-runtime="reader.js">
+    (() => {
+      const runtime = document.currentScript.dataset.runtime;
+      const preference = "yumeutsutsu.asset-revision";
+      const url = new URL(location.href);
+      let revision = url.searchParams.get("assets");
+      try {
+        revision ??= sessionStorage.getItem(preference);
+      } catch {}
+      const resource = (path) => /^\d{13}$/.test(revision) ? path + "?v=" + revision : path;
+      const style = document.getElementById("page-style");
+      style.href = resource(style.getAttribute("href"));
+
+      document.addEventListener("DOMContentLoaded", () => {
+        const refresh = document.querySelector(".refresh-assets");
+        refresh.hidden = false;
+        refresh.addEventListener("click", () => {
+          const version = String(Date.now());
+          try {
+            sessionStorage.setItem(preference, version);
+          } catch {}
+          url.hash = location.hash;
+          url.searchParams.set("assets", version);
+          location.replace(url.href);
+        });
+
+        const script = document.createElement("script");
+        script.src = resource(runtime);
+        document.head.append(script);
+      }, { once: true });
+    })();
+  </script>
+</head>
+<body>
+<a class="skip-link" href="#chapter-1">本文へ移動</a>
+<header class="reader-header">
+  <div class="header-inner">
+    <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true">夢</span><span>夢うつつ茶屋</span></a>
+    <div class="header-nav">
+      <a class="library-link" href="index.html#library"><span class="library-icon" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span>巻の一覧</span></a>
+      <details class="quick-toc"><summary>章目次</summary><nav class="quick-nav" aria-label="章目次">
+<a href="#chapter-1"><small>第一話</small><span>捨聖</span></a>
+<a href="#chapter-2"><small>第二話</small><span>名前の話</span></a>
+<a href="#chapter-3"><small>第三話</small><span>見えないもの</span></a>
+<a href="#chapter-4"><small>終章</small><span>名残</span></a>
+      </nav></details>
+
+      <details class="reader-options" hidden>
+        <summary>読書設定</summary>
+        <div class="reader-options-panel">
+          <fieldset>
+            <legend>文字の向き</legend>
+            <div class="writing-options">
+              <label><input type="radio" name="writing" value="vertical" checked><span>縦書き</span></label>
+              <label><input type="radio" name="writing" value="horizontal"><span>横書き</span></label>
+            </div>
+          </fieldset>
+          <button type="button" class="refresh-assets" hidden>JS・CSSを再読み込み</button>
+        </div>
+      </details>
+    </div>
+  </div>
+</header>
+<main>
+  <div class="volume-intro" id="volume"><div class="volume-layout">
+    <div class="volume-copy"><p class="volume-label">六の巻</p><h1>名残の夜</h1>
+    <p class="volume-guests"><ruby>一遍<rp>（</rp><rt>いっぺん</rt><rp>）</rp></ruby>・<ruby>森鷗外<rp>（</rp><rt>もりおうがい</rt><rp>）</rp></ruby>・マリ・キュリー</p>
+    <p class="volume-counts"><span>本文 9,771字</span><span>注釈 1,889字</span></p>
+    <a class="read-start" href="#chapter-1"><span class="book-icon" aria-hidden="true"></span>読みはじめる</a></div>
+    <figure class="volume-plate"><img width="1280" height="720" src="assets/art/vol-6-01.jpg" alt="六の巻 扉　のれんの前に立つ素足の僧の後ろ姿" fetchpriority="high"></figure>
+  </div></div>
+  <div class="reading-layout">
+    <aside class="chapter-rail"><h2>この巻の目次</h2><nav class="rail-nav" aria-label="この巻の目次">
+<a href="#chapter-1"><small>第一話</small><span>捨聖</span></a>
+<a href="#chapter-2"><small>第二話</small><span>名前の話</span></a>
+<a href="#chapter-3"><small>第三話</small><span>見えないもの</span></a>
+<a href="#chapter-4"><small>終章</small><span>名残</span></a>
+    </nav></aside>
+    <article aria-label="六の巻　名残の夜">
+<section class="chapter" aria-labelledby="heading-1">
+<h2 id="heading-1"><span class="part">第一話</span>　<span class="chapter-title"><ruby>捨聖<rp>（</rp><rt>すてひじり</rt><rp>）</rp></ruby></span></h2>
+<p class="strip-help">右から左へ。横スクロールか ← → キーで読み進めます。</p>
+<div class="reading-strip prose-strip" id="chapter-1" role="region" aria-labelledby="heading-1" tabindex="0">
+<div class="prose vertical-flow">
+<p class="prose-title" aria-hidden="true">六の巻</p>
+<p class="prose-title" aria-hidden="true">第一話　<ruby>捨聖<rp>（</rp><rt>すてひじり</rt><rp>）</rp></ruby></p>
+<p class="scene">一</p>
+<p>気がつくと、僧は見知らぬ道に立っていた。</p>
+<p>さっきまで、浜に近い御堂の板の間で念仏をとなえていたはずである。潮のにおいが、まだ衣のどこかに残っている。</p>
+<p>僧は自分の足もとを見た。素足だった。それはいつものことなので、べつに驚きはしなかった。土はひんやりとしていて、やわらかかった。</p>
+<p>やせて、背の高い僧である。<ruby>墨染<rp>（</rp><rt>すみぞめ</rt><rp>）</rp></ruby>めの衣はすり切れて、袖口からは糸がほつれて垂れていた。頭には短い髪がうっすらとのびている。持ち物らしいものは、何ひとつ見あたらない。<sup><a class="note-ref" id="ref-v6c1n1" href="#v6c1n1" aria-label="注釈 一　一遍">一</a></sup></p>
+<p>行く手に灯がひとつ、ともっていた。</p>
+<p>僧はぺたぺたと素足の音をさせて、灯のほうへ歩いていった。</p>
+<p>藍色ののれんが掛かっていた。真ん中に白い輪があり、その中で鼻の長い獣が丸くなっている。</p>
+<p>僧はのれんを見上げた。しばらく見上げていた。それから、顔じゅうをくしゃくしゃにして、にっこりと笑った。</p>
+<p class="dialogue">「よい顔じゃ」</p>
+<figure class="illust-img"><img width="1280" height="720" src="assets/art/vol-6-02.jpg" alt="素足でのれんの紋を見上げ、にこにこする一遍" loading="lazy" decoding="async"><figcaption aria-hidden="true">素足でのれんの紋を見上げ、にこにこする一遍</figcaption></figure>
+<p>僧は、のれんに向かって、ていねいに手を合わせた。それから、のれんを分けて、中へ入った。</p>
+<p class="dialogue">「いらっしゃい。よく来たねぇ」</p>
+<p><ruby>囲炉裏<rp>（</rp><rt>いろり</rt><rp>）</rp></ruby>の向こうで丸い獣が顔を上げた。のれんの紋と同じ、鼻の長い顔である。</p>
+<p>僧は獣の顔とのれんとを見くらべて、また、にっこりした。</p>
+<p class="dialogue">「やはり、よい顔じゃ」</p>
+<p class="scene">二</p>
+<p>床に切った囲炉裏の上では<ruby>自在鉤<rp>（</rp><rt>じざいかぎ</rt><rp>）</rp></ruby>から<ruby>鉄瓶<rp>（</rp><rt>てつびん</rt><rp>）</rp></ruby>が下がり、しゅんしゅんと湯気を立てていた。僧は衣の裾をはらいもせずに、そのまま、すとんと腰をおろした。</p>
+<p class="dialogue">「ぼくは、ばく。ここの主だよぉ。夢を食べる獣なんだねぇ」</p>
+<p>ばくは、少しだけ胸をそらした。たいていのお客はここで目を丸くする。</p>
+<p>僧は、目を丸くしなかった。</p>
+<p class="dialogue">「そうか。夢を食うか」</p>
+<p class="dialogue">「……驚かないのかい」</p>
+<p class="dialogue">「人も食う。獣も食う。夢を食う者がおっても、よかろう」</p>
+<p>あんまりあっさりしているので、ばくのほうが、拍子抜けしてしまった。そらした胸が、しおしおともとにもどった。</p>
+<p class="dialogue">「お坊さんは、どちらから来たのかなぁ」</p>
+<p class="dialogue">「どちらからでもない。あちらこちらを、歩いておる」</p>
+<p class="dialogue">「お荷物は」</p>
+<p class="dialogue">「ない」</p>
+<p>僧は、空っぽの両手をひらひらと振ってみせた。</p>
+<p class="dialogue">「家も捨てた。寺も持たぬ。身ひとつで来た。軽うて、よいぞ」</p>
+<p>そう言って、僧は、楽しそうに声を立てて笑った。</p>
+<p>ばくは僧の足もとに目をやった。土ぼこりで白くなった素足の指が、囲炉裏の火にあたって、気持ちよさそうにひらいたり閉じたりしている。</p>
+<p class="dialogue">「お履きものも、ないのかい」</p>
+<p class="dialogue">「ない。足の裏が、いちばんよい履きものじゃ。石の冷たいのも、草のやわらかいのも、みな、よう分かる」</p>
+<p class="dialogue">「冷たくないのかなぁ」</p>
+<p class="dialogue">「冷たい。だから、火がありがたい」</p>
+<p>僧は足の裏を火のほうへ向けて、うれしそうに目を細めた。ばくは、なんだか自分の足の裏まであたたかくなったような気がして、ふわふわの足を、そっと火のほうへのばしてみた。</p>
+<p class="dialogue">「ほんとだねぇ。ありがたいねぇ」</p>
+<p class="dialogue">「そうじゃろう」</p>
+<p>僧と獣は、並んで足の裏をあぶりながら、しばらく、にこにこしていた。</p>
+<p class="scene">三</p>
+<p>ばくは<ruby>急須<rp>（</rp><rt>きゅうす</rt><rp>）</rp></ruby>に湯をそそいで、<ruby>茶碗<rp>（</rp><rt>ちゃわん</rt><rp>）</rp></ruby>にお茶をついだ。青い香りが、ふわりと立った。</p>
+<p class="dialogue">「どうぞ。あったまるよぉ」</p>
+<p>僧は茶碗を両手で受けとった。すぐには飲まなかった。茶碗を目の高さに捧げて、目を閉じ、口のなかで何かとなえた。それから、ようやくひと口すすった。<sup><a class="note-ref" id="ref-v6c1n2" href="#v6c1n2" aria-label="注釈 二　茶">二</a></sup></p>
+<p class="dialogue">「ありがたい」</p>
+<p>僧はもうひと口すすると、また茶碗を拝んだ。飲み終えると、空になった茶碗を膝の前に置いて、それも拝んだ。</p>
+<p>それからくるりと、ばくのほうを向いて、ばくにも手を合わせた。</p>
+<figure class="illust-img"><img width="1280" height="720" src="assets/art/vol-6-03.jpg" alt="囲炉裏端で茶碗を両手で拝む一遍と、照れるばく" loading="lazy" decoding="async"><figcaption aria-hidden="true">囲炉裏端で茶碗を両手で拝む一遍と、照れるばく</figcaption></figure>
+<p class="dialogue">「ちょ、ちょっと、ぼくまで拝まなくていいんだよぉ」</p>
+<p>ばくは、ふわふわの手をぱたぱたと振った。鼻の先が、ほんのり赤くなっていた。</p>
+<p class="dialogue">「茶をくれた者を拝んで、何が悪い」</p>
+<p class="dialogue">「悪くはないけどねぇ。なんだか、くすぐったいんだねぇ」</p>
+<p>僧は、楽しそうに笑った。それから、思い出したように、衣の懐に手を入れた。</p>
+<p class="dialogue">「お代のかわりに、これを」</p>
+<p>懐の中をごそごそと探る。右を探り、左を探り、もう一度右を探った。</p>
+<p>手は、何もつかまずに出てきた。</p>
+<p class="dialogue">「……ないのう」</p>
+<p class="dialogue">「何を、探してたんだい」</p>
+<p class="dialogue">「札じゃ。念仏の札を、会う人ごとに配って歩いておる。ここにも、たんと入っておったはずだが」<sup><a class="note-ref" id="ref-v6c1n3" href="#v6c1n3" aria-label="注釈 三　念仏の札">三</a></sup></p>
+<p>僧は空っぽの懐をのぞきこんで、首をかしげた。それから、ぽんと膝を打って笑いだした。</p>
+<p class="dialogue">「そうじゃ。このところ、何もかも手放したのであった。札まで、みな配ってしもうたらしい」</p>
+<p class="dialogue">「お代は、いらないんだよぉ」</p>
+<p class="dialogue">「それは、すまぬ。では、かわりに拝んでおこう」</p>
+<p class="dialogue">「それは、もういいんだよぉ」</p>
+<p class="scene">四</p>
+<p>僧は火を見ながら、こともなげに言った。</p>
+<p class="dialogue">「書物も、焼いた」</p>
+<p class="dialogue">「書物を？」</p>
+<p class="dialogue">「持っておった経やら、書きつけやら、みな焼いた。手もとにあると、つい頼りたくなる。もう、要らぬ。身が軽うなった」<sup><a class="note-ref" id="ref-v6c1n4" href="#v6c1n4" aria-label="注釈 四　書物を焼く">四</a></sup></p>
+<p>ばくは、すぐには返事をしなかった。</p>
+<p>鉄瓶の湯が、しゅんしゅんと鳴っていた。ばくは、ふわふわの手を膝の上でそろえて、いつもより少しだけ、まじめな声で聞いた。</p>
+<p class="dialogue">「焼いたら、書いてあったことは、どこへ行くんだい」</p>
+<p>僧は、ばくの顔を見た。それから、顔じゅうをくしゃくしゃにした。</p>
+<p class="dialogue">「<ruby>南無阿弥陀仏<rp>（</rp><rt>なむあみだぶつ</rt><rp>）</rp></ruby>になった」</p>
+<p class="dialogue">「なむあみだぶつに」</p>
+<p class="dialogue">「そうじゃ。書いてあったことも、読んだわしも、みな、南無阿弥陀仏になってしもうた。どこへも行かぬ。どこにでもある」</p>
+<p>僧は、からからと笑った。</p>
+<p>ばくは、「そうかぁ」とだけ言った。それから、ちらりと、壁ぎわの棚に目をやった。</p>
+<p>赤い落ち葉が一枚。たたんだ手ぬぐい。竹の<ruby>茶杓<rp>（</rp><rt>ちゃしゃく</rt><rp>）</rp></ruby>。小さな赤いかけら。そのあいだに、細長い紙の切れ端が一枚、裏を上にして伏せてある。</p>
+<p>ばくは、その紙を、ほんのひと息のあいだだけ見ていた。それから、何ごともなかったように、<ruby>火箸<rp>（</rp><rt>ひばし</rt><rp>）</rp></ruby>で炭をととのえた。</p>
+<p class="dialogue">「お茶、もう一杯どうかなぁ」</p>
+<p class="dialogue">「いただこう」</p>
+<p>僧が茶碗を差し出し、ばくが急須をかたむけた、そのときだった。</p>
+<p>表で、こつ、こつ、と、きちんとした足音が近づいてきた。足音は、のれんの前で、ぴたりと止まった。</p>
+<p class="dialogue">「ごめん」</p>
+<p>張りのある、落ちついた声だった。</p>
+<a class="chapter-continuation" href="#chapter-2">
+  <span>次の話へ</span><strong>名前の話</strong>
+</a>
+</div>
+</div>
+<details class="chapter-notes" open>
+<summary><span class="notes-title">第一話の注釈</span><span class="note-count">（4件）</span></summary>
+<div class="reading-strip notes-strip" role="region" aria-label="章末の注釈" tabindex="0">
+<dl class="vertical-flow">
+<div><dt id="v6c1n1"><span class="note-name">一　<ruby>一遍<rp>（</rp><rt>いっぺん</rt><rp>）</rp></ruby></span><a class="back-ref" href="#ref-v6c1n1" aria-label="注釈 一　一遍 の本文へ">本文へ</a></dt>
+<dd><span class="tag hist">史料</span>一遍は鎌倉時代の僧で、延応元年（一二三九）に伊予国（今の愛媛県）で生まれました。のちに<ruby>時宗<rp>（</rp><rt>じしゅう</rt><rp>）</rp></ruby>と呼ばれる教えの祖です。家も持ち物も捨てて、後半生を、諸国をめぐる旅（遊行）に費やし、人々から「<ruby>捨聖<rp>（</rp><rt>すてひじり</rt><rp>）</rp></ruby>」と呼ばれました。<ruby>正応<rp>（</rp><rt>しょうおう</rt><rp>）</rp></ruby>二年（一二八九）の旧暦八月、兵庫の観音堂で亡くなりました。本作では、数えで五十一歳としています。</dd></div>
+<div><dt id="v6c1n2"><span class="note-name">二　茶</span><a class="back-ref" href="#ref-v6c1n2" aria-label="注釈 二　茶 の本文へ">本文へ</a></dt>
+<dd><span class="tag hist">時代考証</span>鎌倉時代のはじめ、<ruby>宋<rp>（</rp><rt>そう</rt><rp>）</rp></ruby>から帰った栄西が茶の効用を説く『喫茶養生記』を著し、茶は寺院を中心に広まっていきました。<ruby>一遍<rp>（</rp><rt>いっぺん</rt><rp>）</rp></ruby>の時代の僧にとって、茶はまったく見知らぬものではなかったと考えられます。</dd></div>
+<div><dt id="v6c1n3"><span class="note-name">三　念仏の札</span><a class="back-ref" href="#ref-v6c1n3" aria-label="注釈 三　念仏の札 の本文へ">本文へ</a></dt>
+<dd><span class="tag hist">史料</span><ruby>一遍<rp>（</rp><rt>いっぺん</rt><rp>）</rp></ruby>は、「<ruby>南無阿弥陀仏<rp>（</rp><rt>なむあみだぶつ</rt><rp>）</rp></ruby>　決定往生六十万人」と刷った札を、出会った人々に配って歩きました。これを<ruby>賦算<rp>（</rp><rt>ふさん</rt><rp>）</rp></ruby>といいます。</dd></div>
+<div><dt id="v6c1n4"><span class="note-name">四　書物を焼く</span><a class="back-ref" href="#ref-v6c1n4" aria-label="注釈 四　書物を焼く の本文へ">本文へ</a></dt>
+<dd><span class="tag hist">史料</span>弟子の<ruby>聖戒<rp>（</rp><rt>しょうかい</rt><rp>）</rp></ruby>がまとめた『<ruby>一遍聖絵<rp>（</rp><rt>いっぺんひじりえ</rt><rp>）</rp></ruby>』によると、<ruby>一遍<rp>（</rp><rt>いっぺん</rt><rp>）</rp></ruby>は<ruby>正応<rp>（</rp><rt>しょうおう</rt><rp>）</rp></ruby>二年の旧暦八月十日、持っていた書物を、<ruby>阿弥陀経<rp>（</rp><rt>あみだきょう</rt><rp>）</rp></ruby>を読みながら自らの手で焼き、「一代聖教みな尽きて、<ruby>南無阿弥陀仏<rp>（</rp><rt>なむあみだぶつ</rt><rp>）</rp></ruby>になりはてぬ」と言ったといいます。</dd></div>
+</dl>
+</div>
+</details>
+</section>
+<section class="chapter" aria-labelledby="heading-2">
+<h2 id="heading-2"><span class="part">第二話</span>　<span class="chapter-title">名前の話</span></h2>
+<p class="strip-help">右から左へ。横スクロールか ← → キーで読み進めます。</p>
+<div class="reading-strip prose-strip" id="chapter-2" role="region" aria-labelledby="heading-2" tabindex="0">
+<div class="prose vertical-flow">
+<p class="prose-title" aria-hidden="true">第二話　名前の話</p>
+<p class="scene">一</p>
+<p>のれんが、きちんと半分だけ持ち上がった。</p>
+<p>入ってきたのは、口ひげをたくわえた老紳士だった。着流しに羽織をかさね、手には帽子を持っている。背すじはまっすぐにのびていて、足の運びにも、むだがひとつもなかった。</p>
+<p>老紳士は、のれんを片手で押さえたまま、うしろを振りかえった。</p>
+<p class="dialogue">「どうぞ、お先に」</p>
+<p>老紳士のうしろから小柄な婦人が入ってきた。黒い簡素な服に白い髪をうしろでひっつめている。婦人はありがとう、と短く言うと、茶屋の中をぐるりと見まわした。<ruby>梁<rp>（</rp><rt>はり</rt><rp>）</rp></ruby>、灯、<ruby>囲炉裏<rp>（</rp><rt>いろり</rt><rp>）</rp></ruby>、<ruby>鉄瓶<rp>（</rp><rt>てつびん</rt><rp>）</rp></ruby>。まるで、目で寸法を測っているような見方だった。</p>
+<p class="dialogue">「……実験室では、ないわね」</p>
+<p class="dialogue">「お茶屋さんだよぉ。ぼくは、ばく。ここの主なんだねぇ」</p>
+<p>婦人は、ばくを見た。老紳士も、ばくを見た。</p>
+<p>老紳士は、ほんの少しだけ眉を動かした。それきり、顔色は変えなかった。</p>
+<p class="dialogue">「夜分に失礼する。どうも、道を違えたらしい」</p>
+<p class="dialogue">「ぼく、夢を食べる獣なんだよぉ」</p>
+<p>ばくは、今度こそ驚いてもらおうと、胸をそらした。</p>
+<p>婦人は、驚かなかった。そのかわり、首をかしげた。</p>
+<p class="dialogue">「夢を。それは、どうやって量るの？　重さで？　それとも、長さで？」</p>
+<p class="dialogue">「……量ったこと、ないねぇ」</p>
+<p>囲炉裏ばたで僧が、からからと笑った。ばくの胸は、またしおしおと、もとにもどった。</p>
+<p class="scene">二</p>
+<p>二人が腰をおろすと、婦人が先に名のった。</p>
+<p class="dialogue">「マリ・キュリーです。パリで、物理と化学の研究をしています」</p>
+<p>老紳士が、はっと顔を上げた。</p>
+<p>それから、すっと立ち上がった。帽子を胸に当て、婦人に向かって、深々と頭を下げた。</p>
+<p class="dialogue">「あなたが、あのキュリー夫人ですか」<sup><a class="note-ref" id="ref-v6c2n1" href="#v6c2n1" aria-label="注釈 一　マリ・キュリー">一</a></sup></p>
+<figure class="illust-img"><img width="1280" height="720" src="assets/art/vol-6-04.jpg" alt="帽子を胸に当てて頭を下げる鷗外と、目を丸くするキュリー夫人" loading="lazy" decoding="async"><figcaption aria-hidden="true">帽子を胸に当てて頭を下げる鷗外と、目を丸くするキュリー夫人</figcaption></figure>
+<p>キュリー夫人は、目を丸くした。</p>
+<p class="dialogue">「わたしを、ご存じなの？　あなたのお国は、ずいぶん遠いところのように見えるけれど」</p>
+<p class="dialogue">「ラジウムのことは、わが国の新聞にも、くり返し出ました。科学に縁のない者でも、お名前は存じております」</p>
+<p>老紳士は、居ずまいを正して座りなおした。</p>
+<p class="dialogue">「<ruby>森林太郎<rp>（</rp><rt>もりりんたろう</rt><rp>）</rp></ruby>と申します。陸軍で軍医をつとめまして、いまは宮内省で、帝室の書物や記録をあずかる役についております」<sup><a class="note-ref" id="ref-v6c2n2" href="#v6c2n2" aria-label="注釈 二　森林太郎">二</a></sup></p>
+<p class="dialogue">「書物の番か」</p>
+<p>僧が、うれしそうに言った。</p>
+<p class="dialogue">「わしは、書物を焼いてきたところじゃ」</p>
+<p>森の口ひげが、ぴくりと動いた。何か言いたそうに口がひらき、そのまま、ゆっくりと閉じた。ばくは、<ruby>急須<rp>（</rp><rt>きゅうす</rt><rp>）</rp></ruby>で口もとを隠して、笑いをこらえた。</p>
+<p class="scene">三</p>
+<p>ばくがお茶をつぐと、キュリー夫人は<ruby>茶碗<rp>（</rp><rt>ちゃわん</rt><rp>）</rp></ruby>の中の葉のかけらをしげしげと眺めた。森はその横顔を、どこかなつかしそうに見ていた。</p>
+<p class="dialogue">「わたしの上の娘も、マリというのです」</p>
+<p>森が、ぽつりと言った。</p>
+<p class="dialogue">「まり？」</p>
+<p class="dialogue">「<ruby>茉莉<rp>（</rp><rt>まり</rt><rp>）</rp></ruby>と書きます。花の名です。子どもたちには、外国へ行っても呼んでもらいやすい名前を付けました。息子の<ruby>於菟<rp>（</rp><rt>おと</rt><rp>）</rp></ruby>は、オットー。娘の茉莉と<ruby>杏奴<rp>（</rp><rt>あんぬ</rt><rp>）</rp></ruby>は、マリーとアンヌ。それから類、ルイ」<sup><a class="note-ref" id="ref-v6c2n3" href="#v6c2n3" aria-label="注釈 三　子どもたちの名前">三</a></sup></p>
+<p>子どもの名前をひとつ言うたびに、森の目尻が、少しずつ下がっていった。さっきまでの堅い顔が、うそのようだった。</p>
+<p>キュリー夫人は、ふっと吹き出した。</p>
+<p class="dialogue">「では、わたしと同じ名前ですね」</p>
+<p class="dialogue">「おそれいります」</p>
+<p class="dialogue">「いいえ、うれしいわ。極東に、もうひとりのマリがいるなんて」</p>
+<p>キュリー夫人は茶碗を両手で包んだ。</p>
+<p class="dialogue">「わたしも、生まれたときは、マリアでした。ワルシャワで生まれて、パリへ来てから、マリになったの」<sup><a class="note-ref" id="ref-v6c2n4" href="#v6c2n4" aria-label="注釈 四　マリア">四</a></sup></p>
+<p class="dialogue">「名前は、国を渡ると変わるものですな」</p>
+<p class="dialogue">「ええ。でも、名前は大事です」</p>
+<p>キュリー夫人の声が、少しだけ低くなった。</p>
+<p class="dialogue">「夫といっしょに、はじめて新しい元素を見つけたとき、わたしは、それに故郷の名前を付けました。ポロニウム。ポーランドの名前です」</p>
+<p class="dialogue">「ポーランド」</p>
+<p class="dialogue">「そのころ、ポーランドという国は、地図の上にありませんでした。まわりの国に分けられてしまって。だから、せめて名前だけでも、どこかに残しておきたかったのです」<sup><a class="note-ref" id="ref-v6c2n5" href="#v6c2n5" aria-label="注釈 五　ポロニウム">五</a></sup></p>
+<p>森は、しばらく黙っていた。それから、静かに頭を下げた。</p>
+<p class="dialogue">「よい名を、付けられた」</p>
+<p class="scene">四</p>
+<p class="dialogue">「名前といえば」</p>
+<p>森が、少し照れたように言った。</p>
+<p class="dialogue">「わたしにも、二つあります。役所では森林太郎ですが、夜に小説などを書くときは、<ruby>鷗外<rp>（</rp><rt>おうがい</rt><rp>）</rp></ruby>と名のっております」<sup><a class="note-ref" id="ref-v6c2n6" href="#v6c2n6" aria-label="注釈 六　「鷗」の字">六</a></sup></p>
+<p class="dialogue">「おうがい」</p>
+<p class="dialogue">「筆の名です。昼と夜とで、名前を使い分けておりまして」</p>
+<p class="dialogue">「まあ。二人ぶん、働いているのね」</p>
+<p>キュリー夫人が感心すると、鷗外は、口ひげの下で、まんざらでもなさそうな顔をした。</p>
+<p>みなの目が、自然と、僧のほうへ向いた。</p>
+<p>僧は手をひらひらと振った。</p>
+<p class="dialogue">「わしは、名もいらぬ。……とはいえ、人が呼ぶ名はある。<ruby>一遍<rp>（</rp><rt>いっぺん</rt><rp>）</rp></ruby>じゃ」</p>
+<p>鷗外の目が、ほんの一瞬、大きく見ひらかれた。</p>
+<p>素足。すり切れた<ruby>墨染<rp>（</rp><rt>すみぞめ</rt><rp>）</rp></ruby>め。札。焼いた書物。鷗外の目は、一遍の足の先から頭まで、ひと息になぞった。それから、何ごともなかったように、茶碗に目を落とした。何も言わなかった。</p>
+<p>一遍は、そんなことには気づかずに、うれしそうに膝をたたいた。</p>
+<p class="dialogue">「茉莉どのに、マリどの。オットーに、アンヌに、ルイ。よい名ばかりじゃ。うれしゅうなってきた」</p>
+<p>そう言うが早いか、一遍は、ひょいと立ち上がった。</p>
+<p class="dialogue">「<ruby>南無阿弥陀仏<rp>（</rp><rt>なむあみだぶつ</rt><rp>）</rp></ruby>、南無阿弥陀仏」</p>
+<p>素足が、床を、とん、と踏んだ。とん、とん、ととん。一遍は、念仏をとなえながら、囲炉裏のまわりを踊りはじめた。<sup><a class="note-ref" id="ref-v6c2n7" href="#v6c2n7" aria-label="注釈 七　踊り念仏">七</a></sup></p>
+<p>キュリー夫人は、目をぱちくりさせた。それから、一遍の足に合わせて、ぱん、ぱん、と手をたたきはじめた。手拍子は、時計のように正確だった。</p>
+<p>鷗外は渋い顔をしていた。渋い顔のまま、懐から<ruby>扇子<rp>（</rp><rt>せんす</rt><rp>）</rp></ruby>を出して、膝を、ぱちり、ぱちりと打ちはじめた。</p>
+<p>ばくは、気がつくと、体を右へ左へ、ゆらゆらとゆらしていた。</p>
+<figure class="illust-img"><img width="1280" height="720" src="assets/art/vol-6-05.jpg" alt="踊り念仏で床を踏み鳴らす一遍と、手拍子のキュリー夫人、扇子で膝を打つ鷗外" loading="lazy" decoding="async"><figcaption aria-hidden="true">踊り念仏で床を踏み鳴らす一遍と、手拍子のキュリー夫人、扇子で膝を打つ鷗外</figcaption></figure>
+<p class="dialogue">「<ruby>上人<rp>（</rp><rt>しょうにん</rt><rp>）</rp></ruby>、拍子が、だんだん速うなっております」</p>
+<p class="dialogue">「速うなるのが、よいのじゃ」</p>
+<p class="dialogue">「マダム、手拍子が、少々正確すぎますな」</p>
+<p class="dialogue">「拍子は、正確なほうがいいわ」</p>
+<p>鷗外の扇子は、文句を言いながらも、少しも休まなかった。</p>
+<p>とん、とん、ととん、ととん。床が鳴り、鉄瓶のふたが、かたかたと鳴った。ばくの鼻も、拍子に合わせて、ぴょこぴょこと上下した。</p>
+<p>やがて一遍は、ひときわ高く床を踏み鳴らすと、そのまま、ばたりとあおむけに倒れた。</p>
+<p>大の字だった。</p>
+<p class="dialogue">「ああ、うれしい。ああ、おかしい」</p>
+<p>一遍は、天井を見上げて、腹をかかえて笑った。その笑い声が、いつまでも、茶屋の梁にひびいていた。</p>
+<a class="chapter-continuation" href="#chapter-3">
+  <span>次の話へ</span><strong>見えないもの</strong>
+</a>
+</div>
+</div>
+<details class="chapter-notes" open>
+<summary><span class="notes-title">第二話の注釈</span><span class="note-count">（7件）</span></summary>
+<div class="reading-strip notes-strip" role="region" aria-label="章末の注釈" tabindex="0">
+<dl class="vertical-flow">
+<div><dt id="v6c2n1"><span class="note-name">一　マリ・キュリー</span><a class="back-ref" href="#ref-v6c2n1" aria-label="注釈 一　マリ・キュリー の本文へ">本文へ</a></dt>
+<dd><span class="tag hist">史料</span>マリ・キュリーは一八六七年、ポーランドのワルシャワで生まれた物理学者・化学者です。パリで学び、夫ピエール・キュリーとともに放射能の研究を進めました。一九〇三年にノーベル物理学賞を、一九一一年にノーベル化学賞を受けています。本作では、六十六歳としています。</dd></div>
+<div><dt id="v6c2n2"><span class="note-name">二　<ruby>森林太郎<rp>（</rp><rt>もりりんたろう</rt><rp>）</rp></ruby></span><a class="back-ref" href="#ref-v6c2n2" aria-label="注釈 二　森林太郎 の本文へ">本文へ</a></dt>
+<dd><span class="tag hist">史料</span><ruby>森鷗外<rp>（</rp><rt>もりおうがい</rt><rp>）</rp></ruby>は一八六二年、<ruby>石見国<rp>（</rp><rt>いわみのくに</rt><rp>）</rp></ruby>の<ruby>津和野<rp>（</rp><rt>つわの</rt><rp>）</rp></ruby>（今の島根県）に生まれました。本名は森林太郎です。陸軍の軍医として、軍医総監、陸軍省医務局長まで務めました。晩年は帝室博物館総長と、皇室の書物や記録を扱う<ruby>図書寮<rp>（</rp><rt>ずしょりょう</rt><rp>）</rp></ruby>の長である<ruby>図書頭<rp>（</rp><rt>ずしょのかみ</rt><rp>）</rp></ruby>を兼ねていました。本作では、六十歳としています。</dd></div>
+<div><dt id="v6c2n3"><span class="note-name">三　子どもたちの名前</span><a class="back-ref" href="#ref-v6c2n3" aria-label="注釈 三　子どもたちの名前 の本文へ">本文へ</a></dt>
+<dd><span class="tag hist">史料</span><ruby>鷗外<rp>（</rp><rt>おうがい</rt><rp>）</rp></ruby>は、子どもたちに、外国の人にも呼びやすい名前を付けました。<ruby>於菟<rp>（</rp><rt>おと</rt><rp>）</rp></ruby>はオットー、<ruby>茉莉<rp>（</rp><rt>まり</rt><rp>）</rp></ruby>はマリー、<ruby>杏奴<rp>（</rp><rt>あんぬ</rt><rp>）</rp></ruby>はアンヌ、類はルイにちなむとされます。</dd></div>
+<div><dt id="v6c2n4"><span class="note-name">四　マリア</span><a class="back-ref" href="#ref-v6c2n4" aria-label="注釈 四　マリア の本文へ">本文へ</a></dt>
+<dd><span class="tag hist">史料</span>キュリー夫人の生まれたときの名前は、マリア・スクウォドフスカです。一八九一年にパリへ出て学び、フランスでは「マリ」と呼ばれるようになりました。</dd></div>
+<div><dt id="v6c2n5"><span class="note-name">五　ポロニウム</span><a class="back-ref" href="#ref-v6c2n5" aria-label="注釈 五　ポロニウム の本文へ">本文へ</a></dt>
+<dd><span class="tag hist">史料</span>一八九八年、キュリー夫妻は新しい元素を見つけ、ポーランドにちなんで「ポロニウム」と名づけました。当時ポーランドはロシア、プロイセン、オーストリアに分割されていて、独立した国としては地図の上にありませんでした。</dd></div>
+<div><dt id="v6c2n6"><span class="note-name">六　「鷗」の字</span><a class="back-ref" href="#ref-v6c2n6" aria-label="注釈 六　「鷗」の字 の本文へ">本文へ</a></dt>
+<dd><span class="tag hist">時代考証</span><ruby>鷗外<rp>（</rp><rt>おうがい</rt><rp>）</rp></ruby>は、筆名に「鷗」の字を使っていました。今は略した「鴎」の字で書かれることも多いのですが、本作では本人の使っていた「鷗」で書いています。</dd></div>
+<div><dt id="v6c2n7"><span class="note-name">七　踊り念仏</span><a class="back-ref" href="#ref-v6c2n7" aria-label="注釈 七　踊り念仏 の本文へ">本文へ</a></dt>
+<dd><span class="tag hist">史料</span>『<ruby>一遍聖絵<rp>（</rp><rt>いっぺんひじりえ</rt><rp>）</rp></ruby>』によると、<ruby>一遍<rp>（</rp><rt>いっぺん</rt><rp>）</rp></ruby>が踊り念仏をはじめたのは、弘安二年（一二七九）、信濃国の佐久郡でのことです。念仏をとなえながら、鉦をたたき、床を踏み鳴らして踊るもので、のちには踊るための舞台まで設けられ、大勢の人が集まりました。</dd></div>
+</dl>
+</div>
+</details>
+</section>
+<section class="chapter" aria-labelledby="heading-3">
+<h2 id="heading-3"><span class="part">第三話</span>　<span class="chapter-title">見えないもの</span></h2>
+<p class="strip-help">右から左へ。横スクロールか ← → キーで読み進めます。</p>
+<div class="reading-strip prose-strip" id="chapter-3" role="region" aria-labelledby="heading-3" tabindex="0">
+<div class="prose vertical-flow">
+<p class="prose-title" aria-hidden="true">第三話　見えないもの</p>
+<p class="scene">一</p>
+<p><ruby>一遍<rp>（</rp><rt>いっぺん</rt><rp>）</rp></ruby>がようやく起きあがって、火のそばに座りなおすと、茶屋は、さっきまでのにぎやかさがうそのように、しんとした。</p>
+<p><ruby>鉄瓶<rp>（</rp><rt>てつびん</rt><rp>）</rp></ruby>の湯が、しゅんしゅんと鳴っている。</p>
+<p>キュリー夫人は<ruby>茶碗<rp>（</rp><rt>ちゃわん</rt><rp>）</rp></ruby>を両手で包んで、火を見ていた。灯に照らされた指先に、淡いやけどの跡が、いくつも見えた。</p>
+<p class="dialogue">「マリさんは、何を見つけた人なのかなぁ」</p>
+<p>ばくが聞くと、キュリー夫人は、少し考えてから答えた。</p>
+<p class="dialogue">「目に見えないものです」</p>
+<p class="dialogue">「見えないもの？」</p>
+<p class="dialogue">「ある石から、目には見えない何かが、ずっと出ているの。光でもないのに、写真の板を黒くする。空気に、ほんの少しだけ電気を通す。わたしは、その少しを、毎日、測りました。それが、どの石から、どれだけ出ているのかを」</p>
+<p class="dialogue">「見えないのに、測れるのかい」</p>
+<p class="dialogue">「見えないから、測るのよ」</p>
+<p>キュリー夫人は、ほほえんだ。</p>
+<p class="dialogue">「夫と二人で、古い物置を借りて、仕事をしました。屋根からは雨がもれて、冬は凍えるほど寒かった。何トンもの鉱石のくずを大きな鍋で煮て、わたしは一日じゅう、自分の背丈ほどもある鉄の棒で、それをかき混ぜていました」<sup><a class="note-ref" id="ref-v6c3n1" href="#v6c3n1" aria-label="注釈 一　物置の実験室">一</a></sup></p>
+<p class="dialogue">「何トンも」</p>
+<p><ruby>鷗外<rp>（</rp><rt>おうがい</rt><rp>）</rp></ruby>が、思わずくり返した。</p>
+<p class="dialogue">「それで取れたのは、ほんのひとつまみ」</p>
+<p>キュリー夫人は、両手を、小さな器のように合わせてみせた。</p>
+<p class="dialogue">「夜、ときどき、夫と二人で、その物置にもどったの。灯を消すとね、棚の上で、小さなガラスの管が、ぼうっと光っているのよ。青白く、かすかに。暗い中に、ぽつり、ぽつりと」</p>
+<figure class="illust-img"><img width="1280" height="720" src="assets/art/vol-6-06.jpg" alt="合わせた手の上のかすかな光を語るキュリー夫人" loading="lazy" decoding="async"><figcaption aria-hidden="true">合わせた手の上のかすかな光を語るキュリー夫人</figcaption></figure>
+<p>合わせた手のひらの上を、キュリー夫人は、じっと見つめていた。そこに、まだ、あのかすかな光が浮かんでいるかのようだった。</p>
+<p class="dialogue">「妖精の明かりみたいだ、って、ピエールと言いあったわ。二人で黙って、いつまでも見ていた」<sup><a class="note-ref" id="ref-v6c3n2" href="#v6c3n2" aria-label="注釈 二　妖精の明かり">二</a></sup></p>
+<p>声が、少しだけふるえた。</p>
+<p>キュリー夫人は、合わせていた手をほどいて、目もとをそっとぬぐった。</p>
+<p class="dialogue">「ごめんなさい。あの光は、ほんとうに、きれいだったの」</p>
+<p>だれも、何も言わなかった。一遍は、目を閉じて、静かに手を合わせていた。鷗外は、膝の上で<ruby>扇子<rp>（</rp><rt>せんす</rt><rp>）</rp></ruby>を握ったまま、じっと火を見ていた。</p>
+<p>ばくはキュリー夫人の茶碗に、黙ってお茶を足した。</p>
+<p class="scene">二</p>
+<p class="dialogue">「わたしの仕事は、もっと地味なものです」</p>
+<p>しばらくして、鷗外が口をひらいた。</p>
+<p class="dialogue">「昼は、役所に勤める。夜、家にもどってから、机に向かって書く。若いころから、ずっとそうしてきました。昼の名前と、夜の名前とで」</p>
+<p class="dialogue">「眠る暇は、あるのかしら」</p>
+<p class="dialogue">「あまり、ありませんな」</p>
+<p>鷗外はまじめな顔で答えた。キュリー夫人はわたしも同じ、というように、小さく肩をすくめた。</p>
+<p class="dialogue">「古い本を集めるのが、好きでしてな。昔の役人の名簿のような、だれも読まぬ本です。それを集めて読んでおりますと、ときどき、同じ本を集めていた人の名前に、行きあたる」</p>
+<p>鷗外は、扇子の先で、膝の上に、見えない字を書いた。</p>
+<p class="dialogue">「<ruby>渋江抽斎<rp>（</rp><rt>しぶえちゅうさい</rt><rp>）</rp></ruby>という、昔の医者がおりました。わたしと同じ医者で、同じように古い本を読んだ人です。名を知る者は、もうほとんどおりませんでした。わたしは、その人の子や孫をたずね歩いて、話を聞き、書き起こしました」<sup><a class="note-ref" id="ref-v6c3n3" href="#v6c3n3" aria-label="注釈 三　渋江抽斎">三</a></sup></p>
+<p class="dialogue">「会ったことのない人を、書いたのかい」</p>
+<p class="dialogue">「会ったことはない。だが、書いているうちに、だんだん顔が見えてくる。人は消えても、書いたものが、人を残すのです」</p>
+<p>鷗外の声は、静かだったが、少しも迷いがなかった。</p>
+<p class="scene">三</p>
+<p class="dialogue">「わしは、みな捨てた」</p>
+<p>一遍が、にこにこしたまま言った。</p>
+<p class="dialogue">「家も、寺も、書物も。残しておくと、そこに心が残る。心が残ると、念仏が軽うならぬ」</p>
+<p>鷗外は、何か言いかけて、扇子を握りなおした。</p>
+<p class="dialogue">「書かねば、消えます」</p>
+<p class="dialogue">「消えてよい」</p>
+<p>一遍は、少しも悪びれずに笑った。鷗外も、それ以上は言わなかった。言いあいにはならなかった。ただ、二人の言葉が、<ruby>囲炉裏<rp>（</rp><rt>いろり</rt><rp>）</rp></ruby>の火の上で、静かに向かいあっていた。</p>
+<p class="dialogue">「わたしたちも、捨てたものがあるわ」</p>
+<p>キュリー夫人が言った。</p>
+<p class="dialogue">「ラジウムの取り出し方を、わたしたちは、自分のものにはしなかった。だれでも使えるように、そのまま差し出したの。見つけたものは、わたしたちのものではないから」<sup><a class="note-ref" id="ref-v6c3n4" href="#v6c3n4" aria-label="注釈 四　特許を取らなかったラジウム">四</a></sup></p>
+<p class="dialogue">「ほう」</p>
+<p>一遍が、目を細めた。</p>
+<p class="dialogue">「でも、測った数字は、残したい。だれが測っても同じになる数字だけを、残したいの。数字は、だれのものでもないから」</p>
+<p>捨てた人と、書き残す人と、数字を残す人。三人は、それぞれに火を見ていた。</p>
+<p>キュリー夫人は、ふと、ばくのほうを向いた。</p>
+<p class="dialogue">「あなたは？」</p>
+<p class="dialogue">「ぼく？」</p>
+<p class="dialogue">「あなたは、何を測ればいいのか分からない生き物ね。鼻の長さを測っても、あなたのことは、何も分からない気がする。だから、聞くことにするわ。あなたの好きなものは、なに？」</p>
+<p>ばくは、目をぱちぱちさせた。それから、天井を見上げて、指を折りはじめた。</p>
+<p class="dialogue">「うれしいもの。湯が、ちょうどよく沸いたとき。お客さんが、二杯目をおかわりしたとき。のれんが、夜の風で、ふわっとふくらんだとき。それから……」</p>
+<p>ばくは、すらすらと並べていった。自分でも、どうしてこんなに言葉が出てくるのか、分からなかった。</p>
+<p>鷗外が、ふいに、声を立てて笑った。茶屋に来てはじめての、大きな笑い声だった。</p>
+<p class="dialogue">「まるで、清少納言だな」<sup><a class="note-ref" id="ref-v6c3n5" href="#v6c3n5" aria-label="注釈 五　ものづくし">五</a></sup></p>
+<p class="dialogue">「セイ……？」</p>
+<p class="dialogue">「九百年あまり昔の、宮仕えの女人です。うれしいもの、にくらしいもの、と、こうして書き並べた」</p>
+<p>ばくは、首をかしげた。</p>
+<p class="dialogue">「そうかい？　なんだか、口が勝手にそう動くんだねぇ」</p>
+<p>ばくは、それだけ言うと、<ruby>急須<rp>（</rp><rt>きゅうす</rt><rp>）</rp></ruby>に新しい湯をそそいだ。</p>
+<p class="scene">四</p>
+<p>一遍は、火に手をかざして、楽しそうに鷗外を見た。</p>
+<p class="dialogue">「書いたものが、人を残す、か」</p>
+<p class="dialogue">「さようです」</p>
+<p class="dialogue">「わしのは、残らぬよ」</p>
+<p>一遍は、からからと笑った。</p>
+<p class="dialogue">「みな焼いた。わしの言葉は、もうどこにも残らぬ。だれも読まぬ。それでよい」<sup><a class="note-ref" id="ref-v6c3n6" href="#v6c3n6" aria-label="注釈 六　残った言葉">六</a></sup></p>
+<p>急須を持つばくの手が、止まった。</p>
+<figure class="illust-img"><img width="1280" height="720" src="assets/art/vol-6-07.jpg" alt="急須を傾けたまま止まるばくの手と、ひとり気づく鷗外" loading="lazy" decoding="async"><figcaption aria-hidden="true">急須を傾けたまま止まるばくの手と、ひとり気づく鷗外</figcaption></figure>
+<p>ほんのひと息のあいだのことだった。一遍は、火を見て、まだ笑っていた。キュリー夫人は、自分の指先のやけどの跡を、ぼんやりと見つめていた。</p>
+<p>鷗外だけが、ばくの手を見ていた。</p>
+<p>鷗外は、それから、一遍の笑う顔を見た。</p>
+<p class="dialogue">「<ruby>上人<rp>（</rp><rt>しょうにん</rt><rp>）</rp></ruby>、それは……」</p>
+<p>言いかけて、鷗外は、口をつぐんだ。</p>
+<p>身ひとつになって笑っている人に、あなたの荷物はまだどこかに残っていますよ、と告げるのは、どうにも無粋な気がした。鷗外は、扇子を膝の上に置いて、静かに目を伏せた。</p>
+<p class="dialogue">「なんじゃ」</p>
+<p class="dialogue">「いや。……よい火だと、申そうとしたまでです」</p>
+<p class="dialogue">「そうじゃろう」</p>
+<p>ばくの手が、また動いた。急須をかたむけて、一遍の茶碗に、ゆっくりとお茶をつぐ。</p>
+<p class="dialogue">「熱いから、気をつけてねぇ」</p>
+<p>一遍は、茶碗を両手で受けとって、また拝んだ。鷗外は、湯気の向こうで、その手つきを、長いこと見ていた。</p>
+<a class="chapter-continuation" href="#chapter-4">
+  <span>次の話へ</span><strong><ruby>名残<rp>（</rp><rt>なごり</rt><rp>）</rp></ruby></strong>
+</a>
+</div>
+</div>
+<details class="chapter-notes" open>
+<summary><span class="notes-title">第三話の注釈</span><span class="note-count">（6件）</span></summary>
+<div class="reading-strip notes-strip" role="region" aria-label="章末の注釈" tabindex="0">
+<dl class="vertical-flow">
+<div><dt id="v6c3n1"><span class="note-name">一　物置の実験室</span><a class="back-ref" href="#ref-v6c3n1" aria-label="注釈 一　物置の実験室 の本文へ">本文へ</a></dt>
+<dd><span class="tag hist">史料</span>キュリー夫妻は、パリの学校の敷地にあった、雨もりのする古い物置小屋を借りて研究を続けました。ピッチブレンドという鉱石の残りかすを何トンも取り寄せ、大きな鍋で煮て、ラジウムを少しずつ取り出していきました。</dd></div>
+<div><dt id="v6c3n2"><span class="note-name">二　妖精の明かり</span><a class="back-ref" href="#ref-v6c3n2" aria-label="注釈 二　妖精の明かり の本文へ">本文へ</a></dt>
+<dd><span class="tag hist">史料</span>キュリー夫人は、のちに書いた夫ピエールの伝記の中で、夜、物置にもどると、取り出した物質を入れた管やガラスの器が暗い中でかすかに光って見え、それが妖精の明かりのようだった、と書き残しています。</dd></div>
+<div><dt id="v6c3n3"><span class="note-name">三　<ruby>渋江抽斎<rp>（</rp><rt>しぶえちゅうさい</rt><rp>）</rp></ruby></span><a class="back-ref" href="#ref-v6c3n3" aria-label="注釈 三　渋江抽斎 の本文へ">本文へ</a></dt>
+<dd><span class="tag hist">史料</span>渋江抽斎（一八〇五〜一八五八）は、弘前藩に仕えた医者で、古い書物を調べる学者でもありました。<ruby>鷗外<rp>（</rp><rt>おうがい</rt><rp>）</rp></ruby>は、江戸時代の武鑑（大名や幕府の役人の名簿）を集めるうちに抽斎の名に行きあたり、その子孫をたずねて話を聞きました。こうして書かれた『渋江抽斎』は、大正五年（一九一六）に新聞に連載されました。</dd></div>
+<div><dt id="v6c3n4"><span class="note-name">四　特許を取らなかったラジウム</span><a class="back-ref" href="#ref-v6c3n4" aria-label="注釈 四　特許を取らなかったラジウム の本文へ">本文へ</a></dt>
+<dd><span class="tag hist">史料</span>キュリー夫妻は、ラジウムを取り出す方法について特許を取らず、その方法を広く公にしました。</dd></div>
+<div><dt id="v6c3n5"><span class="note-name">五　ものづくし</span><a class="back-ref" href="#ref-v6c3n5" aria-label="注釈 五　ものづくし の本文へ">本文へ</a></dt>
+<dd><span class="tag hist">史料</span>清少納言の『枕草子』には、「うれしきもの」「にくきもの」のように、ひとつの題のもとに、思いつくものを次々と書き並べた章段が数多くあります。</dd></div>
+<div><dt id="v6c3n6"><span class="note-name">六　残った言葉</span><a class="back-ref" href="#ref-v6c3n6" aria-label="注釈 六　残った言葉 の本文へ">本文へ</a></dt>
+<dd><span class="tag hist">史料</span><ruby>一遍<rp>（</rp><rt>いっぺん</rt><rp>）</rp></ruby>が亡くなって十年後の<ruby>正安<rp>（</rp><rt>しょうあん</rt><rp>）</rp></ruby>元年（一二九九）、弟子の<ruby>聖戒<rp>（</rp><rt>しょうかい</rt><rp>）</rp></ruby>が、一遍の生涯を絵巻にまとめた『<ruby>一遍聖絵<rp>（</rp><rt>いっぺんひじりえ</rt><rp>）</rp></ruby>』を完成させました。一遍の言葉や歌も、のちに集められ、江戸時代には『一遍<ruby>上人<rp>（</rp><rt>しょうにん</rt><rp>）</rp></ruby>語録』として刊行されています。</dd></div>
+</dl>
+</div>
+</details>
+</section>
+<section class="chapter" aria-labelledby="heading-4">
+<h2 id="heading-4"><span class="part">終章</span>　<span class="chapter-title"><ruby>名残<rp>（</rp><rt>なごり</rt><rp>）</rp></ruby></span></h2>
+<p class="strip-help">右から左へ。横スクロールか ← → キーで読み進めます。</p>
+<div class="reading-strip prose-strip" id="chapter-4" role="region" aria-labelledby="heading-4" tabindex="0">
+<div class="prose vertical-flow">
+<p class="prose-title" aria-hidden="true">終章　<ruby>名残<rp>（</rp><rt>なごり</rt><rp>）</rp></ruby></p>
+<p class="scene">一</p>
+<p>夜明けが近づくと、のれんの向こうの闇が、ほんの少しだけ薄くなった。</p>
+<p>キュリー夫人は、背すじをのばしたまま、こくり、こくりと舟をこいでいた。眠りながらも、<ruby>茶碗<rp>（</rp><rt>ちゃわん</rt><rp>）</rp></ruby>だけは、膝の上でしっかりと両手に包んでいる。</p>
+<p><ruby>鷗外<rp>（</rp><rt>おうがい</rt><rp>）</rp></ruby>は、<ruby>扇子<rp>（</rp><rt>せんす</rt><rp>）</rp></ruby>を膝に置いて、<ruby>一遍<rp>（</rp><rt>いっぺん</rt><rp>）</rp></ruby>の素足を、ぼんやりと眺めていた。土ぼこりで白くなった足の指が、火にあたって、ときどき、うれしそうにひらいたり閉じたりしている。鷗外は、それを見るたびに、口ひげの下で、かすかに笑った。</p>
+<p>一遍は、火のそばで、ほつれた袖口の糸を、指先でくるくると巻いていた。巻いているうちに、袂の底に、何かが触れたらしい。</p>
+<p class="dialogue">「おや」</p>
+<p>一遍は、袂に手を入れた。底のほうを、ごそごそと探る。</p>
+<p>出てきた手には、小さな紙の札が、何枚かつままれていた。黒い刷りの文字が、少しにじんでいる。</p>
+<p>一遍は、札をしばらく見つめていた。それから、顔じゅうをくしゃくしゃにして笑いだした。</p>
+<p class="dialogue">「捨てたつもりが、残っておった」</p>
+<p>あんまり大きな声で笑ったので、キュリー夫人が、はっと目をさました。</p>
+<p class="dialogue">「……実験は？」</p>
+<p class="dialogue">「お茶屋さんだよぉ」</p>
+<p>ばくが言うと、キュリー夫人は、ああ、という顔をして、少しだけ赤くなった。</p>
+<p class="scene">二</p>
+<p>一遍は、札を一枚ずつ、ていねいに配りはじめた。</p>
+<p>まず、ばくに。</p>
+<p class="dialogue">「茶の礼じゃ。お代がわりに、ようやく渡せる」</p>
+<p class="dialogue">「ありがとうねぇ」</p>
+<p>ばくは、ふわふわの両手で、札を受けとった。今度は、一遍に拝まれる前に、自分のほうから、ちょこんと頭を下げた。一遍は、うれしそうに笑った。</p>
+<p>次に、一遍は、キュリー夫人の前に札を差し出した。</p>
+<p>キュリー夫人は、すぐには手を出さなかった。札と、一遍の顔とを、まっすぐに見た。</p>
+<p class="dialogue">「ありがとう。でも、わたしは、神さまを信じていません」<sup><a class="note-ref" id="ref-v6c4n1" href="#v6c4n1" aria-label="注釈 一　キュリー夫人と信仰">一</a></sup></p>
+<p>ていねいな声だった。ごまかしも、とげもなかった。</p>
+<p>一遍は、札を引っこめなかった。</p>
+<p class="dialogue">「信じても、信じなくても、受けてよい札じゃ」</p>
+<p class="dialogue">「信じなくても？」</p>
+<p class="dialogue">「昔、<ruby>熊野<rp>（</rp><rt>くまの</rt><rp>）</rp></ruby>の山で、そう教わった。信じる者にも、信じぬ者にも、きれいな者にも、そうでない者にも、ただ配れ、とな。わしも、はじめは迷うたが、それで、すっかり身が軽うなった」<sup><a class="note-ref" id="ref-v6c4n2" href="#v6c4n2" aria-label="注釈 二　熊野のお告げ">二</a></sup></p>
+<p>キュリー夫人は、しばらく、札を見つめていた。</p>
+<p>それから、茶碗を膝のわきに置いて、両手をそろえて差し出した。</p>
+<figure class="illust-img"><img width="1280" height="720" src="assets/art/vol-6-08.jpg" alt="夜明けに、一遍の差し出す札を両手で受けとるキュリー夫人" loading="lazy" decoding="async"><figcaption aria-hidden="true">夜明けに、一遍の差し出す札を両手で受けとるキュリー夫人</figcaption></figure>
+<p class="dialogue">「では、いただきます。あなたの、測れないものを」</p>
+<p>小さな札が、やけどの跡のある指先に、そっと載った。</p>
+<p>キュリー夫人は、札を目の高さに持ち上げて、にじんだ黒い刷りを、しげしげと眺めた。</p>
+<p class="dialogue">「……読めないわ」</p>
+<p class="dialogue">「読まずともよい。わしも、もう読まぬ」</p>
+<p class="dialogue">「読まないものを、配るの？」</p>
+<p class="dialogue">「読まぬでも、手に載る。それで足りる」</p>
+<p>キュリー夫人は、少し考えてから、こくりとうなずいた。実験の結果に納得したときと、同じうなずき方だった。</p>
+<p>最後に、一遍は、鷗外の前に立った。</p>
+<p>鷗外は、すっと膝をそろえた。何も言わずに、深く、深く頭を下げて、両手で札を受けとった。顔を上げるまでに、ずいぶん長いことかかった。</p>
+<p class="scene">三</p>
+<p>東の空が、白くなりはじめた。</p>
+<p>一遍が、ひょいと立ち上がった。</p>
+<p class="dialogue">「さて。よい夜じゃった」</p>
+<p>来たときと同じように、何ひとつ持たず、素足のままである。札も、もう袂には残っていない。</p>
+<p>一遍がのれんに手をかけたとき、鷗外が、ふいに腰を浮かせた。</p>
+<p class="dialogue">「<ruby>上人<rp>（</rp><rt>しょうにん</rt><rp>）</rp></ruby>」</p>
+<p>一遍が、振りかえった。</p>
+<p>鷗外は、何か言おうとして、くちびるを動かした。けれど、その言葉は、とうとう出てこなかった。鷗外は、ひとつ息をついて、居ずまいを正した。</p>
+<p class="dialogue">「……よい夜でした」</p>
+<p class="dialogue">「おう。よい夜じゃった」</p>
+<p>一遍は、顔じゅうをくしゃくしゃにして笑うと、のれんに向かって手を合わせた。それから、ぺたぺたと素足の音をさせて、のれんの向こうへ出ていった。とん、ととん、と、小さく床を踏むような足音が、しばらく聞こえていた。</p>
+<p>キュリー夫人は、立ち上がると、服のしわを手ばやくのばした。受けとった札は、ていねいにたたんで、胸もとにしまった。</p>
+<p class="dialogue">「お茶を、ありがとう。二杯目も、おいしかったわ」</p>
+<p class="dialogue">「おかわり、うれしかったよぉ」</p>
+<p>キュリー夫人は、ふっと笑うと、ばくの鼻の先を、指でちょんとつついた。</p>
+<p class="dialogue">「やっぱり、測れないわね」</p>
+<p>鷗外は、帽子を手に取ると、キュリー夫人のために、もう一度、のれんを片手で押さえた。キュリー夫人は、ありがとう、と短く言って、先に出ていった。</p>
+<p>鷗外は、のれんの前で、一度だけ紋を見上げた。それから、ばくに向かって、ていねいに頭を下げた。</p>
+<p class="dialogue">「茶を、馳走になった。……うれしいもの、か。よいものを聞いた」</p>
+<p class="dialogue">「また、だれかに話してもいいんだよぉ」</p>
+<p>鷗外は、口ひげの下で、少しだけ笑った。帽子をかぶり、きちんとした足音を立てて、のれんの向こうへ出ていった。</p>
+<p class="scene">四</p>
+<p>だれもいなくなった茶屋で、ばくは茶碗を三つ洗って、盆に伏せた。</p>
+<p>それから、一遍にもらった札を手に、壁ぎわの棚の前に立った。</p>
+<p>赤い落ち葉と、たたんだ手ぬぐいと、伏せた紙の切れ端と、竹の<ruby>茶杓<rp>（</rp><rt>ちゃしゃく</rt><rp>）</rp></ruby>と、小さな赤いチョークのかけら。ばくは、その端に、札を、そっと置いた。</p>
+<p>黒い刷りの字は、にじんでいて、もうよく読めなかった。それでも、札は、ちゃんとそこにあった。<sup><a class="note-ref" id="ref-v6c4n3" href="#v6c4n3" aria-label="注釈 三　今も配られる札">三</a></sup></p>
+<figure class="illust-img"><img width="1280" height="720" src="assets/art/vol-6-09.jpg" alt="夜明けに、赤いチョークの隣に札が加わった棚を見るばく" loading="lazy" decoding="async"><figcaption aria-hidden="true">夜明けに、赤いチョークの隣に札が加わった棚を見るばく</figcaption></figure>
+<p>ばくは、しばらく、それを見ていた。</p>
+<p>みな焼いた、と笑った声。書いたものが人を残す、と言った声。見えないから測るのよ、と言った声。三つの声が、まだ<ruby>囲炉裏<rp>（</rp><rt>いろり</rt><rp>）</rp></ruby>のそばに残っているような気がした。</p>
+<p>表へ出ると、のれんが朝の風に揺れていた。</p>
+<p>ばくは背伸びをして、のれんを軒にかけなおした。藍の布の真ん中で白い輪の中のばくが、丸くなっている。</p>
+<p>ばくは、その紋を、長いこと見上げていた。</p>
+<p class="dialogue">「捨てても、ちゃんと残るものがあるんだねぇ」</p>
+<p>どこかで、とん、と、素足で土を踏むような音が、ひとつだけ聞こえた気がした。</p>
+<p class="dialogue">「さて」</p>
+<p>ばくは、鼻をひとつ持ち上げて、のれんの向こうを見やった。</p>
+<p class="dialogue">「次は、どなたかねぇ」</p>
+<p class="scene">（第六巻　了）</p>
+<a class="chapter-continuation" href="yumeutsutsu_vol6_5.html#chapter-1">
+  <span>次の巻へ</span><strong>六・五の巻　父の名</strong>
+</a>
+</div>
+</div>
+<details class="chapter-notes" open>
+<summary><span class="notes-title">終章の注釈</span><span class="note-count">（3件）</span></summary>
+<div class="reading-strip notes-strip" role="region" aria-label="章末の注釈" tabindex="0">
+<dl class="vertical-flow">
+<div><dt id="v6c4n1"><span class="note-name">一　キュリー夫人と信仰</span><a class="back-ref" href="#ref-v6c4n1" aria-label="注釈 一　キュリー夫人と信仰 の本文へ">本文へ</a></dt>
+<dd><span class="tag hist">史料</span>マリ・キュリーはカトリックの家庭に育ちましたが、少女のころに母と姉を相次いで亡くしたのち、信仰から離れました。夫ピエールとの結婚式も、教会ではなく役所であげています。</dd></div>
+<div><dt id="v6c4n2"><span class="note-name">二　<ruby>熊野<rp>（</rp><rt>くまの</rt><rp>）</rp></ruby>のお告げ</span><a class="back-ref" href="#ref-v6c4n2" aria-label="注釈 二　熊野のお告げ の本文へ">本文へ</a></dt>
+<dd><span class="tag lore">伝承</span>『<ruby>一遍聖絵<rp>（</rp><rt>いっぺんひじりえ</rt><rp>）</rp></ruby>』によると、文永十一年（一二七四）、<ruby>一遍<rp>（</rp><rt>いっぺん</rt><rp>）</rp></ruby>は熊野で、信じないからと札を受けとらない僧に出会い、思い悩みました。熊野本宮にこもったところ、熊野権現があらわれ、「信不信をえらばず、浄不浄をきらはず、その札をくばるべし」と告げたといいます。</dd></div>
+<div><dt id="v6c4n3"><span class="note-name">三　今も配られる札</span><a class="back-ref" href="#ref-v6c4n3" aria-label="注釈 三　今も配られる札 の本文へ">本文へ</a></dt>
+<dd><span class="tag hist">史料</span><ruby>一遍<rp>（</rp><rt>いっぺん</rt><rp>）</rp></ruby>のあとを継いだ<ruby>時宗<rp>（</rp><rt>じしゅう</rt><rp>）</rp></ruby>の代々の指導者は「遊行<ruby>上人<rp>（</rp><rt>しょうにん</rt><rp>）</rp></ruby>」と呼ばれ、今も各地をめぐって、念仏の札を配る<ruby>賦算<rp>（</rp><rt>ふさん</rt><rp>）</rp></ruby>を続けています。</dd></div>
+</dl>
+</div>
+</details>
+</section>
+    </article>
+  </div>
+</main>
+<footer class="volume-end"><div class="volume-end-inner"><a class="next-volume" href="yumeutsutsu_vol6_5.html"><small>次の巻</small><strong>六・五の巻　父の名</strong></a><a class="library-link" href="index.html#library"><span class="library-icon" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span>巻の一覧</span></a></div></footer>
+<dialog class="note-dialog" aria-labelledby="note-title"><div class="note-dialog-inner">
+  <div class="note-tools"><p class="note-context"></p><button type="button" class="close-note" autofocus>本文に戻る</button></div>
+  <div class="reading-strip note-strip" role="region" aria-labelledby="note-title" tabindex="0">
+    <div class="note-copy vertical-flow"><h2 id="note-title"></h2><div class="note-content"></div></div>
+  </div>
+</div></dialog>
+</body>
+</html>

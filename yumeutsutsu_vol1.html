@@ -1,0 +1,669 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f3e8">
+  <title>夢うつつ茶屋 一の巻 ～時のはざまで一服を～</title>
+  <link rel="stylesheet" href="reader.css" id="page-style">
+  <script data-runtime="reader.js">
+    (() => {
+      const runtime = document.currentScript.dataset.runtime;
+      const preference = "yumeutsutsu.asset-revision";
+      const url = new URL(location.href);
+      let revision = url.searchParams.get("assets");
+      try {
+        revision ??= sessionStorage.getItem(preference);
+      } catch {}
+      const resource = (path) => /^\d{13}$/.test(revision) ? path + "?v=" + revision : path;
+      const style = document.getElementById("page-style");
+      style.href = resource(style.getAttribute("href"));
+
+      document.addEventListener("DOMContentLoaded", () => {
+        const refresh = document.querySelector(".refresh-assets");
+        refresh.hidden = false;
+        refresh.addEventListener("click", () => {
+          const version = String(Date.now());
+          try {
+            sessionStorage.setItem(preference, version);
+          } catch {}
+          url.hash = location.hash;
+          url.searchParams.set("assets", version);
+          location.replace(url.href);
+        });
+
+        const script = document.createElement("script");
+        script.src = resource(runtime);
+        document.head.append(script);
+      }, { once: true });
+    })();
+  </script>
+</head>
+<body>
+<a class="skip-link" href="#chapter-1">本文へ移動</a>
+<header class="reader-header">
+  <div class="header-inner">
+    <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true">夢</span><span>夢うつつ茶屋</span></a>
+    <div class="header-nav">
+      <a class="library-link" href="index.html#library"><span class="library-icon" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span>巻の一覧</span></a>
+      <details class="quick-toc"><summary>章目次</summary><nav class="quick-nav" aria-label="章目次">
+<a href="#chapter-1"><small>序</small><span>のれんの灯</span></a>
+<a href="#chapter-2"><small>第一話</small><span>塩とお菓子</span></a>
+<a href="#chapter-3"><small>第二話</small><span>母たちの夜</span></a>
+<a href="#chapter-4"><small>第三話</small><span>義と家</span></a>
+<a href="#chapter-5"><small>終章</small><span>一睡の夢</span></a>
+      </nav></details>
+
+      <details class="reader-options" hidden>
+        <summary>読書設定</summary>
+        <div class="reader-options-panel">
+          <fieldset>
+            <legend>文字の向き</legend>
+            <div class="writing-options">
+              <label><input type="radio" name="writing" value="vertical" checked><span>縦書き</span></label>
+              <label><input type="radio" name="writing" value="horizontal"><span>横書き</span></label>
+            </div>
+          </fieldset>
+          <button type="button" class="refresh-assets" hidden>JS・CSSを再読み込み</button>
+        </div>
+      </details>
+    </div>
+  </div>
+</header>
+<main>
+  <div class="volume-intro" id="volume"><div class="volume-layout">
+    <div class="volume-copy"><p class="volume-label">一の巻</p><h1>時のはざまで一服を</h1>
+    <p class="volume-guests"><ruby>上杉謙信<rp>（</rp><rt>うえすぎけんしん</rt><rp>）</rp></ruby>・マリー・アントワネット・<ruby>北条政子<rp>（</rp><rt>ほうじょうまさこ</rt><rp>）</rp></ruby></p>
+    <p class="volume-counts"><span>本文 12,062字</span><span>注釈 3,029字</span></p>
+    <a class="read-start" href="#chapter-1"><span class="book-icon" aria-hidden="true"></span>読みはじめる</a></div>
+    <figure class="volume-plate"><img width="1280" height="720" src="assets/art/vol-1-01.jpg" alt="夜の茶屋と、のれんの奥のばく" fetchpriority="high"></figure>
+  </div></div>
+  <div class="reading-layout">
+    <aside class="chapter-rail"><h2>この巻の目次</h2><nav class="rail-nav" aria-label="この巻の目次">
+<a href="#chapter-1"><small>序</small><span>のれんの灯</span></a>
+<a href="#chapter-2"><small>第一話</small><span>塩とお菓子</span></a>
+<a href="#chapter-3"><small>第二話</small><span>母たちの夜</span></a>
+<a href="#chapter-4"><small>第三話</small><span>義と家</span></a>
+<a href="#chapter-5"><small>終章</small><span>一睡の夢</span></a>
+    </nav></aside>
+    <article aria-label="一の巻　時のはざまで一服を">
+<section class="chapter" aria-labelledby="heading-1">
+<h2 id="heading-1"><span class="part">序</span>　<span class="chapter-title">のれんの灯</span></h2>
+<p class="strip-help">右から左へ。横スクロールか ← → キーで読み進めます。</p>
+<div class="reading-strip prose-strip" id="chapter-1" role="region" aria-labelledby="heading-1" tabindex="0">
+<div class="prose vertical-flow">
+<p class="prose-title" aria-hidden="true">一の巻</p>
+<p class="prose-title" aria-hidden="true">序　のれんの灯</p>
+<p>雪が、音もなく降っていた。<ruby>越後<rp>（</rp><rt>えちご</rt><rp>）</rp></ruby>の遅い春に降る、<ruby>名残<rp>（</rp><rt>なごり</rt><rp>）</rp></ruby>の雪に似た、やわらかな雪だった。<sup><a class="note-ref" id="ref-p2" href="#p2" aria-label="注釈 一　二人が亡くなった季節">一</a></sup></p>
+<p>どこの国の、いつの夜とも知れぬ山あいに、一軒の茶屋がぽつんと灯をともしている。軒に下がった藍ののれんには、丸い獣の紋がひとつ、白く染め抜かれている。夢うつつ茶屋、という。</p>
+<p class="dialogue">「よいしょ、っと」</p>
+<p>戸口で丸い影が伸びをした。ずんぐりとした体に、ふかふかの毛並み。象のように短い鼻をひくつかせ、とことこと歩く。この茶屋の主、ばくである。<sup><a class="note-ref" id="ref-p1" href="#p1" aria-label="注釈 二　ばく">二</a></sup></p>
+<p>ばくは<ruby>囲炉裏<rp>（</rp><rt>いろり</rt><rp>）</rp></ruby>に炭を足し、<ruby>鉄瓶<rp>（</rp><rt>てつびん</rt><rp>）</rp></ruby>を掛け、<ruby>湯呑み<rp>（</rp><rt>ゆのみ</rt><rp>）</rp></ruby>を三つ、四つと並べていく。数はいつも、その夜になってみないと分からない。</p>
+<p>この茶屋には決まりがある。客は、ずっと昔からずっと先まで、さまざまな時代の人々だ。みな、自分の最期が近いある夜、眠りのなかでふと迷いこんでくる。そして夜が明ければ、元の時代へ帰っていく。ここで過ごした一夜を覚えているのかどうかは、ばくにも分からない。</p>
+<p>ばくはこの茶屋で、いろいろな時代の客を見送ってきた。だから、客たちが去ったあとの世のことも、ぼんやりと知っている。</p>
+<p>ばくの仕事は、茶を淹れること。それから、客が抱えてきた悪い夢を、ひと口ぶんだけ食べてやることだった。</p>
+<p class="dialogue">「今夜は、どなたがいらっしゃるかなあ」</p>
+<p>湯がしゅんしゅんと鳴りはじめたころ、のれんの向こうで雪を踏む足音がした。</p>
+<p>ばくが顔を上げると、白い<ruby>頭巾<rp>（</rp><rt>ずきん</rt><rp>）</rp></ruby>をかぶったがっしりとした影が、静かに立ち止まるところだった。</p>
+<a class="chapter-continuation" href="#chapter-2">
+  <span>次の話へ</span><strong>塩とお菓子</strong>
+</a>
+</div>
+</div>
+<details class="chapter-notes" open>
+<summary><span class="notes-title">序の注釈</span><span class="note-count">（2件）</span></summary>
+<div class="reading-strip notes-strip" role="region" aria-label="章末の注釈" tabindex="0">
+<dl class="vertical-flow">
+<div><dt id="p2"><span class="note-name">一　二人が亡くなった季節</span><a class="back-ref" href="#ref-p2" aria-label="注釈 一　二人が亡くなった季節 の本文へ">本文へ</a></dt>
+<dd><span class="tag hist">史料</span><ruby>謙信<rp>（</rp><rt>けんしん</rt><rp>）</rp></ruby>が亡くなったのは天正六年の旧暦三月（今の暦で四月ごろ）、マリーは一七九三年の十月です。</dd></div>
+<div><dt id="p1"><span class="note-name">二　ばく</span><a class="back-ref" href="#ref-p1" aria-label="注釈 二　ばく の本文へ">本文へ</a></dt>
+<dd><span class="tag lore">伝承</span><ruby>獏<rp>（</rp><rt>ばく</rt><rp>）</rp></ruby>は中国から伝わった想像上の生き物で、日本では悪い夢を食べてくれると信じられてきました。</dd></div>
+</dl>
+</div>
+</details>
+</section>
+<section class="chapter" aria-labelledby="heading-2">
+<h2 id="heading-2"><span class="part">第一話</span>　<span class="chapter-title">塩とお菓子</span></h2>
+<p class="strip-help">右から左へ。横スクロールか ← → キーで読み進めます。</p>
+<div class="reading-strip prose-strip" id="chapter-2" role="region" aria-labelledby="heading-2" tabindex="0">
+<div class="prose vertical-flow">
+<p class="prose-title" aria-hidden="true">第一話　塩とお菓子</p>
+<p class="scene">一</p>
+<figure class="illust-img"><img width="1280" height="720" src="assets/art/vol-1-02.jpg" alt="のれんをくぐる謙信の背中と名残雪" loading="lazy" decoding="async"><figcaption aria-hidden="true">のれんをくぐる謙信の背中と名残雪</figcaption></figure>
+<p><ruby>上杉謙信<rp>（</rp><rt>うえすぎけんしん</rt><rp>）</rp></ruby>は、のれんをくぐる前に一度だけ空を見上げた。</p>
+<p><ruby>春日山<rp>（</rp><rt>かすがやま</rt><rp>）</rp></ruby>の城で、眠りについたはずだった。そこから先が、どうにも思い出せない。</p>
+<p class="dialogue">「いらっしゃい。寒かったでしょう、ゆっくりしていってねぇ」</p>
+<p>迎えたのは、見たこともない獣だった。<ruby>謙信<rp>（</rp><rt>けんしん</rt><rp>）</rp></ruby>は思わず腰に手をやりかけ、そこに刀がないことに気づいて苦笑した。</p>
+<p class="dialogue">「……<ruby>毘沙門天<rp>（</rp><rt>びしゃもんてん</rt><rp>）</rp></ruby>の御使いか」<sup><a class="note-ref" id="ref-n1" href="#n1" aria-label="注釈 一　毘沙門天">一</a></sup></p>
+<p class="dialogue">「ちがうよぉ。ぼくはただの、茶屋のばくだねぇ」</p>
+<p>獣はぺこりと頭を下げた。その丸い背中があまりにのんきなので、謙信は合わせかけた手をそっと下ろした。</p>
+<p><ruby>囲炉裏端<rp>（</rp><rt>いろりばた</rt><rp>）</rp></ruby>に腰を下ろすと、ばくが<ruby>湯呑み<rp>（</rp><rt>ゆのみ</rt><rp>）</rp></ruby>を出す。中身は茶ではなく、ほんのり温めた酒だった。<sup><a class="note-ref" id="ref-n2" href="#n2" aria-label="注釈 二　謙信と酒">二</a></sup></p>
+<p class="dialogue">「なぜ分かった」</p>
+<p class="dialogue">「お顔に書いてあるんだねぇ」</p>
+<p>謙信は低く笑い、ひと口含んだ。四十九の冬を越した喉に、酒はやわらかく沁みた。</p>
+<p class="scene">二</p>
+<p>戸口がまた鳴ったのは、それからほどなくしてだった。</p>
+<p class="dialogue">「ごめんくださいませ……？」</p>
+<p>入ってきたのは、淡い色のドレスの裾を雪で濡らした異国の女だった。髪には白いものが多く混じっていたが、背筋はまっすぐに伸び、目だけが少女のような好奇心で光っている。<sup><a class="note-ref" id="ref-n3" href="#n3" aria-label="注釈 三　マリーの白髪">三</a></sup></p>
+<p>その裾に、赤い落ち葉が一枚はりついていた。開いた戸の外では、<ruby>名残<rp>（</rp><rt>なごり</rt><rp>）</rp></ruby>の雪に枯れ葉が交じって舞っている。</p>
+<p>女は囲炉裏端の武骨な男に気づくと、ほんの一瞬身をこわばらせた。それから思いなおしたように、ドレスをつまんで膝を折った。</p>
+<p class="dialogue">「突然お邪魔して、ごめんなさい、お侍さま。マリーと申します。……ここは、どこなのかしら」</p>
+<p>謙信もまた、見たこともない装いの女をしばらく黙って見ていた。<ruby>南蛮<rp>（</rp><rt>なんばん</rt><rp>）</rp></ruby>の者か、と思ったが、言葉はなぜかすんなりと耳に入ってくる。</p>
+<p class="dialogue">「わしにも分からぬ。気づけば、ここにおった。……異国の御方、わしは<ruby>越後<rp>（</rp><rt>えちご</rt><rp>）</rp></ruby>の上杉謙信と申す」</p>
+<p class="dialogue">「エチゴの、ケンシンさま……」マリーは首をかしげ、それから小さく笑った。「存じませんわ。でも、あなたも迷子なのね」</p>
+<p>ばくが座布団をすすめると、マリーはおそるおそる<ruby>囲炉裏<rp>（</rp><rt>いろり</rt><rp>）</rp></ruby>に手をかざした。そのとき、きゅう、と小さな音がした。</p>
+<p>彼女の頬がぱっと赤くなる。</p>
+<p class="dialogue">「……失礼いたしました。このところ、まともな食事をしておりませんでしたの」</p>
+<p>ばくが申し訳なさそうに耳を伏せた。</p>
+<p class="dialogue">「困ったねぇ。今夜は、お米と塩くらいしかないんだよぉ……」</p>
+<p class="dialogue">「構わぬ」</p>
+<p>謙信が立ち上がった。袖をたくし上げ、塩をまぶした手のひらで、釜の飯を三度、四度と転がす。</p>
+<p>差し出されたのは、<ruby>海苔<rp>（</rp><rt>のり</rt><rp>）</rp></ruby>も具もない、まっ白な塩むすびだった。<sup><a class="note-ref" id="ref-n4" href="#n4" aria-label="注釈 四　海苔のない塩むすび">四</a></sup></p>
+<figure class="illust-img"><img width="1280" height="720" src="assets/art/vol-1-03.jpg" alt="囲炉裏の前で塩むすびを差し出す謙信" loading="lazy" decoding="async"><figcaption aria-hidden="true">囲炉裏の前で塩むすびを差し出す謙信</figcaption></figure>
+<p class="dialogue">「戦場の飯だ。マリー殿の口に合うかは分からぬが」</p>
+<p>マリーはしばらくそれを見つめ、それから両手でそっと受け取った。</p>
+<p class="scene">三</p>
+<p>ひと口かじって、マリーは目を丸くした。</p>
+<p class="dialogue">「おいしい……。塩だけなのに、お米が甘いわ」</p>
+<p class="dialogue">「塩は、甘さを引き立てる」</p>
+<p>謙信はそれだけ言うと、腰の小袋を探った。刀は消えていたのに、兵糧の小袋だけはなぜか腰に残っていた。取り出した小さな紅いものをひとつ、マリーの手のひらに載せる。</p>
+<p class="dialogue">「まあ、きれいな紅色。宝石みたい」マリーはそれを灯りにかざした。「これも、いただけるの？」</p>
+<p class="dialogue">「むすびと一緒に食うと――」</p>
+<p>謙信が言い終わる前に、マリーはそれだけをぱくりと口に入れた。</p>
+<p>一拍おいて、彼女の顔がくしゃくしゃになった。</p>
+<p class="dialogue">「す、すっぱい……！　宝石みたいなのに、すっぱいわ……！」</p>
+<p class="dialogue">「梅干しだ。……一緒に食えと、言おうとした」<sup><a class="note-ref" id="ref-n5" href="#n5" aria-label="注釈 五　梅干し">五</a></sup></p>
+<p>謙信の肩が震えていた。笑いをこらえているのだと気づいて、マリーも涙目のまま吹き出した。ばくは囲炉裏の陰で、丸い体をさらに丸めて笑っていた。</p>
+<p class="scene">四</p>
+<p>笑いがおさまると、マリーはむすびの残りを膝に置いた。</p>
+<p class="dialogue">「こんなふうに笑ったのは、ずいぶん久しぶり」</p>
+<p>謙信は何も訊かなかった。けれど、黙って湯呑みを差し出すその手つきに、マリーはふっと肩の力を抜いた。</p>
+<p class="dialogue">「わたくし、国では『赤字夫人』と呼ばれておりますの。ドレスと宝石とお菓子で、国のお財布を空にした女だと」<sup><a class="note-ref" id="ref-n6" href="#n6" aria-label="注釈 六　赤字夫人">六</a></sup></p>
+<p class="dialogue">「まことか」</p>
+<p class="dialogue">「贅沢をしなかったとは申しません。でも、言われているほどではありませんのよ。……もう、だれも信じてはくれませんけれど」</p>
+<p>炭がぱちりと爆ぜた。</p>
+<p>謙信はしばらく火を見ていたが、やがて口を開いた。</p>
+<p class="dialogue">「わしは長年、甲斐の武田と戦ってきた。あるとき、よその国が武田の領地への塩を止めたことがある。山国ゆえ、塩がなければ民が干上がる」</p>
+<p class="dialogue">「まあ。それで、あなたも止めたの？」</p>
+<p class="dialogue">「止めなんだ。戦は弓矢でするもの、米や塩で民を苦しめるものではない。そう思っただけだ」</p>
+<p>ばくが<ruby>鉄瓶<rp>（</rp><rt>てつびん</rt><rp>）</rp></ruby>に水を足しながらのんびりと言った。</p>
+<p class="dialogue">「のちの世ではねぇ、それが『敵に塩を送る』っていう、とってもきれいなお話になるんだよぉ」<sup><a class="note-ref" id="ref-n7" href="#n7" aria-label="注釈 七　敵に塩を送る">七</a></sup></p>
+<p>謙信は眉をひそめた。「送った覚えはないが」</p>
+<p class="dialogue">「お話って、そういうものだねぇ」ばくは少しだけ言いよどんで、マリーを見た。「マリーさんのほうは……ちょっと意地悪なお話になっちゃうんだけど」</p>
+<p class="dialogue">「聞かせてちょうだい」</p>
+<p class="dialogue">「民がパンを買えないって聞いて、『パンがなければお菓子を食べればいいのに』って言った人。……そういうことに、されちゃうんだよねぇ」<sup><a class="note-ref" id="ref-n8" href="#n8" aria-label="注釈 八　「パンがなければ」">八</a></sup></p>
+<p>マリーは目を見開き、それから、乾いた声で小さく笑った。そして、ふと謙信のほうを向いた。</p>
+<p class="dialogue">「ケンシンさま、パンはご存じ？」</p>
+<p>謙信は黙っていた。</p>
+<p>（ぱん……）</p>
+<p>聞き慣れぬ言葉のはずだった。だが、なぜか分かる。南蛮の者が食うという、小麦を練って焼いた餅のようなもの――いつか堺の商人の土産話で耳にしたのだったか。<sup><a class="note-ref" id="ref-n9" href="#n9" aria-label="注釈 九　パンという言葉">九</a></sup></p>
+<p class="dialogue">「……小麦を練って焼いたものか。南蛮の者が食うと、噂に聞いたことはある」</p>
+<p class="dialogue">「ええ、まあ、そのようなものですわ」マリーは寂しそうに微笑んだ。「わたくし、そんなことは言っておりませんの。一度も」</p>
+<p>謙信は湯呑みを置いた。</p>
+<p class="dialogue">「マリー殿は、悪いほうに尾ひれがつく。わしは、よいほうに」</p>
+<p class="dialogue">「ずいぶん不公平ですこと」</p>
+<p class="dialogue">「尾ひれは尾ひれだ」と謙信は言った。「どちらも、わしらの本当の姿ではない」</p>
+<p class="scene">五</p>
+<p>マリーはしばらく黙っていたが、ふいに顔を上げた。</p>
+<p class="dialogue">「ばくさん。お砂糖は、ほんの少しでもないかしら。それから、少しだけ火を貸してくださる？」</p>
+<p class="dialogue">「お砂糖……あ、お茶うけ用のが、ちょっとだけ残ってたねぇ」</p>
+<p>マリーは袖をまくると、残りのご飯を小さく丸め、平たく押しつぶして鉄鍋に並べた。両面をこんがりと焼き、砂糖をふりかけて、とろりと溶けるまで待つ。</p>
+<p class="dialogue">「トリアノンという小さな離宮で、わたくし、こういうことをするのが好きでしたの。王妃らしくないと、よく叱られましたけれど」<sup><a class="note-ref" id="ref-n10" href="#n10" aria-label="注釈 十　プチ・トリアノン">十</a></sup></p>
+<p>謙信の手が、湯呑みの途中で止まった。</p>
+<p class="dialogue">「……王妃、と申されたか」</p>
+<p class="dialogue">「あら。申しておりませんでした？」</p>
+<p class="dialogue">「聞いておらぬ」</p>
+<p>謙信は思わず居住まいを正しかけ、膝の上で拳を握り、それから、ふっと力を抜いた。</p>
+<p class="dialogue">「……いや。ここでは、むすびを分け合うた仲だ。マリー殿のままでよかろう」</p>
+<p class="dialogue">「ええ、ぜひそうしてくださいな、ケンシンさま」</p>
+<p>できあがったのは、ふちが飴色に光る、素朴な焼き菓子だった。</p>
+<p class="dialogue">「どうぞ。塩むすびのお礼です」</p>
+<p>謙信は一枚を手に取り、しばらく眺めてから、かじった。</p>
+<p>ぱり、と音がした。焦がした砂糖の香ばしさのあとに、米の甘さが来る。その奥で、指に残っていた塩が、ふっと甘みを引き立てた。</p>
+<p class="dialogue">「……うまい」</p>
+<p class="dialogue">「でしょう？」</p>
+<p>マリーは得意げに胸を張った。</p>
+<p class="dialogue">「塩とお菓子。わたくしたち、ちょうどいい組み合わせかもしれませんわね」</p>
+<p>謙信は何も答えなかった。ただ、かすかに口の端を上げて、もう一枚に手を伸ばした。</p>
+<p>ばくは<ruby>急須<rp>（</rp><rt>きゅうす</rt><rp>）</rp></ruby>に新しい湯を注ぎながら、二人の湯気のむこうで、それぞれの悪い夢がひとつずつ、小さくほどけていくのを見ていた。</p>
+<p>そのとき、のれんがまた、風もないのに揺れた。</p>
+<a class="chapter-continuation" href="#chapter-3">
+  <span>次の話へ</span><strong>母たちの夜</strong>
+</a>
+</div>
+</div>
+<details class="chapter-notes" open>
+<summary><span class="notes-title">第一話の注釈</span><span class="note-count">（10件）</span></summary>
+<div class="reading-strip notes-strip" role="region" aria-label="章末の注釈" tabindex="0">
+<dl class="vertical-flow">
+<div><dt id="n1"><span class="note-name">一　<ruby>毘沙門天<rp>（</rp><rt>びしゃもんてん</rt><rp>）</rp></ruby></span><a class="back-ref" href="#ref-n1" aria-label="注釈 一　毘沙門天 の本文へ">本文へ</a></dt>
+<dd><span class="tag hist">史料</span><ruby>謙信<rp>（</rp><rt>けんしん</rt><rp>）</rp></ruby>は毘沙門天を深く信仰し、軍旗に「毘」の一字を掲げました。</dd></div>
+<div><dt id="n2"><span class="note-name">二　<ruby>謙信<rp>（</rp><rt>けんしん</rt><rp>）</rp></ruby>と酒</span><a class="back-ref" href="#ref-n2" aria-label="注釈 二　謙信と酒 の本文へ">本文へ</a></dt>
+<dd><span class="tag lore">伝承</span>謙信は大の酒好きだったと伝わり、馬上で酒を飲むのに使ったとされる「馬上杯」が残されています。</dd></div>
+<div><dt id="n3"><span class="note-name">三　マリーの白髪</span><a class="back-ref" href="#ref-n3" aria-label="注釈 三　マリーの白髪 の本文へ">本文へ</a></dt>
+<dd><span class="tag lore">伝承</span>マリーは晩年、心労から髪がすっかり白くなったと伝えられています。</dd></div>
+<div><dt id="n4"><span class="note-name">四　<ruby>海苔<rp>（</rp><rt>のり</rt><rp>）</rp></ruby>のない塩むすび</span><a class="back-ref" href="#ref-n4" aria-label="注釈 四　海苔のない塩むすび の本文へ">本文へ</a></dt>
+<dd><span class="tag hist">時代考証</span>紙のように薄い板海苔が広まるのは江戸時代からです。<ruby>謙信<rp>（</rp><rt>けんしん</rt><rp>）</rp></ruby>の時代のむすびには、ふつう海苔は巻かれていませんでした。</dd></div>
+<div><dt id="n5"><span class="note-name">五　梅干し</span><a class="back-ref" href="#ref-n5" aria-label="注釈 五　梅干し の本文へ">本文へ</a></dt>
+<dd><span class="tag lore">伝承</span>梅干しは戦国時代、日持ちのする兵の食べ物として重宝されたと伝わります。</dd></div>
+<div><dt id="n6"><span class="note-name">六　赤字夫人</span><a class="back-ref" href="#ref-n6" aria-label="注釈 六　赤字夫人 の本文へ">本文へ</a></dt>
+<dd><span class="tag hist">史料</span>革命前のフランスでは財政難が深刻になり、マリーは「赤字夫人（マダム・デフィシ）」というあだ名で非難されました。ただし王室の出費のなかで、彼女の贅沢が占めた割合は大きくなかったとも言われます。</dd></div>
+<div><dt id="n7"><span class="note-name">七　敵に塩を送る</span><a class="back-ref" href="#ref-n7" aria-label="注釈 七　敵に塩を送る の本文へ">本文へ</a></dt>
+<dd><span class="tag myth">俗説</span>今川氏と北条氏が甲斐への塩の流れを止めたとき、<ruby>謙信<rp>（</rp><rt>けんしん</rt><rp>）</rp></ruby>は塩止めに加わらず、武田方を助けたという話です。江戸時代の逸話集などを通して広まりました。</dd></div>
+<div><dt id="n8"><span class="note-name">八　「パンがなければ」</span><a class="back-ref" href="#ref-n8" aria-label="注釈 八　「パンがなければ」 の本文へ">本文へ</a></dt>
+<dd><span class="tag myth">俗説</span>この言葉は、ルソーの『告白』に「ある高貴な女性」の言葉として出てきます。その部分が書かれたのは、マリーがフランスに嫁ぐ前とされます。マリー本人が言ったという確かな記録はなく、彼女の言葉として広く語られるようになったのは後の時代のことです。</dd></div>
+<div><dt id="n9"><span class="note-name">九　パンという言葉</span><a class="back-ref" href="#ref-n9" aria-label="注釈 九　パンという言葉 の本文へ">本文へ</a></dt>
+<dd><span class="tag hist">史料</span>「パン」はポルトガル語の pão に由来する言葉で、戦国時代に<ruby>南蛮<rp>（</rp><rt>なんばん</rt><rp>）</rp></ruby>人とともに日本へ伝わりました。</dd>
+<dd><span class="tag orig">本作の創作</span><ruby>謙信<rp>（</rp><rt>けんしん</rt><rp>）</rp></ruby>がパンを耳にしていたという設定は創作です。</dd></div>
+<div><dt id="n10"><span class="note-name">十　プチ・トリアノン</span><a class="back-ref" href="#ref-n10" aria-label="注釈 十　プチ・トリアノン の本文へ">本文へ</a></dt>
+<dd><span class="tag hist">史料</span>ヴェルサイユ宮殿の敷地にある小さな離宮です。マリーはここで、宮廷のしきたりから離れた素朴な暮らしを楽しみました。</dd></div>
+</dl>
+</div>
+</details>
+</section>
+<section class="chapter" aria-labelledby="heading-3">
+<h2 id="heading-3"><span class="part">第二話</span>　<span class="chapter-title">母たちの夜</span></h2>
+<p class="strip-help">右から左へ。横スクロールか ← → キーで読み進めます。</p>
+<div class="reading-strip prose-strip" id="chapter-3" role="region" aria-labelledby="heading-3" tabindex="0">
+<div class="prose vertical-flow">
+<p class="prose-title" aria-hidden="true">第二話　母たちの夜</p>
+<p class="scene">一</p>
+<p><ruby>謙信<rp>（</rp><rt>けんしん</rt><rp>）</rp></ruby>はいつのまにか<ruby>囲炉裏<rp>（</rp><rt>いろり</rt><rp>）</rp></ruby>の奥で寝入っていた。盃を重ねるうちに、腕を枕にして、そのまま静かな寝息を立てはじめたのだ。</p>
+<p>マリーは、ばくが出してきた<ruby>綿入れ<rp>（</rp><rt>わたいれ</rt><rp>）</rp></ruby>をその肩にそっと掛けてやった。</p>
+<p>そのとき、のれんのむこうから、遠い蝉の声が聞こえた。</p>
+<p>雪の夜に、蝉。マリーが首をかしげていると、のれんの前を、小さな人影がすっと通り過ぎかけた。一度は通り過ぎかけた人影は、足を止め、二、三歩戻ってきて、藍ののれんと、白く染め抜かれた丸い獣の紋を、いぶかしげに見据えた。</p>
+<figure class="illust-img"><img width="1280" height="720" src="assets/art/vol-1-04.jpg" alt="外からのれんをくぐる政子" loading="lazy" decoding="async"><figcaption aria-hidden="true">外からのれんをくぐる政子</figcaption></figure>
+<p>やがて、のれんが割れた。</p>
+<p>入ってきたのは、<ruby>尼頭巾<rp>（</rp><rt>あまずきん</rt><rp>）</rp></ruby>をかぶった小柄な老女だった。手には<ruby>団扇<rp>（</rp><rt>うちわ</rt><rp>）</rp></ruby>を一本。皺の深い顔に、きりりと結んだ口もと。六十をとうに越えているだろうに、背筋には一本の芯が通っている。<sup><a class="note-ref" id="ref-c2n1" href="#c2n1" aria-label="注釈 一　政子の最期">一</a></sup></p>
+<p class="dialogue">「いらっしゃい。夢うつつ茶屋だよぉ」</p>
+<p>ばくがぺこりと頭を下げる。尼はその丸い獣を、眉ひとつ動かさずに見下ろした。</p>
+<p class="dialogue">「獣が茶屋を営むか。……まあよい。夢であろう」</p>
+<p>それから尼は<ruby>囲炉裏端<rp>（</rp><rt>いろりばた</rt><rp>）</rp></ruby>のマリーに目を移した。淡い色のドレス、白いものの混じった髪、見たこともない顔立ち。しばらく黙って眺めてから、口を開いた。</p>
+<p class="dialogue">「そなた、<ruby>唐土<rp>（</rp><rt>もろこし</rt><rp>）</rp></ruby>よりも遠い国の御方か」</p>
+<p class="dialogue">「ええ、たぶん……。ずっと西の国から参りました。マリーと申します」マリーは膝を折ってから、おそるおそる尋ねた。「あの、尼僧さま、でいらっしゃいますの？」</p>
+<p class="dialogue">「鎌倉の、<ruby>頼朝<rp>（</rp><rt>よりとも</rt><rp>）</rp></ruby>が妻じゃ」</p>
+<p>ヨリトモ。マリーの知らない名だった。それなのに、言葉の意味だけは、なぜかすとんと胸に落ちてくる。この国の武士たちを束ねた、将軍さまの奥方。</p>
+<p class="dialogue">「まあ……将軍さまの」</p>
+<p class="dialogue">「今はただの尼じゃ。<ruby>政子<rp>（</rp><rt>まさこ</rt><rp>）</rp></ruby>と呼ぶがよい。位を賜ったときの名じゃがな」<sup><a class="note-ref" id="ref-c2n2" href="#c2n2" aria-label="注釈 二　「政子」という名">二</a></sup></p>
+<p>政子はそう言うと、すたすたと囲炉裏端まで歩いてきて、空いた座布団に腰を下ろした。奥で眠る謙信にちらりと目をやり、それきり気にもとめずに、ぱたぱたと団扇を使いはじめた。</p>
+<p class="dialogue">「マサコさま、ですわね」</p>
+<p class="dialogue">「うむ。マリー殿」</p>
+<p class="scene">二</p>
+<p>マリーが焼き菓子の残りを勧めると、政子は一枚つまんで、ぱりりとかじった。</p>
+<p class="dialogue">「甘い。……が、悪くない」</p>
+<p class="dialogue">「お口に合ってよかった。夫も甘いものが好きでしたの。錠前をいじるのが趣味の、おだやかな人でしたわ」</p>
+<p>でした、と言うところで、マリーは少しだけ目を伏せた。政子はそれに気づいたようだったが、何も訊かずに鼻を鳴らした。<sup><a class="note-ref" id="ref-c2n3" href="#c2n3" aria-label="注釈 三　ルイ十六世">三</a></sup></p>
+<p class="dialogue">「おだやかな夫か。羨ましいことじゃ。わらわの夫は、ほうぼうにおだやかすぎてな」</p>
+<p class="dialogue">「ほうぼうに？」</p>
+<p class="dialogue">「わらわが子を身ごもっておるあいだに、<ruby>亀の前<rp>（</rp><rt>かめのまえ</rt><rp>）</rp></ruby>という女を、近くの屋敷に住まわせておった。わらわが気づかぬとでも思うたのであろう」</p>
+<p>政子は団扇をぱたりと止めた。</p>
+<p class="dialogue">「ゆえに、<ruby>牧宗親<rp>（</rp><rt>まきむねちか</rt><rp>）</rp></ruby>に命じて、その屋敷を打ち壊させた」<sup><a class="note-ref" id="ref-c2n4" href="#c2n4" aria-label="注釈 四　亀の前の屋敷">四</a></sup></p>
+<p>マリーの顔から、すうっと血の気が引いた。</p>
+<p class="dialogue">「お、お屋敷を……？」</p>
+<p class="dialogue">「屋敷を、じゃ。女は逃げおおせた。わらわとて、鬼ではない」政子は涼しい顔で二枚目をかじった。「そなたの国では、こういうことはせぬのか」</p>
+<p class="dialogue">「い、いたしませんわ。……でも」マリーは少し考えて、声をひそめた。「わたくしにも、ひとり、どうしても口をききたくないご婦人がおりましたの。義理のお祖父さまの、お気に入りの方で」</p>
+<p class="dialogue">「ほう」</p>
+<p class="dialogue">「宮廷じゅうが、わたくしがいつその方に話しかけるかと見ておりました。何か月も知らん顔をして、とうとう周りに頼みこまれて、ようやく口にしたのが……」マリーはそこで、つんと顎を上げてみせた。「『今日のヴェルサイユは、人が多いこと』」</p>
+<p>政子は団扇を持ったまま、しばらく黙っていた。</p>
+<p class="dialogue">「……それだけか」</p>
+<p class="dialogue">「それだけですわ。それきり、二度と話しかけませんでしたの」<sup><a class="note-ref" id="ref-c2n5" href="#c2n5" aria-label="注釈 五　デュ・バリー夫人への一言">五</a></sup></p>
+<p>政子の肩が、小さく揺れた。やがて、こらえきれずに声を立てて笑いだした。</p>
+<p class="dialogue">「屋敷を壊すか、ひと言で済ますか。やり方は違えど、女の意地じゃな」</p>
+<p class="dialogue">「ええ、女の意地ですわ」</p>
+<p>二人の笑い声に、奥の謙信がううんとうなって寝返りを打った。ばくは<ruby>急須<rp>（</rp><rt>きゅうす</rt><rp>）</rp></ruby>を抱えて、くすくすと肩を揺らした。</p>
+<p class="scene">三</p>
+<p>笑いがおさまると、マリーが尋ねた。</p>
+<p class="dialogue">「マサコさまは、お子さまは？」</p>
+<p>団扇の動きが、ゆっくりになった。</p>
+<p class="dialogue">「四人おった」</p>
+<p>おった、という言い方に、マリーははっと口をつぐんだ。</p>
+<p class="dialogue">「上の娘は、許嫁を父親に討たれて、それきり心を病んだ。下の娘も、病で若くして逝った。長男は将軍となったが、家を割りかけたゆえ、わらわがその座から降ろした。伊豆の寺に押しこめられ、そこで殺された。次男は和歌の好きな、やさしい子であった。八幡宮の石段で、甥に斬られた」</p>
+<p>政子は、もう何度も胸のうちで繰り返してきた文句を読み上げるように、淡々と言った。</p>
+<p class="dialogue">「みな、わらわより先に逝った。わらわは、四人ともを見送った母じゃ」<sup><a class="note-ref" id="ref-c2n6" href="#c2n6" aria-label="注釈 六　政子の子どもたち">六</a></sup></p>
+<p>炭が、ぱちりと鳴った。</p>
+<p>マリーはしばらく黙っていたが、やがて膝の上で両手を重ねた。</p>
+<p class="dialogue">「わたくしも、二人を亡くしました。下の娘は、一つになる前に。上の息子は、七つの夏に」</p>
+<p class="dialogue">「……そうか」</p>
+<p class="dialogue">「残る娘と息子は、生きております。でも、引き離されてしまって、もう会えませんの」</p>
+<p>政子は、ふっと息をついた。</p>
+<p class="dialogue">「生きておるなら、よいではないか」</p>
+<p>その言葉は、責めるつもりで出たものではなかった。けれど、マリーの肩がぴくりと震えた。</p>
+<p class="dialogue">「……よくは、ありませんわ」</p>
+<p>マリーの声は細かったが、まっすぐだった。</p>
+<p class="dialogue">「どこにいるのかも、泣いているのかも、ご飯を食べているのかも、何ひとつ分からないのです。息子はまだ八つですのに。生きているからこそ、毎晩、あの子が呼ぶ声が聞こえる気がして」<sup><a class="note-ref" id="ref-c2n7" href="#c2n7" aria-label="注釈 七　マリーの子どもたち">七</a></sup></p>
+<p>ばくの手が、急須の上で止まった。</p>
+<p>ほんのひと呼吸ぶん。それから、ばくは何事もなかったように、二人の<ruby>湯呑み<rp>（</rp><rt>ゆのみ</rt><rp>）</rp></ruby>へ静かに茶を注ぎ足した。</p>
+<p>政子は長いあいだ、湯気を見ていた。</p>
+<p class="dialogue">「……すまぬ」</p>
+<p>ぽつりと言った。</p>
+<p class="dialogue">「わらわには、もう案じる子さえおらぬ。ゆえに、案じられる子がおるそなたが、つい羨ましゅうなった。……愚かなことを申した」</p>
+<p>マリーは首を振り、政子の皺だらけの手に、自分の手をそっと重ねた。</p>
+<p class="scene">四</p>
+<p class="dialogue">「なにゆえ、子と引き離された」</p>
+<p>政子に問われて、マリーは小さく笑った。</p>
+<p class="dialogue">「わたくし、フランスという国の、王妃でしたの」</p>
+<p class="dialogue">「であろうな」政子は少しも驚かなかった。「さきほどの意地の張り方は、ただの家の女のものではない」</p>
+<p class="dialogue">「国の人たちに、ずいぶん嫌われてしまいましたわ。あるとき、わたくしの名を騙って、とてつもなく高価な首飾りを手に入れようとした人たちがいたのです。わたくしは頼んでもいないし、見たこともありませんでしたのに、国じゅうが、王妃がやったのだと信じました」<sup><a class="note-ref" id="ref-c2n8" href="#c2n8" aria-label="注釈 八　首飾り事件と刷り物">八</a></sup></p>
+<p>マリーは湯呑みを両手で包んだ。</p>
+<p class="dialogue">「街では、わたくしを笑いものにする刷り物が売られました。ひどい絵と、ひどい言葉で。わたくしではない女が、わたくしの名前で、毎日ばかなことをしているのです」</p>
+<p>政子は団扇を膝に置いた。</p>
+<p class="dialogue">「わらわも、老いてから一度、大きな戦の前に立った。京の院が、鎌倉を討てと仰せになってな。御家人どもは浮き足立った。朝廷に弓を引けば、末代まで逆賊と呼ばれよう、とな」</p>
+<p class="dialogue">「それで、どうなさいましたの」</p>
+<p class="dialogue">「皆を集めて、亡き夫の恩を説いた。もっとも、わらわが自ら声を張り上げたのではない。わらわの言葉を、景盛に読み上げさせた」<sup><a class="note-ref" id="ref-c2n9" href="#c2n9" aria-label="注釈 九　承久の乱の演説">九</a></sup></p>
+<p>政子は、遠いものを見るように目を細めた。</p>
+<p class="dialogue">「声は人のものでも、心はわらわのものじゃ」</p>
+<p class="scene">五</p>
+<p>囲炉裏の火が少し低くなっていた。</p>
+<p>政子はマリーのほうへ向き直った。</p>
+<p class="dialogue">「噂は人が作る。刷り物も、昔語りも、わらわたちの手の届かぬところで勝手に育つ。止めようとて止められぬ」</p>
+<p>マリーは黙ってうなずいた。</p>
+<p class="dialogue">「じゃが、最期の振る舞いだけは、己のものぞ。だれに読み上げさせることもできぬ」</p>
+<p>マリーは、しばらく政子の目を見つめていた。それから背筋を伸ばし、重ねていた手をほどいた。</p>
+<p class="dialogue">「最期まで、わたくしは王妃で、母でいます」</p>
+<p>その声は、もう震えていなかった。</p>
+<p>囲炉裏の奥で、寝息を立てていた謙信が、目を閉じたまま、小さくうなずいた。</p>
+<p class="scene">六</p>
+<p>夜が更けていった。</p>
+<p>マリーはふと思いついて、ドレスの隠しから折りたたみの扇を取り出した。象牙の骨に、薄紅の花が描かれた、小さな扇だった。</p>
+<p class="dialogue">「マサコさま。よろしければ、これを」</p>
+<p>政子は扇を受け取り、ぱらりと開いて、目を見はった。</p>
+<p class="dialogue">「扇ではないか。……妙な絵じゃが、骨の組み方は、わらわの知る扇と同じじゃ」</p>
+<p class="dialogue">「はるか東の国から渡ってきたものだと、聞いたことがありますわ」</p>
+<p>政子はしばらく扇を眺めていたが、やがて自分の団扇をマリーに差し出した。</p>
+<p class="dialogue">「ならば、これをやろう。鎌倉の夏の風じゃ」</p>
+<p>マリーは団扇を両手で受け取り、そっとあおいでみた。ぬるい夏の風が、白い髪をやさしく揺らした。</p>
+<p>扇は、ずいぶん長い遠回りをして、生まれた国の人の手に戻ってきたのだった。<sup><a class="note-ref" id="ref-c2n10" href="#c2n10" aria-label="注釈 十　扇の里帰り">十</a></sup></p>
+<figure class="illust-img"><img width="1280" height="720" src="assets/art/vol-1-05.jpg" alt="扇と団扇を取り替える政子とマリー" loading="lazy" decoding="async"><figcaption aria-hidden="true">扇と団扇を取り替える政子とマリー</figcaption></figure>
+<p>ばくは二人の湯呑みに最後の茶を足しながら、それぞれの胸の奥でもつれていた悪い夢を、ひと口ずつ、静かに食べた。</p>
+<p>遠くで、蝉がひと声だけ鳴いた。</p>
+<p>そして囲炉裏の奥で、寝ていたはずの男が、ゆっくりと身を起こした。</p>
+<a class="chapter-continuation" href="#chapter-4">
+  <span>次の話へ</span><strong>義と家</strong>
+</a>
+</div>
+</div>
+<details class="chapter-notes" open>
+<summary><span class="notes-title">第二話の注釈</span><span class="note-count">（10件）</span></summary>
+<div class="reading-strip notes-strip" role="region" aria-label="章末の注釈" tabindex="0">
+<dl class="vertical-flow">
+<div><dt id="c2n1"><span class="note-name">一　<ruby>政子<rp>（</rp><rt>まさこ</rt><rp>）</rp></ruby>の最期</span><a class="back-ref" href="#ref-c2n1" aria-label="注釈 一　政子の最期 の本文へ">本文へ</a></dt>
+<dd><span class="tag hist">史料</span><ruby>北条政子<rp>（</rp><rt>ほうじょうまさこ</rt><rp>）</rp></ruby>は嘉禄元年（一二二五）の旧暦七月、六十九歳で亡くなりました。本作では享年の姿で登場します。</dd></div>
+<div><dt id="c2n2"><span class="note-name">二　「<ruby>政子<rp>（</rp><rt>まさこ</rt><rp>）</rp></ruby>」という名</span><a class="back-ref" href="#ref-c2n2" aria-label="注釈 二　「政子」という名 の本文へ">本文へ</a></dt>
+<dd><span class="tag hist">史料</span>「政子」という名は、建保六年（一二一八）に朝廷から位を授かったときに記録に現れます。当時の女性は人前で実名を名乗らないのがふつうで、それ以前に何と呼ばれていたかは分かっていません。</dd></div>
+<div><dt id="c2n3"><span class="note-name">三　ルイ十六世</span><a class="back-ref" href="#ref-c2n3" aria-label="注釈 三　ルイ十六世 の本文へ">本文へ</a></dt>
+<dd><span class="tag hist">史料</span>夫のルイ十六世は一七九三年一月に処刑され、マリーより先に亡くなりました。錠前づくりを趣味にしていたことでも知られています。</dd></div>
+<div><dt id="c2n4"><span class="note-name">四　<ruby>亀の前<rp>（</rp><rt>かめのまえ</rt><rp>）</rp></ruby>の屋敷</span><a class="back-ref" href="#ref-c2n4" aria-label="注釈 四　亀の前の屋敷 の本文へ">本文へ</a></dt>
+<dd><span class="tag hist">史料</span>『<ruby>吾妻鏡<rp>（</rp><rt>あづまかがみ</rt><rp>）</rp></ruby>』によれば寿永元年（一一八二）、<ruby>頼家<rp>（</rp><rt>よりいえ</rt><rp>）</rp></ruby>を身ごもっていた<ruby>政子<rp>（</rp><rt>まさこ</rt><rp>）</rp></ruby>は、<ruby>頼朝<rp>（</rp><rt>よりとも</rt><rp>）</rp></ruby>が亀の前という女性を近くに住まわせていると知り、<ruby>牧宗親<rp>（</rp><rt>まきむねちか</rt><rp>）</rp></ruby>に命じてその住まいを打ち壊させました。亀の前は逃れて無事でした。</dd>
+<dd><span class="tag lore">伝承</span>この出来事は、先妻が後妻を襲う「後妻打ち（うわなりうち）」の例として、のちの世でよく語られます。</dd></div>
+<div><dt id="c2n5"><span class="note-name">五　デュ・バリー夫人への一言</span><a class="back-ref" href="#ref-c2n5" aria-label="注釈 五　デュ・バリー夫人への一言 の本文へ">本文へ</a></dt>
+<dd><span class="tag hist">史料</span>マリーは、ルイ十五世（夫の祖父）の愛人デュ・バリー夫人を無視し続けましたが、一七七二年の元日、周囲に説得されて「今日のヴェルサイユは人が多いこと」とだけ声をかけたことが、当時の書簡に記されています。その後も親しく話すことはありませんでした。</dd></div>
+<div><dt id="c2n6"><span class="note-name">六　<ruby>政子<rp>（</rp><rt>まさこ</rt><rp>）</rp></ruby>の子どもたち</span><a class="back-ref" href="#ref-c2n6" aria-label="注釈 六　政子の子どもたち の本文へ">本文へ</a></dt>
+<dd><span class="tag hist">史料</span>大姫は許嫁の源義高を父<ruby>頼朝<rp>（</rp><rt>よりとも</rt><rp>）</rp></ruby>に討たれ、病がちのまま若くして亡くなりました。次女の三幡（乙姫）も十代で病死しています。長男の<ruby>頼家<rp>（</rp><rt>よりいえ</rt><rp>）</rp></ruby>は二代将軍になりましたが退けられ、伊豆の修善寺で殺されました。次男の<ruby>実朝<rp>（</rp><rt>さねとも</rt><rp>）</rp></ruby>は三代将軍となり、<ruby>鶴岡八幡宮<rp>（</rp><rt>つるがおかはちまんぐう</rt><rp>）</rp></ruby>で甥の公暁に殺されました。四人とも政子より先に亡くなっています。</dd></div>
+<div><dt id="c2n7"><span class="note-name">七　マリーの子どもたち</span><a class="back-ref" href="#ref-c2n7" aria-label="注釈 七　マリーの子どもたち の本文へ">本文へ</a></dt>
+<dd><span class="tag hist">史料</span>マリーには四人の子がいました。次女ソフィーは一歳になる前に、長男ルイ・ジョゼフは一七八九年六月に七歳で亡くなりました。次男ルイ・シャルルは一七九三年七月、八歳のときに母から引き離され、長女マリー・テレーズとも会えないまま、マリーは同年十月に処刑されました。</dd></div>
+<div><dt id="c2n8"><span class="note-name">八　首飾り事件と刷り物</span><a class="back-ref" href="#ref-c2n8" aria-label="注釈 八　首飾り事件と刷り物 の本文へ">本文へ</a></dt>
+<dd><span class="tag hist">史料</span>一七八五年、詐欺師たちが王妃の名を騙って高価なダイヤモンドの首飾りをだまし取る事件が起きました。マリーは無関係でしたが、世間では王妃への疑いと反感が強まりました。また革命前後には、王妃を中傷するパンフレットや風刺画が数多く出回りました。</dd></div>
+<div><dt id="c2n9"><span class="note-name">九　<ruby>承久<rp>（</rp><rt>じょうきゅう</rt><rp>）</rp></ruby>の乱の演説</span><a class="back-ref" href="#ref-c2n9" aria-label="注釈 九　承久の乱の演説 の本文へ">本文へ</a></dt>
+<dd><span class="tag hist">史料</span>承久三年（一二二一）、後鳥羽上皇が幕府を討つ命を出すと、<ruby>政子<rp>（</rp><rt>まさこ</rt><rp>）</rp></ruby>は御家人たちに<ruby>頼朝<rp>（</rp><rt>よりとも</rt><rp>）</rp></ruby>の恩を説いて結束を促しました。『<ruby>吾妻鏡<rp>（</rp><rt>あづまかがみ</rt><rp>）</rp></ruby>』では、政子の言葉を安達景盛が代わりに読み上げたと記されています。</dd>
+<dd><span class="tag lore">伝承</span>軍記物の『承久記』では、政子本人が語りかけたように描かれています。</dd></div>
+<div><dt id="c2n10"><span class="note-name">十　扇の里帰り</span><a class="back-ref" href="#ref-c2n10" aria-label="注釈 十　扇の里帰り の本文へ">本文へ</a></dt>
+<dd><span class="tag hist">史料</span>折りたたみの扇は日本で生まれたとされ、中国を経てヨーロッパへ渡り、十八世紀のフランス宮廷でも貴婦人の持ち物として広く使われました。</dd></div>
+</dl>
+</div>
+</details>
+</section>
+<section class="chapter" aria-labelledby="heading-4">
+<h2 id="heading-4"><span class="part">第三話</span>　<span class="chapter-title">義と家</span></h2>
+<p class="strip-help">右から左へ。横スクロールか ← → キーで読み進めます。</p>
+<div class="reading-strip prose-strip" id="chapter-4" role="region" aria-labelledby="heading-4" tabindex="0">
+<div class="prose vertical-flow">
+<p class="prose-title" aria-hidden="true">第三話　義と家</p>
+<p class="scene">一</p>
+<p><ruby>謙信<rp>（</rp><rt>けんしん</rt><rp>）</rp></ruby>は身を起こし、肩から落ちかけた<ruby>綿入れ<rp>（</rp><rt>わたいれ</rt><rp>）</rp></ruby>を手で押さえた。</p>
+<p><ruby>囲炉裏<rp>（</rp><rt>いろり</rt><rp>）</rp></ruby>のむこうに、見知らぬ尼が座っていた。小柄な体に、きりりと結んだ口もと。手には、さきほどまでマリーが持っていた異国の扇がある。</p>
+<p>そのマリーはといえば、<ruby>政子<rp>（</rp><rt>まさこ</rt><rp>）</rp></ruby>から譲られた<ruby>団扇<rp>（</rp><rt>うちわ</rt><rp>）</rp></ruby>を胸に抱いたまま、<ruby>囲炉裏端<rp>（</rp><rt>いろりばた</rt><rp>）</rp></ruby>でこくりこくりと舟をこいでいた。今度は、彼女が眠る番らしい。</p>
+<p>尼は、謙信が目を覚ましたことに気づいても、少しも慌てなかった。値踏みするように、じっとこちらを見ている。謙信は居住まいを正した。</p>
+<p class="dialogue">「眠りこけておって、ご無礼いたした。<ruby>越後<rp>（</rp><rt>えちご</rt><rp>）</rp></ruby>の、<ruby>上杉謙信<rp>（</rp><rt>うえすぎけんしん</rt><rp>）</rp></ruby>と申す」</p>
+<p class="dialogue">「上杉……？」尼は小首をかしげた。「知らぬ家じゃな」<sup><a class="note-ref" id="ref-c3n1" href="#c3n1" aria-label="注釈 一　上杉氏の関東下向">一</a></sup></p>
+<p>謙信の眉が、ほんのわずかに下がった。<ruby>関東管領<rp>（</rp><rt>かんとうかんれい</rt><rp>）</rp></ruby>を継いで背負った、その上杉の名である。</p>
+<p class="dialogue">「……さようか」</p>
+<p class="dialogue">「わらわは、伊豆の北条の娘じゃ」</p>
+<p>その瞬間、謙信の右手が腰へ飛んだ。</p>
+<p>指が、空をつかんだ。</p>
+<p>刀は、この茶屋に来たときから消えている。腰に残っているのは、兵糧の小袋ひとつきりだ。分かってはいたのに、体が先に動いたのだ。謙信は空の手を腰にあてたまま、半ば膝を立てた格好で固まった。</p>
+<figure class="illust-img"><img width="1280" height="720" src="assets/art/vol-1-06.jpg" alt="腰の刀を探して空をつかむ謙信と、慌てるばく" loading="lazy" decoding="async"><figcaption aria-hidden="true">腰の刀を探して空をつかむ謙信と、慌てるばく</figcaption></figure>
+<p class="dialogue">「わ、わわっ」ばくが両手を上げて飛び出してきた。「ちがうよぉ、謙信さん！　別の北条だねぇ、別の！　小田原のほうじゃないよぉ！」<sup><a class="note-ref" id="ref-c3n2" href="#c3n2" aria-label="注釈 二　二つの北条">二</a></sup></p>
+<p>政子は扇をぱちりと閉じ、眉をひそめた。</p>
+<p class="dialogue">「小田原？　何の話じゃ」</p>
+<p>謙信はしばらくそのまま動かなかったが、やがて、そろそろと腰を下ろした。耳のあたりが、少し赤い。</p>
+<p class="dialogue">「……長年の、癖でござる」</p>
+<p class="dialogue">「物騒な癖じゃな」</p>
+<p>囲炉裏端で、マリーがむにゃむにゃと寝言を言った。</p>
+<p class="scene">二</p>
+<p class="dialogue">「伊豆の北条というと……」謙信はあらためて尼を見た。「まさか」</p>
+<p class="dialogue">「鎌倉の、<ruby>頼朝<rp>（</rp><rt>よりとも</rt><rp>）</rp></ruby>が妻じゃ」</p>
+<p>謙信は、すっと背筋を伸ばした。それから両の拳を膝の前につき、深く頭を下げた。</p>
+<p class="dialogue">「頼朝公の<ruby>御台所<rp>（</rp><rt>みだいどころ</rt><rp>）</rp></ruby>……<ruby>尼御台<rp>（</rp><rt>あまみだい</rt><rp>）</rp></ruby>さまにござったか。重ねてのご無礼、お許しくだされ」<sup><a class="note-ref" id="ref-c3n3" href="#c3n3" aria-label="注釈 三　尼御台">三</a></sup></p>
+<p>政子は少し意外そうに目を見開いた。</p>
+<p class="dialogue">「知らぬ家の者が、ずいぶんと丁寧じゃな」</p>
+<p class="dialogue">「わしは、関東管領の職を継いだ身にござる。その折、鎌倉の<ruby>鶴岡八幡宮<rp>（</rp><rt>つるがおかはちまんぐう</rt><rp>）</rp></ruby>で<ruby>拝賀<rp>（</rp><rt>はいが</rt><rp>）</rp></ruby>の式を執り行い申した」謙信は顔を上げた。「頼朝公が建てられた、あの社で」<sup><a class="note-ref" id="ref-c3n4" href="#c3n4" aria-label="注釈 四　関東管領と鶴岡八幡宮">四</a></sup></p>
+<p>政子の手の中で、扇がかすかに止まった。</p>
+<p>八幡宮。夫が鎌倉の真ん中に据えた社であり、次男が石段で斬られた場所でもある。けれど政子はそのことを口にせず、ただ「そうか」と言った。</p>
+<p class="dialogue">「あの社は、まだ建っておるか」</p>
+<p class="dialogue">「建ってござる。社へ向かう若宮大路も、まっすぐに」</p>
+<p class="dialogue">「……そうか」</p>
+<p>二度目の「そうか」は、少しだけやわらかかった。</p>
+<p>謙信は少し迷ってから、言い添えた。</p>
+<p class="dialogue">「上杉の名を継ぐ前は、長尾と名乗っており申した」</p>
+<p class="dialogue">「……長尾、か」<sup><a class="note-ref" id="ref-c3nx" href="#c3nx" aria-label="注釈 五　長尾の家">五</a></sup></p>
+<p>政子はそれだけ言うと、囲炉裏の火に目を落とし、しばらく黙った。謙信も、それ以上は問わなかった。</p>
+<p class="scene">三</p>
+<p>ばくが新しい茶を淹れ、二人の前に置いた。政子はそれをひと口すすり、謙信のほうへ向き直った。</p>
+<p class="dialogue">「謙信殿。そなた、子は」</p>
+<p class="dialogue">「実の子はおりませぬ。養子が二人」</p>
+<p class="dialogue">「跡目は、決めてあるのか」</p>
+<p>謙信は、すぐには答えなかった。</p>
+<p class="dialogue">「一人は姉の子の<ruby>景勝<rp>（</rp><rt>かげかつ</rt><rp>）</rp></ruby>。もう一人は、<ruby>景虎<rp>（</rp><rt>かげとら</rt><rp>）</rp></ruby>と申して……実を申せば、小田原の北条から迎えた子にござる」<sup><a class="note-ref" id="ref-c3n5" href="#c3n5" aria-label="注釈 六　二人の養子">六</a></sup></p>
+<p class="dialogue">「どちらに継がせる」</p>
+<p class="dialogue">「まだ、はっきりとは」</p>
+<p>政子の目が、すっと細くなった。</p>
+<p class="dialogue">「決めておらぬのか」</p>
+<p>その声には、さきほどまでの穏やかさがなかった。</p>
+<p class="dialogue">「わらわの子にも、兄と弟がおった。兄の<ruby>頼家<rp>（</rp><rt>よりいえ</rt><rp>）</rp></ruby>が跡を継いだが、その妻の家の比企が力をつけ、北条とぶつかった。比企は滅ぼされ、頼家は将軍の座を追われた」<sup><a class="note-ref" id="ref-c3n6" href="#c3n6" aria-label="注釈 七　比企能員の変">七</a></sup></p>
+<p>政子は扇を膝に置いた。</p>
+<p class="dialogue">「弟の<ruby>実朝<rp>（</rp><rt>さねとも</rt><rp>）</rp></ruby>を立てれば、今度は父の<ruby>時政<rp>（</rp><rt>ときまさ</rt><rp>）</rp></ruby>が、後妻の言うままに別の者を将軍に立てようとした。ゆえに、わらわは弟の義時と組んで、父を伊豆へ追うた。実の父をじゃ」<sup><a class="note-ref" id="ref-c3n7" href="#c3n7" aria-label="注釈 八　時政の追放">八</a></sup></p>
+<p>炭がぱちりと鳴った。</p>
+<p class="dialogue">「家は、血では守れぬ。親子でも、兄弟でも、争うときは争う。じゃからこそ、上に立つ者が決めねばならぬ。決めねば、残された者が争う」</p>
+<p>謙信は、黙って政子の目を受け止めていた。やがて、静かに口を開いた。</p>
+<p class="dialogue">「尼御台さまのお言葉、もっともにござる。じゃが、わしは血で家を守ろうとは思うておりませぬ」</p>
+<p class="dialogue">「ほう」</p>
+<p class="dialogue">「わしのもとには、国を追われた者が何人も逃げてまいった。主家の上杉さまも、信濃の村上殿も。わしは、助けを求められれば助ける。それが義と思うて生きてまいった」<sup><a class="note-ref" id="ref-c3n8" href="#c3n8" aria-label="注釈 九　謙信のもとへ逃れた人々">九</a></sup></p>
+<p>謙信は膝の上で拳を握った。</p>
+<p class="dialogue">「義に従う者は、血がなくとも集う。わしの家を支えるのは、そういう者たちでござる」</p>
+<p class="dialogue">「集うた者たちが、そなたの死後も同じ旗の下におると、言い切れるか」</p>
+<p>謙信は答えなかった。</p>
+<p class="scene">四</p>
+<p>ばくは囲炉裏の炭を<ruby>火箸<rp>（</rp><rt>ひばし</rt><rp>）</rp></ruby>で整えていた。</p>
+<p>その手が、ふと止まった。</p>
+<p>火箸の先で、赤い炭がひとつ、ころりと転がった。ばくはしばらくそれを見つめていたが、やがて何事もなかったように、元の場所へそっと戻した。</p>
+<p>政子も謙信も、それに気づかなかった。あるいは、気づかないふりをした。</p>
+<p class="scene">五</p>
+<p>長い沈黙のあとで、謙信がふと口を開いた。</p>
+<p class="dialogue">「尼御台さま。わしは、尼御台さまが守られた鎌倉の、その先を存じてござる」</p>
+<p>政子が顔を上げた。</p>
+<p>謙信の生きる世から見れば、鎌倉の北条は二百年以上も前に滅んでいる。北条の一族がそろって鎌倉で果てたことも、謙信は知っていた。</p>
+<p>謙信は、そのことを言わなかった。</p>
+<p class="dialogue">「尼御台さまが守られた武家の世は、わしの時代にも、まだ続いてござる」</p>
+<p>それだけを言って、謙信はもう一度、深く頭を下げた。<sup><a class="note-ref" id="ref-c3n9" href="#c3n9" aria-label="注釈 十　その後の鎌倉">十</a></sup></p>
+<figure class="illust-img"><img width="1280" height="720" src="assets/art/vol-1-07.jpg" alt="頭を下げる謙信と、目を伏せて応える政子" loading="lazy" decoding="async"><figcaption aria-hidden="true">頭を下げる謙信と、目を伏せて応える政子</figcaption></figure>
+<p>政子はしばらく、下げられた頭を見つめていた。何かを問いたげに唇が動き、それから、閉じた。この男が言わずにおいたものがあることを、察したのかもしれなかった。</p>
+<p>政子は目を伏せた。</p>
+<p class="dialogue">「わらわには、もう子はおらぬ。じゃが、わらわの声を聞いて立った者がおった」</p>
+<p>謙信は顔を上げた。</p>
+<p class="dialogue">「わしにも、子はおらぬ。じゃが、義を見て集うた者がおる」</p>
+<p>二人の目が合った。</p>
+<p>血を分けた子を、四人とも見送った母と、子を持たずに生きた男。家を守るために父さえ追った女と、義のためだけに戦いつづけた男。何もかもが違うはずの二人が、同じことを思っていた。</p>
+<p>あとに遺るのは、血ではない。人の心だ。</p>
+<p>政子の口もとが、ほんの少しだけゆるんだ。</p>
+<p class="dialogue">「……頑固な男じゃ」</p>
+<p class="dialogue">「尼御台さまほどでは」</p>
+<p>政子は鼻を鳴らし、扇で謙信の膝を軽くはたいた。</p>
+<p class="scene">六</p>
+<p>夜の底が、少しずつ薄くなっていった。</p>
+<p>謙信は<ruby>湯呑み<rp>（</rp><rt>ゆのみ</rt><rp>）</rp></ruby>を手にしたまま、囲炉裏の火をじっと見ていた。景勝の顔と、景虎の顔が、かわるがわる炎の中に浮かんでは消えた。</p>
+<p class="dialogue">「……決めねばならぬな」</p>
+<p>だれに言うともなく、小さくつぶやいた。<sup><a class="note-ref" id="ref-c3n10" href="#c3n10" aria-label="注釈 十一　御館の乱">十一</a></sup></p>
+<p>政子は何も言わなかった。ただ、満足げに一度だけうなずいた。</p>
+<p>ばくは<ruby>急須<rp>（</rp><rt>きゅうす</rt><rp>）</rp></ruby>を手に取りかけて、やめた。そのかわりに、謙信の胸の奥にわだかまっていた悪い夢を、ひと口だけ、そっと食べた。</p>
+<p>囲炉裏端では、マリーが団扇を抱いたまま、すうすうと寝息を立てている。</p>
+<p>障子のむこうが、ほのかに白みはじめていた。</p>
+<a class="chapter-continuation" href="#chapter-5">
+  <span>次の話へ</span><strong><ruby>一睡<rp>（</rp><rt>いっすい</rt><rp>）</rp></ruby>の夢</strong>
+</a>
+</div>
+</div>
+<details class="chapter-notes" open>
+<summary><span class="notes-title">第三話の注釈</span><span class="note-count">（11件）</span></summary>
+<div class="reading-strip notes-strip" role="region" aria-label="章末の注釈" tabindex="0">
+<dl class="vertical-flow">
+<div><dt id="c3n1"><span class="note-name">一　上杉氏の関東下向</span><a class="back-ref" href="#ref-c3n1" aria-label="注釈 一　上杉氏の関東下向 の本文へ">本文へ</a></dt>
+<dd><span class="tag hist">史料</span>上杉氏の祖とされる上杉重房は、建長四年（一二五二）、宗尊親王が鎌倉の将軍として下ったときに従って関東へ来ました。<ruby>政子<rp>（</rp><rt>まさこ</rt><rp>）</rp></ruby>が亡くなったのは嘉禄元年（一二二五）なので、政子は上杉の名を知らなかったことになります。</dd></div>
+<div><dt id="c3n2"><span class="note-name">二　二つの北条</span><a class="back-ref" href="#ref-c3n2" aria-label="注釈 二　二つの北条 の本文へ">本文へ</a></dt>
+<dd><span class="tag hist">史料</span><ruby>謙信<rp>（</rp><rt>けんしん</rt><rp>）</rp></ruby>が長く戦った小田原の北条氏は、伊勢宗瑞（北条早雲）の家系で、子の氏綱の代から北条を名乗りました。鎌倉の北条氏とは血のつながりがなく、区別して「後北条氏」とも呼ばれます。謙信は永禄四年（一五六一）に小田原城を囲んでいます。</dd></div>
+<div><dt id="c3n3"><span class="note-name">三　<ruby>尼御台<rp>（</rp><rt>あまみだい</rt><rp>）</rp></ruby></span><a class="back-ref" href="#ref-c3n3" aria-label="注釈 三　尼御台 の本文へ">本文へ</a></dt>
+<dd><span class="tag hist">史料</span><ruby>頼朝<rp>（</rp><rt>よりとも</rt><rp>）</rp></ruby>の死後に出家した<ruby>政子<rp>（</rp><rt>まさこ</rt><rp>）</rp></ruby>は、『<ruby>吾妻鏡<rp>（</rp><rt>あづまかがみ</rt><rp>）</rp></ruby>』などで「<ruby>尼御台所<rp>（</rp><rt>あまみだいどころ</rt><rp>）</rp></ruby>」「尼御台」と呼ばれています。</dd></div>
+<div><dt id="c3n4"><span class="note-name">四　<ruby>関東管領<rp>（</rp><rt>かんとうかんれい</rt><rp>）</rp></ruby>と<ruby>鶴岡八幡宮<rp>（</rp><rt>つるがおかはちまんぐう</rt><rp>）</rp></ruby></span><a class="back-ref" href="#ref-c3n4" aria-label="注釈 四　関東管領と鶴岡八幡宮 の本文へ">本文へ</a></dt>
+<dd><span class="tag hist">史料</span><ruby>謙信<rp>（</rp><rt>けんしん</rt><rp>）</rp></ruby>（当時は長尾<ruby>景虎<rp>（</rp><rt>かげとら</rt><rp>）</rp></ruby>）は、<ruby>越後<rp>（</rp><rt>えちご</rt><rp>）</rp></ruby>に逃れてきた関東管領の上杉憲政から上杉の名跡と職を譲られ、永禄四年（一五六一）、鶴岡八幡宮で関東管領就任の<ruby>拝賀<rp>（</rp><rt>はいが</rt><rp>）</rp></ruby>の式を行いました。鶴岡八幡宮は、<ruby>頼朝<rp>（</rp><rt>よりとも</rt><rp>）</rp></ruby>が現在の地に移して整えた社です。</dd></div>
+<div><dt id="c3nx"><span class="note-name">五　長尾の家</span><a class="back-ref" href="#ref-c3nx" aria-label="注釈 五　長尾の家 の本文へ">本文へ</a></dt>
+<dd><span class="tag lore">伝承</span><ruby>謙信<rp>（</rp><rt>けんしん</rt><rp>）</rp></ruby>の生まれた<ruby>越後<rp>（</rp><rt>えちご</rt><rp>）</rp></ruby>の長尾氏は、鎌倉時代に相模国鎌倉郡の長尾郷にいた長尾氏の流れとされています。</dd>
+<dd><span class="tag hist">史料</span>『<ruby>吾妻鏡<rp>（</rp><rt>あづまかがみ</rt><rp>）</rp></ruby>』によれば、建保七年（一二一九）正月、<ruby>鶴岡八幡宮<rp>（</rp><rt>つるがおかはちまんぐう</rt><rp>）</rp></ruby>で<ruby>実朝<rp>（</rp><rt>さねとも</rt><rp>）</rp></ruby>を斬った公暁は、三浦義村が遣わした長尾定景らに討たれました。公暁は<ruby>頼家<rp>（</rp><rt>よりいえ</rt><rp>）</rp></ruby>の子で、<ruby>政子<rp>（</rp><rt>まさこ</rt><rp>）</rp></ruby>にとっては孫にあたります。</dd></div>
+<div><dt id="c3n5"><span class="note-name">六　二人の養子</span><a class="back-ref" href="#ref-c3n5" aria-label="注釈 六　二人の養子 の本文へ">本文へ</a></dt>
+<dd><span class="tag hist">史料</span>上杉<ruby>景勝<rp>（</rp><rt>かげかつ</rt><rp>）</rp></ruby>は<ruby>謙信<rp>（</rp><rt>けんしん</rt><rp>）</rp></ruby>の姉の子です。上杉<ruby>景虎<rp>（</rp><rt>かげとら</rt><rp>）</rp></ruby>は小田原の北条氏康の子で、北条との同盟の証として<ruby>越後<rp>（</rp><rt>えちご</rt><rp>）</rp></ruby>へ来て、謙信の養子になりました。</dd></div>
+<div><dt id="c3n6"><span class="note-name">七　<ruby>比企能員<rp>（</rp><rt>ひきよしかず</rt><rp>）</rp></ruby>の変</span><a class="back-ref" href="#ref-c3n6" aria-label="注釈 七　比企能員の変 の本文へ">本文へ</a></dt>
+<dd><span class="tag hist">史料</span>建仁三年（一二〇三）、<ruby>頼家<rp>（</rp><rt>よりいえ</rt><rp>）</rp></ruby>の妻の実家である比企氏が、北条<ruby>時政<rp>（</rp><rt>ときまさ</rt><rp>）</rp></ruby>らによって滅ぼされました。頼家は将軍の座を退けられ、弟の<ruby>実朝<rp>（</rp><rt>さねとも</rt><rp>）</rp></ruby>が三代将軍になりました。</dd></div>
+<div><dt id="c3n7"><span class="note-name">八　<ruby>時政<rp>（</rp><rt>ときまさ</rt><rp>）</rp></ruby>の追放</span><a class="back-ref" href="#ref-c3n7" aria-label="注釈 八　時政の追放 の本文へ">本文へ</a></dt>
+<dd><span class="tag hist">史料</span>元久二年（一二〇五）、時政は後妻の牧の方とともに、<ruby>実朝<rp>（</rp><rt>さねとも</rt><rp>）</rp></ruby>に代えて娘婿の平賀朝雅を将軍に立てようとしたとされます。<ruby>政子<rp>（</rp><rt>まさこ</rt><rp>）</rp></ruby>と弟の義時はこれを退け、時政を伊豆へ隠居させました。</dd></div>
+<div><dt id="c3n8"><span class="note-name">九　<ruby>謙信<rp>（</rp><rt>けんしん</rt><rp>）</rp></ruby>のもとへ逃れた人々</span><a class="back-ref" href="#ref-c3n8" aria-label="注釈 九　謙信のもとへ逃れた人々 の本文へ">本文へ</a></dt>
+<dd><span class="tag hist">史料</span>北条氏に追われた<ruby>関東管領<rp>（</rp><rt>かんとうかんれい</rt><rp>）</rp></ruby>の上杉憲政や、武田信玄に信濃を追われた村上義清らが、謙信を頼って<ruby>越後<rp>（</rp><rt>えちご</rt><rp>）</rp></ruby>へ逃れました。謙信は彼らを受け入れ、その旧領を取り戻すために出兵しています。</dd></div>
+<div><dt id="c3n9"><span class="note-name">十　その後の鎌倉</span><a class="back-ref" href="#ref-c3n9" aria-label="注釈 十　その後の鎌倉 の本文へ">本文へ</a></dt>
+<dd><span class="tag hist">史料</span>鎌倉幕府は元弘三年（一三三三）に滅び、北条氏の一族は鎌倉で自害しました。その後も室町幕府のもとで武家の政治は続き、<ruby>謙信<rp>（</rp><rt>けんしん</rt><rp>）</rp></ruby>の生きた戦国時代に至ります。</dd>
+<dd><span class="tag hist">史料</span>戦国の武将たちにとって、<ruby>頼朝<rp>（</rp><rt>よりとも</rt><rp>）</rp></ruby>が開いた鎌倉の武家政権は手本でした。謙信が<ruby>関東管領<rp>（</rp><rt>かんとうかんれい</rt><rp>）</rp></ruby>の<ruby>拝賀<rp>（</rp><rt>はいが</rt><rp>）</rp></ruby>を、頼朝ゆかりの<ruby>鶴岡八幡宮<rp>（</rp><rt>つるがおかはちまんぐう</rt><rp>）</rp></ruby>で行ったのもその表れとされます。のちに徳川家康も、鎌倉幕府の記録『<ruby>吾妻鏡<rp>（</rp><rt>あづまかがみ</rt><rp>）</rp></ruby>』を愛読したことで知られています。</dd></div>
+<div><dt id="c3n10"><span class="note-name">十一　<ruby>御館の乱<rp>（</rp><rt>おたてのらん</rt><rp>）</rp></ruby></span><a class="back-ref" href="#ref-c3n10" aria-label="注釈 十一　御館の乱 の本文へ">本文へ</a></dt>
+<dd><span class="tag hist">史料</span><ruby>謙信<rp>（</rp><rt>けんしん</rt><rp>）</rp></ruby>は天正六年（一五七八）、跡継ぎをはっきり決めないまま急に亡くなりました。その直後、<ruby>景勝<rp>（</rp><rt>かげかつ</rt><rp>）</rp></ruby>と<ruby>景虎<rp>（</rp><rt>かげとら</rt><rp>）</rp></ruby>が家督を争う「御館の乱」が起き、翌年、景虎は敗れて自害しました。</dd></div>
+</dl>
+</div>
+</details>
+</section>
+<section class="chapter" aria-labelledby="heading-5">
+<h2 id="heading-5"><span class="part">終章</span>　<span class="chapter-title"><ruby>一睡<rp>（</rp><rt>いっすい</rt><rp>）</rp></ruby>の夢</span></h2>
+<p class="strip-help">右から左へ。横スクロールか ← → キーで読み進めます。</p>
+<div class="reading-strip prose-strip" id="chapter-5" role="region" aria-labelledby="heading-5" tabindex="0">
+<div class="prose vertical-flow">
+<p class="prose-title" aria-hidden="true">終章　<ruby>一睡<rp>（</rp><rt>いっすい</rt><rp>）</rp></ruby>の夢</p>
+<p class="scene">一</p>
+<p>障子の白さが、少しずつ部屋の奥まで届きはじめていた。</p>
+<p><ruby>囲炉裏端<rp>（</rp><rt>いろりばた</rt><rp>）</rp></ruby>で、マリーが小さく伸びをした。<ruby>団扇<rp>（</rp><rt>うちわ</rt><rp>）</rp></ruby>を胸に抱いたまま、ゆっくりと目を開ける。</p>
+<p class="dialogue">「……まあ。わたくし、眠っておりましたの？」</p>
+<p class="dialogue">「よう眠っておった」<ruby>政子<rp>（</rp><rt>まさこ</rt><rp>）</rp></ruby>が扇をひらりと動かした。「寝言まで言うておったぞ」</p>
+<p class="dialogue">「寝言、などと」マリーは頬を染め、それから向かいの<ruby>謙信<rp>（</rp><rt>けんしん</rt><rp>）</rp></ruby>に気づいて目を丸くした。「ケンシンさま。起きていらしたのね」</p>
+<p class="dialogue">「先ほどまでは、こちらが寝ておったゆえ」</p>
+<p>謙信は苦笑した。思えばこの一夜、三人は代わる代わる眠り、代わる代わる目を覚ましていた。三人がそろって目を開けているのは、これが初めてだった。</p>
+<p>ばくが<ruby>鉄瓶<rp>（</rp><rt>てつびん</rt><rp>）</rp></ruby>に水を足し、湯をわかしなおしている。細い湯気が白い障子のほうへ立ちのぼった。</p>
+<p class="dialogue">「みんな起きたねぇ。じゃあ、最後のお茶にしようか」</p>
+<p>最後、という言葉に、誰も何も言わなかった。</p>
+<p>謙信の袖口には、ここへ来たときの雪が、ひとしずくだけ溶け残って光っている。マリーのドレスの裾には、赤い落ち葉が一枚。その胸には、政子の夏の団扇。三人がそれぞれ連れてきた季節が、ここにそろっていた。</p>
+<figure class="illust-img"><img width="1280" height="720" src="assets/art/vol-1-08.jpg" alt="夜明けの白い障子を背に並ぶ三人の後ろ姿" loading="lazy" decoding="async"><figcaption aria-hidden="true">夜明けの白い障子を背に並ぶ三人の後ろ姿</figcaption></figure>
+<p class="scene">二</p>
+<p class="dialogue">「お湯を運ぶの、お手伝いいたしますわ」</p>
+<p>マリーが勢いよく立ち上がった。ところが、まだ眠気が抜けていなかったらしい。足もとがふらりと揺れた。</p>
+<p>むぎゅ、と音がした。</p>
+<p>マリーの小さな靴が、ばくの丸い足の上にのっていた。</p>
+<p class="dialogue">「まあ、ごめんあそばせ」マリーはあわてて足をどけた。「わざとではございませんのよ」<sup><a class="note-ref" id="ref-c4n1" href="#c4n1" aria-label="注釈 一　処刑台での言葉">一</a></sup></p>
+<p>ばくは片足を抱えて、しばらくぷるぷると震えていた。</p>
+<p class="dialogue">「……夢の中でも、痛いものは痛いねぇ」</p>
+<p>政子が扇の陰で、ふっと笑った。</p>
+<p class="scene">三</p>
+<p>最後のお茶はこれまででいちばん熱かった。</p>
+<p>マリーはゆうべの焼き菓子の残りを小皿に並べた。ご飯と砂糖で焼いた、少しいびつな菓子である。</p>
+<p>謙信は腰の小袋を探り、底に残っていた塩の包みを取り出した。指でひとつまみして、マリーの菓子の端にぱらりと落とす。</p>
+<p class="dialogue">「甘いものには、塩がよう合う」</p>
+<p>マリーは目をしばたたかせてから、ひと口かじった。</p>
+<p class="dialogue">「……まあ。本当ですわ。ゆうべより、ずっと」</p>
+<p class="dialogue">「ゆうべ、ここで覚えた食い方にござる」</p>
+<p>政子は茶をすすりながら、マリーの膝の団扇に目をやった。マリーがはっとして、団扇を両手で差し出す。</p>
+<p class="dialogue">「お返しいたします。大切なものでしょう」</p>
+<p class="dialogue">「よい」政子は手を振った。「持ってゆけ。わらわには、これがある」</p>
+<p>そう言って、異国の扇をぱちりと鳴らした。マリーは団扇を胸に戻し、深くうなずいた。</p>
+<p>謙信が<ruby>湯呑み<rp>（</rp><rt>ゆのみ</rt><rp>）</rp></ruby>を置き、ぽつりと言った。</p>
+<p class="dialogue">「……杯が、ほしいのう」</p>
+<p class="dialogue">「ここ、お茶屋さんなんだけどねぇ」ばくは口をとがらせたが、棚の奥から小さな徳利を出してきた。「一杯だけだよぉ」</p>
+<p>空いた湯呑みに、酒がとくとくと注がれた。謙信はそれをすぐには飲まず、両手で包んだまま膝に置いた。</p>
+<p class="scene">四</p>
+<p>障子の白さが、また一段明るくなった。</p>
+<p>最初に立ち上がったのは、政子だった。</p>
+<p class="dialogue">「わらわは先に戻る。鎌倉が待っておる」</p>
+<p>ばくが黙ってのれんの前へ進み、布を持ち上げた。政子はその手前で足を止めたが、振り返りはしなかった。</p>
+<p class="dialogue">「謙信殿」</p>
+<p class="dialogue">「は」</p>
+<p class="dialogue">「……決めよ」</p>
+<p>それだけ言うと、小柄な背中は、のれんの向こうの白い光の中へ消えた。謙信は、その背に向かって深く頭を下げた。</p>
+<p>次に立ったのは、マリーだった。</p>
+<p class="dialogue">「わたくしも、まいりますわ」</p>
+<p>のれんの前で、マリーは振り返った。</p>
+<p class="dialogue">「戻りましたら、手紙を書かなければなりませんの」少し考えてから、言い足した。「……今なら、書ける気がいたします」<sup><a class="note-ref" id="ref-c4n3" href="#c4n3" aria-label="注釈 二　最後の手紙">二</a></sup></p>
+<p>誰に宛てた手紙なのかは、言わなかった。謙信も、尋ねなかった。</p>
+<p>マリーはドレスの裾をつまみ、片足を引いて、宮廷の作法どおりに深く膝を折った。謙信に、それから、ばくに。顔を上げたとき、その目もとは少し赤かったが、口もとは笑っていた。</p>
+<p class="dialogue">「お茶とお菓子を、ありがとう存じました。……とても、楽しゅうございましたわ」</p>
+<p>ばくは<ruby>急須<rp>（</rp><rt>きゅうす</rt><rp>）</rp></ruby>を持ったまま、何か言おうとした。けれど急須を持つ手は、そこで止まり、言葉は出てこなかった。</p>
+<p>のれんがふわりと揺れて、マリーの姿が消えた。</p>
+<p class="scene">五</p>
+<p>茶屋には、謙信とばくだけが残った。</p>
+<p>炭が、小さく鳴った。謙信は膝の湯呑みを持ち上げ、ゆっくりと酒を干した。</p>
+<p>それから、障子の白い光に目を細め、低い声で詠じた。</p>
+<p class="dialogue">「四十九年<ruby>一睡<rp>（</rp><rt>いっすい</rt><rp>）</rp></ruby>の夢、一期の栄華<ruby>一盃<rp>（</rp><rt>いっぱい</rt><rp>）</rp></ruby>の酒」<sup><a class="note-ref" id="ref-c4n4" href="#c4n4" aria-label="注釈 三　謙信の辞世">三</a></sup></p>
+<p>ばくは、しばらく何も言わなかった。やがて丸い鼻をひくりと動かして、笑った。</p>
+<p class="dialogue">「いい夢だったねぇ」</p>
+<p class="dialogue">「うむ」謙信も笑った。「よい夢であった」</p>
+<p>謙信は立ち上がり、腰の小袋を軽くたたいた。のれんの前で一度だけ振り返って、ばくに会釈すると、笑ったまま、のれんをくぐった。</p>
+<p class="scene">六</p>
+<p>誰もいなくなった茶屋は、急に広く見えた。</p>
+<p>ばくは三つの湯呑みをひとつずつ洗い、盆に並べた。<ruby>囲炉裏<rp>（</rp><rt>いろり</rt><rp>）</rp></ruby>の灰をならし、鉄瓶に水を足す。それから表へ出て、朝の風に少しずれたのれんを、軒にかけなおした。藍の布の真ん中で、白い紋がかすかに揺れた。</p>
+<figure class="illust-img"><img width="1280" height="720" src="assets/art/vol-1-09.jpg" alt="誰もいない茶屋で、のれんを掛け直すばく" loading="lazy" decoding="async"><figcaption aria-hidden="true">誰もいない茶屋で、のれんを掛け直すばく</figcaption></figure>
+<p>店の中へ戻ると、並べた湯呑みのそばに、赤い落ち葉が一枚、ぽつんと残っていた。</p>
+<p>ばくはそれをつまみ上げてしばらく眺め、そっと棚の上に置いた。</p>
+<p class="dialogue">「さて」</p>
+<p>大きなあくびをひとつして、ばくはのれんの向こうを見やった。</p>
+<p class="dialogue">「次は、どなたが迷いこんでくるかねぇ」</p>
+<p class="scene">（第一巻　了）</p>
+<a class="chapter-continuation" href="yumeutsutsu_vol2.html#chapter-1">
+  <span>次の巻へ</span><strong>二の巻　前へ退く夜</strong>
+</a>
+</div>
+</div>
+<details class="chapter-notes" open>
+<summary><span class="notes-title">終章の注釈</span><span class="note-count">（3件）</span></summary>
+<div class="reading-strip notes-strip" role="region" aria-label="章末の注釈" tabindex="0">
+<dl class="vertical-flow">
+<div><dt id="c4n1"><span class="note-name">一　処刑台での言葉</span><a class="back-ref" href="#ref-c4n1" aria-label="注釈 一　処刑台での言葉 の本文へ">本文へ</a></dt>
+<dd><span class="tag lore">伝承</span>マリーは処刑台に上がったとき、死刑執行人の足を踏んでしまい、「ごめんなさい、わざとではありません」と言ったと伝えられています。これが最期の言葉だったともいわれます。</dd></div>
+<div><dt id="c4n3"><span class="note-name">二　最後の手紙</span><a class="back-ref" href="#ref-c4n3" aria-label="注釈 二　最後の手紙 の本文へ">本文へ</a></dt>
+<dd><span class="tag hist">史料</span>処刑の日の未明、マリーは義妹のエリザベートに宛てて手紙を書きました。子どもたちのことを頼む内容でしたが、この手紙はエリザベートには届かず、のちに見つかりました。</dd></div>
+<div><dt id="c4n4"><span class="note-name">三　<ruby>謙信<rp>（</rp><rt>けんしん</rt><rp>）</rp></ruby>の<ruby>辞世<rp>（</rp><rt>じせい</rt><rp>）</rp></ruby></span><a class="back-ref" href="#ref-c4n4" aria-label="注釈 三　謙信の辞世 の本文へ">本文へ</a></dt>
+<dd><span class="tag lore">伝承</span>「四十九年<ruby>一睡<rp>（</rp><rt>いっすい</rt><rp>）</rp></ruby>夢　一期栄華<ruby>一盃<rp>（</rp><rt>いっぱい</rt><rp>）</rp></ruby>酒」は、謙信の辞世として伝わる句です。</dd>
+<dd><span class="tag hist">史料</span>謙信は天正六年（一五七八）三月、<ruby>春日山<rp>（</rp><rt>かすがやま</rt><rp>）</rp></ruby>城で倒れ、数日後に亡くなりました。四十九歳でした。</dd></div>
+</dl>
+</div>
+</details>
+</section>
+    </article>
+  </div>
+</main>
+<footer class="volume-end"><div class="volume-end-inner"><a class="next-volume" href="yumeutsutsu_vol2.html"><small>次の巻</small><strong>二の巻　前へ退く夜</strong></a><a class="library-link" href="index.html#library"><span class="library-icon" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span>巻の一覧</span></a></div></footer>
+<dialog class="note-dialog" aria-labelledby="note-title"><div class="note-dialog-inner">
+  <div class="note-tools"><p class="note-context"></p><button type="button" class="close-note" autofocus>本文に戻る</button></div>
+  <div class="reading-strip note-strip" role="region" aria-labelledby="note-title" tabindex="0">
+    <div class="note-copy vertical-flow"><h2 id="note-title"></h2><div class="note-content"></div></div>
+  </div>
+</div></dialog>
+</body>
+</html>

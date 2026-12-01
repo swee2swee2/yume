@@ -1,0 +1,564 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f3e8">
+  <title>夢うつつ茶屋 五の巻 ～夢路の夜～</title>
+  <link rel="stylesheet" href="reader.css" id="page-style">
+  <script data-runtime="reader.js">
+    (() => {
+      const runtime = document.currentScript.dataset.runtime;
+      const preference = "yumeutsutsu.asset-revision";
+      const url = new URL(location.href);
+      let revision = url.searchParams.get("assets");
+      try {
+        revision ??= sessionStorage.getItem(preference);
+      } catch {}
+      const resource = (path) => /^\d{13}$/.test(revision) ? path + "?v=" + revision : path;
+      const style = document.getElementById("page-style");
+      style.href = resource(style.getAttribute("href"));
+
+      document.addEventListener("DOMContentLoaded", () => {
+        const refresh = document.querySelector(".refresh-assets");
+        refresh.hidden = false;
+        refresh.addEventListener("click", () => {
+          const version = String(Date.now());
+          try {
+            sessionStorage.setItem(preference, version);
+          } catch {}
+          url.hash = location.hash;
+          url.searchParams.set("assets", version);
+          location.replace(url.href);
+        });
+
+        const script = document.createElement("script");
+        script.src = resource(runtime);
+        document.head.append(script);
+      }, { once: true });
+    })();
+  </script>
+</head>
+<body>
+<a class="skip-link" href="#chapter-1">本文へ移動</a>
+<header class="reader-header">
+  <div class="header-inner">
+    <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true">夢</span><span>夢うつつ茶屋</span></a>
+    <div class="header-nav">
+      <a class="library-link" href="index.html#library"><span class="library-icon" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span>巻の一覧</span></a>
+      <details class="quick-toc"><summary>章目次</summary><nav class="quick-nav" aria-label="章目次">
+<a href="#chapter-1"><small>第一話</small><span>名を知らぬ獣</span></a>
+<a href="#chapter-2"><small>第二話</small><span>測る人、渡る人</span></a>
+<a href="#chapter-3"><small>第三話</small><span>余白</span></a>
+<a href="#chapter-4"><small>終章</small><span>読まれる歌</span></a>
+      </nav></details>
+
+      <details class="reader-options" hidden>
+        <summary>読書設定</summary>
+        <div class="reader-options-panel">
+          <fieldset>
+            <legend>文字の向き</legend>
+            <div class="writing-options">
+              <label><input type="radio" name="writing" value="vertical" checked><span>縦書き</span></label>
+              <label><input type="radio" name="writing" value="horizontal"><span>横書き</span></label>
+            </div>
+          </fieldset>
+          <button type="button" class="refresh-assets" hidden>JS・CSSを再読み込み</button>
+        </div>
+      </details>
+    </div>
+  </div>
+</header>
+<main>
+  <div class="volume-intro" id="volume"><div class="volume-layout">
+    <div class="volume-copy"><p class="volume-label">五の巻</p><h1>夢路の夜</h1>
+    <p class="volume-guests"><ruby>大伴家持<rp>（</rp><rt>おおとものやかもち</rt><rp>）</rp></ruby>・レオナルド・ダ・ヴィンチ・フランシス・ドレーク</p>
+    <p class="volume-counts"><span>本文 10,251字</span><span>注釈 2,295字</span></p>
+    <a class="read-start" href="#chapter-1"><span class="book-icon" aria-hidden="true"></span>読みはじめる</a></div>
+    <figure class="volume-plate"><img width="1280" height="720" src="assets/art/vol-5-01.jpg" alt="秋の夜、紋ののれんの前に立つ冠の老人の後ろ姿" fetchpriority="high"></figure>
+  </div></div>
+  <div class="reading-layout">
+    <aside class="chapter-rail"><h2>この巻の目次</h2><nav class="rail-nav" aria-label="この巻の目次">
+<a href="#chapter-1"><small>第一話</small><span>名を知らぬ獣</span></a>
+<a href="#chapter-2"><small>第二話</small><span>測る人、渡る人</span></a>
+<a href="#chapter-3"><small>第三話</small><span>余白</span></a>
+<a href="#chapter-4"><small>終章</small><span>読まれる歌</span></a>
+    </nav></aside>
+    <article aria-label="五の巻　夢路の夜">
+<section class="chapter" aria-labelledby="heading-1">
+<h2 id="heading-1"><span class="part">第一話</span>　<span class="chapter-title">名を知らぬ<ruby>獣<rp>（</rp><rt>けもの</rt><rp>）</rp></ruby></span></h2>
+<p class="strip-help">右から左へ。横スクロールか ← → キーで読み進めます。</p>
+<div class="reading-strip prose-strip" id="chapter-1" role="region" aria-labelledby="heading-1" tabindex="0">
+<div class="prose vertical-flow">
+<p class="prose-title" aria-hidden="true">五の巻</p>
+<p class="prose-title" aria-hidden="true">第一話　名を知らぬ<ruby>獣<rp>（</rp><rt>けもの</rt><rp>）</rp></ruby></p>
+<p class="scene">一</p>
+<p>気がつくと、老人は見知らぬ道に立っていた。</p>
+<p>さっきまで、灯の下で書きためた歌の束をめくっていたはずである。紙の手ざわりがまだ指先に残っている。</p>
+<p>秋の夜だった。草むらのどこかで、虫がしきりに鳴いている。足もとの道はきれいに掃き清められ、行く手にひとつ、灯がともっていた。</p>
+<p>老人は口のなかで何かをころがしながら歩いた。目に入ったもの、耳に入ったものを、五つと七つの言葉に並べてみるのが、若いころからの癖である。虫の声、道の灯、見知らぬ夜。</p>
+<p>あと少しで歌になりかけたところで、老人は足を止めた。</p>
+<p>藍色ののれんが掛かっていた。真ん中に白い輪があり、その中で鼻の長い<ruby>獣<rp>（</rp><rt>けもの</rt><rp>）</rp></ruby>が丸くなって眠っている。</p>
+<p class="dialogue">「……はて。これは、何という獣であろう」</p>
+<p>老人は首をかしげた。歌は、どこかへ行ってしまった。</p>
+<p>白髪の、痩せた老人である。頭には黒い冠をいただき、ゆったりとした袍の袖が夜風にかすかにゆれていた。<sup><a class="note-ref" id="ref-v5c1n1" href="#v5c1n1" aria-label="注釈 一　大伴家持">一</a></sup></p>
+<figure class="illust-img"><img width="1280" height="720" src="assets/art/vol-5-02.jpg" alt="紋ののれんを見上げて首をかしげる家持" loading="lazy" decoding="async"><figcaption aria-hidden="true">紋ののれんを見上げて首をかしげる家持</figcaption></figure>
+<p>老人はのれんを静かにくぐった。</p>
+<p class="dialogue">「いらっしゃい。秋の夜は、長いねぇ」</p>
+<p><ruby>囲炉裏<rp>（</rp><rt>いろり</rt><rp>）</rp></ruby>の向こうで丸い獣が顔を上げた。のれんの紋と同じ、鼻の長い顔である。</p>
+<p>老人は、のれんと獣とを、二度、見くらべた。</p>
+<p class="dialogue">「……これは、のれんの獣が、抜け出してきたか」</p>
+<p class="dialogue">「抜け出してないよぉ。のれんのほうが、ぼくの似顔なんだねぇ」</p>
+<p class="scene">二</p>
+<p>床に切った囲炉裏の上では<ruby>自在鉤<rp>（</rp><rt>じざいかぎ</rt><rp>）</rp></ruby>から<ruby>鉄瓶<rp>（</rp><rt>てつびん</rt><rp>）</rp></ruby>が下がり、しゅんしゅんと湯気を立てていた。老人は袍の裾をととのえ、ていねいに腰をおろした。</p>
+<p class="dialogue">「<ruby>大伴家持<rp>（</rp><rt>おおとものやかもち</rt><rp>）</rp></ruby>と申す。<ruby>陸奥<rp>（</rp><rt>むつ</rt><rp>）</rp></ruby>の任をあずかる身だが、どうも道に迷うたらしい」<sup><a class="note-ref" id="ref-v5c1n2" href="#v5c1n2" aria-label="注釈 二　陸奥の任">二</a></sup></p>
+<p class="dialogue">「ぼくは、ばく。ここの主だよぉ」</p>
+<p class="dialogue">「ばく」</p>
+<p><ruby>家持<rp>（</rp><rt>やかもち</rt><rp>）</rp></ruby>はその名を口のなかでくり返した。歌の言葉をたしかめるときと、同じ口つきだった。</p>
+<p class="dialogue">「聞かぬ名だ。して、ばく殿は、何をする獣であろうか」</p>
+<p>ばくは、待っていましたとばかりに胸をそらした。鼻が、ぴんと持ち上がった。</p>
+<p class="dialogue">「夢を食べるんだよぉ。悪い夢を、ぱくっとねぇ」</p>
+<p>家持はまばたきをした。</p>
+<p class="dialogue">「夢を、食う」</p>
+<p class="dialogue">「そうだよぉ」</p>
+<p class="dialogue">「夢を食う獣など、聞いたこともない」<sup><a class="note-ref" id="ref-v5c1n3" href="#v5c1n3" aria-label="注釈 三　夢を食う獣">三</a></sup></p>
+<p>少しも意地の悪くない、心から不思議そうな声だった。それが、かえってこたえた。ばくの鼻は、しおしおと下がっていった。</p>
+<p class="dialogue">「……ぼく、けっこう有名なつもりだったんだけどねぇ」</p>
+<p class="dialogue">「これは、すまぬ。わたしが物を知らぬのであろう」</p>
+<p>家持はあわてて頭を下げた。ばくのほうが、もっとあわてた。</p>
+<p class="scene">三</p>
+<p>ばくは気を取りなおして、<ruby>急須<rp>（</rp><rt>きゅうす</rt><rp>）</rp></ruby>に湯をそそいだ。青い香りが、ふわりと立った。</p>
+<p class="dialogue">「どうぞ。あったまるよぉ」</p>
+<p>家持は<ruby>湯呑み<rp>（</rp><rt>ゆのみ</rt><rp>）</rp></ruby>を両手で受けとった。中をのぞきこみ、香りをかぎ、もう一度のぞきこんだ。</p>
+<p class="dialogue">「青い湯だな。……薬湯か」</p>
+<p class="dialogue">「お茶だよぉ」</p>
+<p class="dialogue">「ちゃ」<sup><a class="note-ref" id="ref-v5c1n4" href="#v5c1n4" aria-label="注釈 四　茶">四</a></sup></p>
+<p class="dialogue">「葉っぱを、お湯にひたすんだよぉ」</p>
+<p class="dialogue">「葉を、湯に」</p>
+<p>家持は湯呑みを目の高さまで持ち上げた。まるで神前に酒を捧げるような、おごそかな手つきだった。</p>
+<p class="dialogue">「そんなに、かしこまらなくていいんだよぉ」</p>
+<p class="dialogue">「いや。はじめて口にするものには、礼を尽くさねばならぬ」</p>
+<p>家持はひと口すすって、目を細めた。苦いのか、うまいのか、自分でも決めかねている顔だった。もうひと口すすって、ようやくうなずいた。</p>
+<p class="dialogue">「腹の底が、あたたまる。このところ、夜はめっきり冷えるゆえ、ありがたい」</p>
+<p>ばくの鼻が、少しだけ元気を取りもどした。</p>
+<p class="scene">四</p>
+<p>家持は、湯呑みを膝の上で包んだまま、しばらく火を見ていた。それから、ふと顔を上げた。</p>
+<p class="dialogue">「ばく殿。夢を食うと言われたな」</p>
+<p class="dialogue">「悪い夢だけだよぉ。それも、ひと口だけ」</p>
+<p class="dialogue">「わたしの知る夢は、食うものではない。通うものだ」</p>
+<p class="dialogue">「かよう？」</p>
+<p class="dialogue">「人が夢に見えるのは、その人が、こちらを思うてくれておるからだ。思いが深いと、魂が夜の道を通うて、相手の夢まで会いに来る。わたしの若いころから、みなそう歌うてきた」<sup><a class="note-ref" id="ref-v5c1n5" href="#v5c1n5" aria-label="注釈 五　夢に見える人">五</a></sup></p>
+<figure class="illust-img"><img width="1280" height="720" src="assets/art/vol-5-03.jpg" alt="囲炉裏をはさみ、夢路を語る家持と聞き入るばく" loading="lazy" decoding="async"><figcaption aria-hidden="true">囲炉裏をはさみ、夢路を語る家持と聞き入るばく</figcaption></figure>
+<p>家持の声は、低く、やわらかかった。言葉をひとつずつ選んで、火のそばに置いていくような話し方だった。</p>
+<p class="dialogue">「遠い任地におると、都から歌が届く。『昨夜、あなたが夢に見えました』と書いてある。そういうときは、ああ、まだ思われておるのだと、胸があたたかくなったものだ。会えぬ者どうしが、夢の道でだけは会える。そういうものだと、わたしは思うてきた」</p>
+<p>ばくは、口をぽかんとあけて聞いていた。</p>
+<p class="dialogue">「夢は、通り道かぁ」</p>
+<p>しみじみと、そう言った。</p>
+<p class="dialogue">「じゃあ、家持さんも、だれかの夢に、会いに行ったことがあるのかなぁ」</p>
+<p>家持は、少し考えた。</p>
+<p class="dialogue">「行こうと思うて眠った夜は、いくらもある。だが、ほんとうに行けたかどうかは、わたしには分からぬ。それは、相手の夢に聞いてみねばな」</p>
+<p>そう言って、家持は湯呑みの中をのぞいた。青い水面に、灯がひとつ、ゆれていた。</p>
+<p class="dialogue">「それは、いいねぇ。とっても、いいねぇ」</p>
+<p>それから、はっとして、自分の口を両手でふさいだ。</p>
+<p class="dialogue">「……ぼく、その道、食べちゃったことないかなぁ」</p>
+<p>家持は、目を丸くした。それから、肩をゆらして笑った。茶屋に来てはじめての、声を立てた笑いだった。</p>
+<p class="dialogue">「悪い夢だけ、ひと口なのであろう。ならば、ばく殿は、道を食う獣ではない。悪いものが通らぬよう、道の端に立つ番人だ」</p>
+<p class="dialogue">「番人かぁ」</p>
+<p>ばくの鼻が、すっかり持ち上がった。</p>
+<p class="scene">五</p>
+<p>家持はまた口のなかで何かをころがしはじめた。</p>
+<p class="dialogue">「夢を食う獣が、夢の道の番をする。……これは、歌になりそうだ」</p>
+<p>五つ、七つ、と指を折りかけて、家持は苦笑した。</p>
+<p class="dialogue">「いや、ならぬな。今夜は、どうも最後の句が出てこぬ」</p>
+<p class="dialogue">「歌を作るのが、好きなんだねぇ」</p>
+<p class="dialogue">「作るのも好きだが、集めるのも好きでな。人が詠んだ歌を聞くと、書きとめずにはおられぬ。都の歌も、ひなの歌も、名のない者の歌も、気がつけば、ずいぶんな量になった」</p>
+<p class="dialogue">「どうして、集めるのかなぁ」</p>
+<p class="dialogue">「声は、風に散る。詠んだ者が忘れてしまえば、歌もいっしょに消えてしまう。それが、どうにも惜しくてな」</p>
+<p>家持は袖のあたりを軽くおさえた。そこに、さっきまでめくっていた歌の束があるかのように。</p>
+<p>ばくは<ruby>火箸<rp>（</rp><rt>ひばし</rt><rp>）</rp></ruby>で炭をひとつ足した。</p>
+<p class="dialogue">「それは、いい癖だねぇ」</p>
+<p class="dialogue">「まわりの者には、紙ばかり増やすと、よう笑われたものだ」</p>
+<p>家持が、そう言って目を細めたときだった。</p>
+<p>表で、ざぶん、と大きな水音がした。</p>
+<p>茶屋の前に、池も川もないはずである。家持とばくは、顔を見あわせた。</p>
+<p class="dialogue">「船はどこだ！」</p>
+<p>のれんの向こうで、割れるような大声が響いた。</p>
+<a class="chapter-continuation" href="#chapter-2">
+  <span>次の話へ</span><strong>測る人、渡る人</strong>
+</a>
+</div>
+</div>
+<details class="chapter-notes" open>
+<summary><span class="notes-title">第一話の注釈</span><span class="note-count">（5件）</span></summary>
+<div class="reading-strip notes-strip" role="region" aria-label="章末の注釈" tabindex="0">
+<dl class="vertical-flow">
+<div><dt id="v5c1n1"><span class="note-name">一　<ruby>大伴家持<rp>（</rp><rt>おおとものやかもち</rt><rp>）</rp></ruby></span><a class="back-ref" href="#ref-v5c1n1" aria-label="注釈 一　大伴家持 の本文へ">本文へ</a></dt>
+<dd><span class="tag hist">史料</span>大伴家持は奈良時代の歌人で、朝廷に仕えた官人です。父は、同じく歌人として知られる大伴旅人です。生まれた年ははっきりせず、本作では六十代の終わりごろとしています。今に残る日本最古の歌集『<ruby>万葉集<rp>（</rp><rt>まんようしゅう</rt><rp>）</rp></ruby>』は、<ruby>家持<rp>（</rp><rt>やかもち</rt><rp>）</rp></ruby>がまとめる中心になったとされます。</dd></div>
+<div><dt id="v5c1n2"><span class="note-name">二　<ruby>陸奥<rp>（</rp><rt>むつ</rt><rp>）</rp></ruby>の任</span><a class="back-ref" href="#ref-v5c1n2" aria-label="注釈 二　陸奥の任 の本文へ">本文へ</a></dt>
+<dd><span class="tag hist">史料</span><ruby>家持<rp>（</rp><rt>やかもち</rt><rp>）</rp></ruby>は晩年、陸奥按察使や鎮守将軍を兼ね、延暦三年（七八四）には持節征東将軍に任じられました。延暦四年（七八五）の旧暦八月に亡くなりましたが、亡くなった場所は陸奥とも都ともいわれ、説が分かれています。</dd></div>
+<div><dt id="v5c1n3"><span class="note-name">三　夢を食う<ruby>獣<rp>（</rp><rt>けもの</rt><rp>）</rp></ruby></span><a class="back-ref" href="#ref-v5c1n3" aria-label="注釈 三　夢を食う獣 の本文へ">本文へ</a></dt>
+<dd><span class="tag hist">時代考証</span><ruby>貘<rp>（</rp><rt>ばく</rt><rp>）</rp></ruby>が悪い夢を食べるという考えが日本で広まるのはずっと後のことで、<ruby>家持<rp>（</rp><rt>やかもち</rt><rp>）</rp></ruby>の時代には、まだ知られていませんでした。</dd></div>
+<div><dt id="v5c1n4"><span class="note-name">四　茶</span><a class="back-ref" href="#ref-v5c1n4" aria-label="注釈 四　茶 の本文へ">本文へ</a></dt>
+<dd><span class="tag hist">時代考証</span><ruby>家持<rp>（</rp><rt>やかもち</rt><rp>）</rp></ruby>の生きた奈良時代の日本では、茶を飲む習わしはまだ根づいていませんでした。日本で茶を飲んだことがはっきり分かる早い記録は、平安時代のはじめ、八一五年に僧の永忠が嵯峨天皇に茶を煎じて差し上げたという『日本後紀』の記事です。</dd></div>
+<div><dt id="v5c1n5"><span class="note-name">五　夢に見える人</span><a class="back-ref" href="#ref-v5c1n5" aria-label="注釈 五　夢に見える人 の本文へ">本文へ</a></dt>
+<dd><span class="tag lore">伝承</span>『<ruby>万葉集<rp>（</rp><rt>まんようしゅう</rt><rp>）</rp></ruby>』には、恋しい人が夢に出てくるのは、その人が自分を思ってくれているからだ、という考えのもとに詠まれた歌が多く残っています。思いの強い人の魂が、眠っている相手のもとへ通ってくると考えられていたようです。</dd></div>
+</dl>
+</div>
+</details>
+</section>
+<section class="chapter" aria-labelledby="heading-2">
+<h2 id="heading-2"><span class="part">第二話</span>　<span class="chapter-title">測る人、渡る人</span></h2>
+<p class="strip-help">右から左へ。横スクロールか ← → キーで読み進めます。</p>
+<div class="reading-strip prose-strip" id="chapter-2" role="region" aria-labelledby="heading-2" tabindex="0">
+<div class="prose vertical-flow">
+<p class="prose-title" aria-hidden="true">第二話　測る人、渡る人</p>
+<p class="scene">一</p>
+<p>のれんが、ばさりと跳ねあがった。</p>
+<p>飛びこんできたのは、ずぶ濡れの大男だった。日に焼けた顔に赤茶けた髭。白い襞襟はぐっしょりと首に張りつき、<ruby>胴着<rp>（</rp><rt>どうぎ</rt><rp>）</rp></ruby>の裾からはぽたぽたと水が垂れている。腰には<ruby>短剣<rp>（</rp><rt>たんけん</rt><rp>）</rp></ruby>が一本。</p>
+<p>大男は茶屋の中をぐるりと見まわした。湯気、灯、<ruby>囲炉裏<rp>（</rp><rt>いろり</rt><rp>）</rp></ruby>、そして<ruby>湯呑み<rp>（</rp><rt>ゆのみ</rt><rp>）</rp></ruby>を手にした老人と、丸い<ruby>獣<rp>（</rp><rt>けもの</rt><rp>）</rp></ruby>。</p>
+<p class="dialogue">「なんだ、酒場か！」</p>
+<p>声が、<ruby>梁<rp>（</rp><rt>はり</rt><rp>）</rp></ruby>までびりびりと響いた。聞いたこともない国の言葉のはずなのに、意味はなぜかすんなりと耳に入ってくる。</p>
+<p class="dialogue">「亭主、何か飲ませてくれ。喉が焼けそうだ」</p>
+<p class="dialogue">「お茶屋さんなんだけどねぇ」</p>
+<p>ばくは首をかしげながらも、火照った顔を見て、冷ました<ruby>麦湯<rp>（</rp><rt>むぎゆ</rt><rp>）</rp></ruby>を大きな湯呑みについで出した。</p>
+<p>大男はそれをひったくるように取り、ひと息に飲み干した。</p>
+<figure class="illust-img"><img width="1280" height="720" src="assets/art/vol-5-04.jpg" alt="ずぶ濡れで笑いながら麦湯を飲むドレークと、目を丸くする家持" loading="lazy" decoding="async"><figcaption aria-hidden="true">ずぶ濡れで笑いながら麦湯を飲むドレークと、目を丸くする家持</figcaption></figure>
+<p class="dialogue">「……薄い！」</p>
+<p>大男は空の湯呑みをにらんだ。</p>
+<p class="dialogue">「薄いが、冷たい。うまい。もう一杯だ」</p>
+<p><ruby>家持<rp>（</rp><rt>やかもち</rt><rp>）</rp></ruby>は、目を丸くしてその飲みっぷりを見ていた。湯呑みを両手で捧げ持っていた自分の手つきと、くらべずにはいられなかった。</p>
+<p>大男は二杯目も飲み干すと、どかりと座りこみ、濡れた袖で額をぬぐった。額は湯気が立ちそうなほど赤かった。</p>
+<p class="dialogue">「お顔が、ずいぶん熱そうだねぇ」</p>
+<p class="dialogue">「なに、少しばかり熱があるだけだ。船乗りが熱くらいで寝ておったら、海はだれが渡る」</p>
+<p>大男は、がははと笑い飛ばした。それから、ふと家持に目を留めた。冠、ゆったりとした袍、落ちついた物腰。</p>
+<p>大男は、さっと居ずまいを正した。</p>
+<p class="dialogue">「これは、失礼した。この船の船長殿とお見受けする」</p>
+<p class="dialogue">「……船？」</p>
+<p class="dialogue">「揺れぬ、よい船だ。舵の具合もさぞよかろう」</p>
+<p>家持は、ばくを見た。ばくは、家持を見た。</p>
+<p class="dialogue">「わたしは、船には、あまり乗ったことがないのだが」</p>
+<p class="dialogue">「ご謙遜を！ その落ちつきは、嵐を十も越えた船長のものだ」</p>
+<p>家持はしばらく考えて、それ以上言い直すのをやめた。湯呑みを置いて、おごそかにうなずいた。</p>
+<p class="dialogue">「……<ruby>大伴家持<rp>（</rp><rt>おおとものやかもち</rt><rp>）</rp></ruby>と申す」</p>
+<p class="dialogue">「フランシス・ドレークだ。女王陛下の船乗りで、陛下に騎士にしていただいた。世界も、ひと回りしてきた」<sup><a class="note-ref" id="ref-v5c2n1" href="#v5c2n1" aria-label="注釈 一　フランシス・ドレーク">一</a></sup></p>
+<p class="dialogue">「世界を、ひと回り」</p>
+<p>家持は、その言葉の大きさを口のなかで量りかねていた。</p>
+<p class="scene">二</p>
+<p>そのとき、のれんが、そっと持ち上がった。</p>
+<p>入ってきたのは、長い白髭の老人だった。くすんだ赤の<ruby>外套<rp>（</rp><rt>がいとう</rt><rp>）</rp></ruby>に同じ色の帽子。左の脇にぶ厚い帳面を抱えている。右の手は、外套の胸もとに、そっと添えられたままだった。</p>
+<p>老人は、あいさつより先に、ばくを見た。</p>
+<p>じっと見た。鼻の先から、耳、手、足の裏まで、目でなぞるように見た。</p>
+<p class="dialogue">「……すばらしい」</p>
+<p class="dialogue">「いらっしゃい。ぼくは、ばく。ここの主だよぉ」</p>
+<p class="dialogue">「レオナルド。ヴィンチ村のレオナルドだ。いまは、フランス王のお館に厄介になっている」<sup><a class="note-ref" id="ref-v5c2n2" href="#v5c2n2" aria-label="注釈 二　レオナルド・ダ・ヴィンチ">二</a></sup></p>
+<p>名のるが早いか、レオナルドは帳面の間から細い紐を引き出した。</p>
+<p class="dialogue">「ばく殿。失礼だが、その鼻を測らせてもらえないか」</p>
+<p class="dialogue">「えっ」</p>
+<p>返事を待たずに、紐の端が、ばくの鼻の付け根にあてがわれた。もう一方の端が、するすると鼻の先まで伸びていく。</p>
+<figure class="illust-img"><img width="1280" height="720" src="assets/art/vol-5-05.jpg" alt="紐でばくの鼻を測るレオナルドと、くすぐったがるばく" loading="lazy" decoding="async"><figcaption aria-hidden="true">紐でばくの鼻を測るレオナルドと、くすぐったがるばく</figcaption></figure>
+<p class="dialogue">「くすぐったいよぉ」</p>
+<p class="dialogue">「動かないで。……ふむ、象よりはずっと短く、猪よりはずっと長い。曲がり具合は、いちばん太いところで」</p>
+<p class="dialogue">「ひゃあ」</p>
+<p>ばくは身をよじった。レオナルドはかまわずに紐を当てなおし、それから左手に赤いチョークを持って、帳面にさらさらと何か書きつけた。右の手は、帳面をおさえるのが、やっとのようだった。<sup><a class="note-ref" id="ref-v5c2n3" href="#v5c2n3" aria-label="注釈 三　右手">三</a></sup></p>
+<p class="dialogue">「次は、手だ。指は何本ある」</p>
+<p class="dialogue">「もう、かんべんしてほしいんだねぇ」</p>
+<p>家持は、袖で口もとをおおった。笑いをこらえているのが、肩のゆれで分かった。</p>
+<p class="scene">三</p>
+<p>ドレークが、横からレオナルドの帳面をのぞきこんだ。</p>
+<p>とたんに、顔色が変わった。</p>
+<p>帳面には、細かい字がびっしりと並んでいた。どの字も、ドレークの知っている字に似ているのに、どれひとつ読めない。まるで、字が鏡の向こうへ行ってしまったようだった。</p>
+<p class="dialogue">「……暗号か」</p>
+<p>ドレークの手が、腰の短剣にかかった。</p>
+<p class="dialogue">「貴様、スペインの<ruby>間者<rp>（</rp><rt>かんじゃ</rt><rp>）</rp></ruby>だな。測ったものを、どこへ知らせるつもりだ」</p>
+<p class="dialogue">「間者？」レオナルドは、きょとんとした。「わたしは、獣の鼻を測っているだけだが」</p>
+<p class="dialogue">「鼻の長さを裏返しに書く者が、どこにいる！」</p>
+<p class="dialogue">「ここにいる」</p>
+<p>レオナルドは平然と答えた。</p>
+<p class="dialogue">「わたしは、左の手で書く。この向きに書くのが、わたしの手には楽なのだ。昔からずっと、こうして書いてきた」<sup><a class="note-ref" id="ref-v5c2n4" href="#v5c2n4" aria-label="注釈 四　鏡文字">四</a></sup></p>
+<p>ドレークは、帳面とレオナルドの顔とを見くらべた。それから、助けを求めるように家持を見た。</p>
+<p class="dialogue">「船長殿、これをどう見る」</p>
+<p>家持は、ていねいに帳面をのぞきこんだ。しばらく眺めてから、静かに首をふった。</p>
+<p class="dialogue">「わたしには、表向きの字も、裏向きの字も、どちらも読めぬ。読めぬ者には、どちらも同じことだ」</p>
+<p>ドレークは、ぽかんと口をあけた。それから、天井が抜けるような声で笑いだした。</p>
+<p class="dialogue">「違いない！ 読めぬなら、暗号も何もないわ」</p>
+<p>短剣から手がはなれた。ばくはほっとして、ドレークの湯呑みに三杯目の麦湯をついだ。</p>
+<p class="scene">四</p>
+<p>レオナルドは帳面を閉じると、のれんのほうを振りかえった。藍の布の真ん中で白い輪の中のばくが、すやすやと眠っている。</p>
+<p class="dialogue">「あの紋は、ばく殿を描いたものだね」</p>
+<p class="dialogue">「そうだよぉ」</p>
+<p class="dialogue">「線が、いい」レオナルドは目を細めた。「あれは、描いた者の印だな。わたしの鏡文字と同じで、自分のものだと、ひと目で分かるようにしてある」</p>
+<p>ばくは<ruby>火箸<rp>（</rp><rt>ひばし</rt><rp>）</rp></ruby>で炭をととのえながら、にこにこしていた。</p>
+<p>レオナルドの目が、壁ぎわの棚へ移った。</p>
+<p>赤い落ち葉が一枚。たたんだ手ぬぐい。竹の<ruby>茶杓<rp>（</rp><rt>ちゃしゃく</rt><rp>）</rp></ruby>。そのあいだに、細長い紙の切れ端が一枚、裏を上にして伏せてある。</p>
+<p class="dialogue">「裏返しの紙か。裏返しのものには、目がなくてね」</p>
+<p>レオナルドが、伏せた紙のほうへ、左手をすっと伸ばした。</p>
+<p>ばくは、ひょいと立ちあがった。ふわふわの手で、レオナルドの袖のはしを、そっとつまんだ。</p>
+<p class="dialogue">「それはねぇ、そのままにしておいてほしいんだよぉ」</p>
+<p>声は、いつものとおり、のんびりしていた。けれど、袖をつまんだ手は、はなれなかった。</p>
+<p>レオナルドは、ばくの顔を見た。それから、伏せた紙を見た。やがて、ゆっくりと手を引っこめた。</p>
+<p class="dialogue">「失礼した。人の帳面を勝手にめくられるのは、わたしもいやだ」</p>
+<p class="dialogue">「ありがとうねぇ」</p>
+<p>ばくは、何ごともなかったように、席にもどった。</p>
+<p>ドレークは、そのあいだも、すっかりくつろいで、濡れた胴着を火にかざしていた。</p>
+<p class="dialogue">「裏返しの字に、裏返しの紙か。おかしな酒場だ」ドレークは、レオナルドの帳面をあごで指した。「だが、紙に描いたものがあてにならんのは、わしもよう知っておる。地図というやつが、そうだ」</p>
+<p class="dialogue">「地図？」</p>
+<p class="dialogue">「おう。地図の端のほうにはな、きまって、とんでもない怪物が描いてある」</p>
+<p>ドレークは、湯呑みを置いて、身を乗りだした。</p>
+<a class="chapter-continuation" href="#chapter-3">
+  <span>次の話へ</span><strong>余白</strong>
+</a>
+</div>
+</div>
+<details class="chapter-notes" open>
+<summary><span class="notes-title">第二話の注釈</span><span class="note-count">（4件）</span></summary>
+<div class="reading-strip notes-strip" role="region" aria-label="章末の注釈" tabindex="0">
+<dl class="vertical-flow">
+<div><dt id="v5c2n1"><span class="note-name">一　フランシス・ドレーク</span><a class="back-ref" href="#ref-v5c2n1" aria-label="注釈 一　フランシス・ドレーク の本文へ">本文へ</a></dt>
+<dd><span class="tag hist">史料</span>ドレークはイングランドの航海者で、生まれた年ははっきりしません。一五七七年から一五八〇年にかけて世界をひと回りする航海をなしとげ、帰国の翌年、女王エリザベス一世がその船を訪ねて、ドレークを騎士に叙しました。本作では、五十代の半ばとしています。</dd></div>
+<div><dt id="v5c2n2"><span class="note-name">二　レオナルド・ダ・ヴィンチ</span><a class="back-ref" href="#ref-v5c2n2" aria-label="注釈 二　レオナルド・ダ・ヴィンチ の本文へ">本文へ</a></dt>
+<dd><span class="tag hist">史料</span>レオナルドは一四五二年、イタリアのヴィンチ村の近くで生まれました。「ダ・ヴィンチ」は「ヴィンチ村の」という意味です。晩年はフランス王フランソワ一世に招かれ、アンボワーズの館で暮らしました。本作では、六十七歳ごろとしています。</dd></div>
+<div><dt id="v5c2n3"><span class="note-name">三　右手</span><a class="back-ref" href="#ref-v5c2n3" aria-label="注釈 三　右手 の本文へ">本文へ</a></dt>
+<dd><span class="tag hist">史料</span>晩年のレオナルドを訪ねた人の記録に、右手が不自由になっていて、もう以前のようには絵を描けない、と書かれています。</dd></div>
+<div><dt id="v5c2n4"><span class="note-name">四　鏡文字</span><a class="back-ref" href="#ref-v5c2n4" aria-label="注釈 四　鏡文字 の本文へ">本文へ</a></dt>
+<dd><span class="tag hist">史料</span>レオナルドは左利きで、<ruby>手稿<rp>（</rp><rt>しゅこう</rt><rp>）</rp></ruby>の多くを、右から左へ、鏡に映したような向きの字で書きました。なぜそう書いたのかははっきりせず、左手で書くとインクがこすれにくいからだ、という見方などがあります。</dd></div>
+</dl>
+</div>
+</details>
+</section>
+<section class="chapter" aria-labelledby="heading-3">
+<h2 id="heading-3"><span class="part">第三話</span>　<span class="chapter-title">余白</span></h2>
+<p class="strip-help">右から左へ。横スクロールか ← → キーで読み進めます。</p>
+<div class="reading-strip prose-strip" id="chapter-3" role="region" aria-labelledby="heading-3" tabindex="0">
+<div class="prose vertical-flow">
+<p class="prose-title" aria-hidden="true">第三話　余白</p>
+<p class="scene">一</p>
+<p class="dialogue">「怪物？」</p>
+<p>ばくの鼻が、ぴくりと動いた。</p>
+<p class="dialogue">「そうよ。鯨より大きな魚だの、船に巻きつく大蛇だの、角の生えた海の豚だの。若いころ、港の地図屋で見たときは、正直、震えあがったものだ」<sup><a class="note-ref" id="ref-v5c3n1" href="#v5c3n1" aria-label="注釈 一　地図の怪物">一</a></sup></p>
+<p>ドレークは、太い指で宙に大きなうねりを描いてみせた。</p>
+<p class="dialogue">「だが、行ってみると、おらん。一匹もおらん。おるのは、波と、風と、腹をすかせた水夫ばかりだ」</p>
+<p class="dialogue">「いないのかい」</p>
+<p>ばくは、少しがっかりした。</p>
+<p class="dialogue">「おらんな。あれは、行ったことのない者が描いたのよ。分からんところを、白いままにしておけんで、何か描きこまずにはおれなんだのだろう」</p>
+<p><ruby>家持<rp>（</rp><rt>やかもち</rt><rp>）</rp></ruby>が、口のなかでその言葉をくり返した。</p>
+<p class="dialogue">「分からぬところを、白いままにしておけぬ……」</p>
+<p class="dialogue">「おう。地図屋の気持ちも、分からんではない。白いところが多い地図は、売れんからな」</p>
+<p>ドレークは、がははと笑い、それから、少しだけ声を落とした。</p>
+<p class="dialogue">「わしが若いころの地図にはな、南の海の下のほうに、でっかい陸が描いてあった。海の底まで続いておるような、でっかい陸だ。ところが、嵐に何週間も流されて、南へ南へと行ってみたら」</p>
+<p>ドレークは、両腕をいっぱいに広げた。</p>
+<p class="dialogue">「陸は、そこで切れておった。その先は、海だ。どこまでも、海だけだ。このくらい……いや、このくらいだ」<sup><a class="note-ref" id="ref-v5c3n2" href="#v5c3n2" aria-label="注釈 二　南の果ての海">二</a></sup></p>
+<p>腕がもう一度広がって、ばくの鼻先を、ぶんとかすめた。ばくは、あわてて首をすくめた。</p>
+<p>レオナルドはいつのまにか帳面をひらいていた。左手の赤いチョークが、紙の上をさらさらと走っている。ドレークの言う、陸の切れたところと、その先の海を、描いているらしかった。</p>
+<figure class="illust-img"><img width="1280" height="720" src="assets/art/vol-5-06.jpg" alt="両手を広げて海の広さを語るドレークと、赤いチョークで描くレオナルド、聞き入る家持" loading="lazy" decoding="async"><figcaption aria-hidden="true">両手を広げて海の広さを語るドレークと、赤いチョークで描くレオナルド、聞き入る家持</figcaption></figure>
+<p class="scene">二</p>
+<p class="dialogue">「見たことのないものを描くのは、そうむずかしくはないよ」</p>
+<p>レオナルドはチョークを動かしながら言った。</p>
+<p class="dialogue">「竜を描けと言われたら、わたしなら、犬の頭に、猫の目をつける。耳は山あらし、眉は獅子、首は亀だ。見たことのあるものを、組み合わせるのだ。そうすると、見た者は、竜がほんとうにどこかにいるような気がしてくる」<sup><a class="note-ref" id="ref-v5c3n3" href="#v5c3n3" aria-label="注釈 三　竜の描き方">三</a></sup></p>
+<p class="dialogue">「なるほど。では、地図屋の怪物も」</p>
+<p class="dialogue">「おそらく、鯨と、蛇と、豚を組み合わせたのだろう」</p>
+<p>ドレークは、膝をたたいて笑った。</p>
+<p class="dialogue">「違いない！ 道理で、どれも、どこかで見たような顔をしておった」</p>
+<p class="dialogue">「わたしは、<ruby>獣<rp>（</rp><rt>けもの</rt><rp>）</rp></ruby>の話も集めていてね」</p>
+<p>レオナルドは帳面を何枚かめくってみせた。どのページにも、小さな獣の絵と、裏返しの字が並んでいる。</p>
+<p class="dialogue">「狐はどうずるいか、鶴はどう夜の番をするか。昔の人が書いたものを写したり、聞いた話を書きとめたりしている。ほんとうかどうかは、あとで考えればいい。書いておかないと、忘れてしまうからね」<sup><a class="note-ref" id="ref-v5c3n4" href="#v5c3n4" aria-label="注釈 四　獣の話">四</a></sup></p>
+<p class="dialogue">「ぼくのことも、書いてくれるのかい」</p>
+<p class="dialogue">「もちろん。鼻の長さも、指の数も、もう書いた」</p>
+<p class="dialogue">「……指の数は、書かなくてよかったんだけどねぇ」</p>
+<p>ばくはそう言いながらも、鼻の先を、少しだけ持ち上げていた。</p>
+<p class="scene">三</p>
+<p>家持は、しばらく黙って、二人の話を聞いていた。<ruby>湯呑み<rp>（</rp><rt>ゆのみ</rt><rp>）</rp></ruby>を膝の上で包んだまま、ときどき、小さくうなずいている。</p>
+<p class="dialogue">「会えぬ人を歌にするのも、同じことかもしれぬ」</p>
+<p>やがて、ぽつりと言った。</p>
+<p class="dialogue">「若いころ、<ruby>越の国<rp>（</rp><rt>こしのくに</rt><rp>）</rp></ruby>に任じられて、五年ほどおったことがある。はじめのうちは、都に妻を残してな」<sup><a class="note-ref" id="ref-v5c3n5" href="#v5c3n5" aria-label="注釈 五　越の国">五</a></sup></p>
+<p>家持は火を見ていた。</p>
+<p class="dialogue">「会えぬ者の顔は、目の前にない。だから、覚えておる声や、袖の色や、笑うときの口もとや、そういうものを拾い集めて、歌のなかに組み立てる。見えぬものを描くには、見たものを組み合わせるほかはない。レオナルド殿の竜と、同じことだ」</p>
+<p>レオナルドは、チョークを持つ手を休めて、家持を見た。それから、深くうなずいた。</p>
+<p class="dialogue">「わしは、その逆だな」ドレークが言った。「この目で見てきたものを、だれも見ておらん紙の白いところに描きこむ。だが、まあ、どっちも、白いところを埋めるのに変わりはないか」</p>
+<p class="dialogue">「そうして歌を送るとな」</p>
+<p>家持は、少しだけ笑った。</p>
+<p class="dialogue">「しばらくして、都から返しが届く。『あなたが夢に見えました』とある。人が夢に出るのは、その人に思われているからだ。会えずとも、思うておれば、夢の道は通じる」</p>
+<p class="dialogue">「わしの夢には、女王陛下しか出てこんぞ。それも、たいてい叱られておる」</p>
+<p>ドレークが、大まじめな顔で言った。レオナルドが、ひげの奥で吹き出した。</p>
+<p>ばくは二人の笑い声を聞きながら、ぼんやりと、のれんのほうを見ていた。</p>
+<p>藍の布の真ん中に、白い輪がある。輪の中で、ばくの影が、丸くなっている。</p>
+<p class="dialogue">「じゃあ、ぼくは、だれかに思われて、ここにいるのかなぁ」</p>
+<p>小さな声だった。</p>
+<p>だれも、答えなかった。聞こえなかったのか、聞こえたけれど答えようがなかったのか、それは分からない。<ruby>囲炉裏<rp>（</rp><rt>いろり</rt><rp>）</rp></ruby>の炭が、ぱちりと鳴った。レオナルドのチョークが、また、さらさらと動きだした。</p>
+<p>ばくはのれんから目をはなすと、いつもの声で言った。</p>
+<p class="dialogue">「お茶、いれなおすねぇ」</p>
+<p class="scene">四</p>
+<p>夜が、だいぶ更けてきた。</p>
+<p>ドレークは、乾きかけた<ruby>胴着<rp>（</rp><rt>どうぎ</rt><rp>）</rp></ruby>の襟をゆるめて、額の汗をぬぐった。顔はまだ赤い。それでも声は、少しも小さくならなかった。</p>
+<p class="dialogue">「今度の航海は、まあ、しくじりよ」</p>
+<p>ドレークは湯呑みの<ruby>麦湯<rp>（</rp><rt>むぎゆ</rt><rp>）</rp></ruby>をぐいとあおった。</p>
+<p class="dialogue">「スペインの港を、いくつか攻めた。だが、向こうも待ちかまえておってな。山を越えてパナマへ向かった連中も、追い返されてきた。宝は、ひとかけらも手に入らなんだ」</p>
+<p class="dialogue">「それは、たいへんだったねぇ」</p>
+<p>ばくは、<ruby>鉄瓶<rp>（</rp><rt>てつびん</rt><rp>）</rp></ruby>に手をのばした。家持の湯呑みが空になっていた。</p>
+<p class="dialogue">「なに、海は広い。港はほかにもいくらでもある」</p>
+<p>ドレークは、胸をたたいて笑った。</p>
+<p class="dialogue">「パナマは逃したが、次の港で取り返して、春にはプリマスへ帰る。<sup><a class="note-ref" id="ref-v5c3n6" href="#v5c3n6" aria-label="注釈 六　最後の遠征">六</a></sup>丘の上から港を見下ろすとな、わしの船が帰ってくるのを、町じゅうの者が手をふって待っておるのよ」</p>
+<p>鉄瓶の上で、ばくの手が止まった。</p>
+<figure class="illust-img"><img width="1280" height="720" src="assets/art/vol-5-07.jpg" alt="鉄瓶の上で止まるばくの手と、ひとり横目で見る家持" loading="lazy" decoding="async"><figcaption aria-hidden="true">鉄瓶の上で止まるばくの手と、ひとり横目で見る家持</figcaption></figure>
+<p>ほんのひと息のあいだのことだった。ドレークは、天井のほうを見上げて、春の港を思い描いていた。レオナルドは、帳面にかがみこんで、南の果ての海の線を引いていた。</p>
+<p>家持だけが、ばくの手を見ていた。</p>
+<p>家持は、それから、ドレークの赤い顔を見た。何か言おうとするように、くちびるが少し動いた。けれど家持は、何も尋ねなかった。静かに、目を伏せただけだった。</p>
+<p>ばくの手が、また動いた。鉄瓶を持ち上げて、<ruby>急須<rp>（</rp><rt>きゅうす</rt><rp>）</rp></ruby>に、ゆっくりと湯をそそぐ。それから、家持の湯呑みに、青い茶をついだ。</p>
+<p class="dialogue">「熱いから、気をつけてねぇ」</p>
+<p class="dialogue">「熱いのは、わしの額だけで十分だ！」</p>
+<p>ドレークが、また大きな声で笑った。</p>
+<p>家持は、湯呑みを両手で受けとった。湯気の向こうで、ドレークの笑う顔を、長いこと見ていた。</p>
+<a class="chapter-continuation" href="#chapter-4">
+  <span>次の話へ</span><strong>読まれる歌</strong>
+</a>
+</div>
+</div>
+<details class="chapter-notes" open>
+<summary><span class="notes-title">第三話の注釈</span><span class="note-count">（6件）</span></summary>
+<div class="reading-strip notes-strip" role="region" aria-label="章末の注釈" tabindex="0">
+<dl class="vertical-flow">
+<div><dt id="v5c3n1"><span class="note-name">一　地図の怪物</span><a class="back-ref" href="#ref-v5c3n1" aria-label="注釈 一　地図の怪物 の本文へ">本文へ</a></dt>
+<dd><span class="tag hist">史料</span>十六世紀のヨーロッパの地図には、海に怪物や大きな魚を描きこんだものが多くあります。一五三九年にオラウス・マグヌスが刷った北の海の地図「カルタ・マリナ」には、船に巻きつく大蛇や、鯨のような怪物、豚に似た海の<ruby>獣<rp>（</rp><rt>けもの</rt><rp>）</rp></ruby>などが、いくつも描かれています。</dd></div>
+<div><dt id="v5c3n2"><span class="note-name">二　南の果ての海</span><a class="back-ref" href="#ref-v5c3n2" aria-label="注釈 二　南の果ての海 の本文へ">本文へ</a></dt>
+<dd><span class="tag hist">史料</span>当時の地図の多くは、南の海の先に、大きな陸地が広がっていると描いていました。一五七八年、マゼラン海峡を抜けたドレークの船は、嵐に何週間も南へ流され、南の陸地が島々で終わっていて、その先に海が開けていることを確かめたとされます。南アメリカと南極のあいだの海は、今では「ドレーク海峡」と呼ばれています。</dd></div>
+<div><dt id="v5c3n3"><span class="note-name">三　竜の描き方</span><a class="back-ref" href="#ref-v5c3n3" aria-label="注釈 三　竜の描き方 の本文へ">本文へ</a></dt>
+<dd><span class="tag hist">史料</span>レオナルドは絵についての覚え書きの中で、実在しない動物を本物らしく描くには、ほかの動物の部分を組み合わせればよい、と書いています。竜であれば、頭はマスティフ犬か猟犬、目は猫、耳は山あらし、鼻はグレーハウンド、眉は獅子、首は亀、というぐあいです。</dd></div>
+<div><dt id="v5c3n4"><span class="note-name">四　<ruby>獣<rp>（</rp><rt>けもの</rt><rp>）</rp></ruby>の話</span><a class="back-ref" href="#ref-v5c3n4" aria-label="注釈 四　獣の話 の本文へ">本文へ</a></dt>
+<dd><span class="tag hist">史料</span>レオナルドの<ruby>手稿<rp>（</rp><rt>しゅこう</rt><rp>）</rp></ruby>には、動物の性質や言い伝えを短くまとめた文章がまとまって残っており、「動物寓話集」と呼ばれています。古い博物誌や寓話集から書き写したものも多く含まれています。</dd></div>
+<div><dt id="v5c3n5"><span class="note-name">五　<ruby>越の国<rp>（</rp><rt>こしのくに</rt><rp>）</rp></ruby></span><a class="back-ref" href="#ref-v5c3n5" aria-label="注釈 五　越の国 の本文へ">本文へ</a></dt>
+<dd><span class="tag hist">史料</span><ruby>家持<rp>（</rp><rt>やかもち</rt><rp>）</rp></ruby>は天平十八年（七四六）から五年ほど、越中守として、今の富山県にあたる越中国に赴任しました。この間に詠んだ歌は多く、はじめは都の家に残した妻、坂上大嬢に贈った歌もあります。</dd></div>
+<div><dt id="v5c3n6"><span class="note-name">六　最後の遠征</span><a class="back-ref" href="#ref-v5c3n6" aria-label="注釈 六　最後の遠征 の本文へ">本文へ</a></dt>
+<dd><span class="tag hist">史料</span>一五九五年、ドレークはジョン・ホーキンズとともに、カリブ海のスペイン領の港を攻める遠征に出ました。しかし守りは固く、翌一五九六年のはじめには、陸路でパナマを目指した部隊もはね返されました。プリマスはドレークがいくたびも船出した港で、ドレークはこの町の市長もつとめています。ドレークがこの航海からプリマスへ帰ることは、ありませんでした。</dd></div>
+</dl>
+</div>
+</details>
+</section>
+<section class="chapter" aria-labelledby="heading-4">
+<h2 id="heading-4"><span class="part">終章</span>　<span class="chapter-title">読まれる歌</span></h2>
+<p class="strip-help">右から左へ。横スクロールか ← → キーで読み進めます。</p>
+<div class="reading-strip prose-strip" id="chapter-4" role="region" aria-labelledby="heading-4" tabindex="0">
+<div class="prose vertical-flow">
+<p class="prose-title" aria-hidden="true">終章　読まれる歌</p>
+<p class="scene">一</p>
+<p>夜明けが近づくと、のれんの向こうの闇が、ほんの少しだけ薄くなった。</p>
+<p>ドレークは<ruby>囲炉裏<rp>（</rp><rt>いろり</rt><rp>）</rp></ruby>のそばで大の字になって、いびきをかいていた。熱のある顔は、それでも、どこか楽しそうだった。</p>
+<p>レオナルドは、灯のそばに帳面を立てて、ばくを描いていた。赤いチョークは、もう指先でつまむのがやっとの長さになっている。<sup><a class="note-ref" id="ref-v5c4n1" href="#v5c4n1" aria-label="注釈 一　赤いチョーク">一</a></sup></p>
+<p class="dialogue">「ばく殿、動かないで。鼻は、そのまま」</p>
+<p class="dialogue">「もう、ずっと動いてないんだよぉ。鼻が、しびれてきちゃったねぇ」</p>
+<p><ruby>家持<rp>（</rp><rt>やかもち</rt><rp>）</rp></ruby>は二人を眺めながら、袖のあたりをそっとおさえていた。</p>
+<p>レオナルドが、チョークを走らせたまま、ふと尋ねた。</p>
+<p class="dialogue">「家持殿。あなたの集めた歌は、だれが読むのかね」</p>
+<p>家持は、すぐには答えなかった。</p>
+<p class="dialogue">「……分からぬ」</p>
+<p>やがて、そう言った。</p>
+<p class="dialogue">「帝に差し上げるために集めたのでもない。だれかに見せるあてがあるのでもない。わたしの集めた歌は、ただ、束になって、わたしの手もとにあるだけだ」<sup><a class="note-ref" id="ref-v5c4n2" href="#v5c4n2" aria-label="注釈 二　集めた歌">二</a></sup></p>
+<p class="dialogue">「それでも、集めたのかい」</p>
+<p>ばくが、鼻を動かさないように気をつけながら聞いた。</p>
+<p class="dialogue">「それでも、集めた。書きとめておけば、ずっと先の世に、知らぬだれかが、ひらいてくれるかもしれぬ。ひらかぬかもしれぬ。それでも、書かずに風に散らすよりは、よいと思うた」</p>
+<p>家持は、火を見たまま、少し笑った。</p>
+<p class="dialogue">「このごろは、わたしは、あまり歌を詠まぬ。ずいぶん前に、新しい年のはじめの雪を詠んで、それで束を閉じた。それきりだ」<sup><a class="note-ref" id="ref-v5c4n3" href="#v5c4n3" aria-label="注釈 三　最後の歌">三</a></sup></p>
+<p class="dialogue">「今夜は、歌になりかけてたねぇ」</p>
+<p class="dialogue">「なりかけたが、最後の句が出てこぬ」</p>
+<p class="scene">二</p>
+<p>ばくは<ruby>火箸<rp>（</rp><rt>ひばし</rt><rp>）</rp></ruby>を置いた。</p>
+<p>それから、目を細めて、小さな声で口ずさみはじめた。</p>
+<p class="dialogue">「うらうらに　照れる春日に　ひばりあがり　心悲しも　ひとりし思へば」<sup><a class="note-ref" id="ref-v5c4n4" href="#v5c4n4" aria-label="注釈 四　うらうらに">四</a></sup></p>
+<p>のんびりした、少し調子のはずれた節だった。けれど、言葉はひとつも、こぼれなかった。</p>
+<p>家持は、目を閉じて聞いていた。</p>
+<figure class="illust-img"><img width="1280" height="720" src="assets/art/vol-5-08.jpg" alt="夜明け前の囲炉裏で、目を閉じて歌を聞く家持と口ずさむばく" loading="lazy" decoding="async"><figcaption aria-hidden="true">夜明け前の囲炉裏で、目を閉じて歌を聞く家持と口ずさむばく</figcaption></figure>
+<p>歌が終わっても、家持は、しばらく目をあけなかった。</p>
+<p class="dialogue">「……それは、わたしの歌だ」</p>
+<p>ようやく、そう言った。声が、少しかすれていた。</p>
+<p class="dialogue">「ずいぶん昔の、春の日に、ひとりで詠んだ。胸のうちが晴れぬので、歌にして書きつけた。……なぜ、ばく殿が、それを」</p>
+<p class="dialogue">「とっても、いい歌だからねぇ。ずっと後の人たちも、好きなんだよぉ」</p>
+<p class="dialogue">「後の人たちが」</p>
+<p>家持は、目をあけた。信じられないものを見るように、ばくを見た。</p>
+<p class="dialogue">「わたしは、あれを、字で書きとめただけだ。わたしの書いた字を、そのように、声にして読む者がおるのか」</p>
+<p class="dialogue">「ずっと後の人たちが、読めるようにしてくれたんだよ」</p>
+<p class="dialogue">「読めるように。……わたしの字は、それほど読みにくかったか」</p>
+<p>家持が、真顔で自分の手のひらを見たので、ばくは、ふふっと笑った。</p>
+<p class="dialogue">「字は、ちゃんとしてたんだけどねぇ。時代が下るうちに、読み方のほうが、だんだん分からなくなっちゃったんだねぇ。それを、読み解いてくれた人たちがいたんだよぉ」</p>
+<p>ばくは火箸を取りなおして、炭をちょいちょいとつついた。</p>
+<p class="dialogue">「そのなかに、帳面ばかりつけている娘さんの、お父さんがいてねぇ」<sup><a class="note-ref" id="ref-v5c4n5" href="#v5c4n5" aria-label="注釈 五　梨壺の五人">五</a></sup></p>
+<p>ばくは、それ以上は言わなかった。炭が、赤く、ぽうっと明るくなった。</p>
+<p>家持は、しばらく、ぽかんとしていた。それから、目尻に、ゆっくりとしわが寄った。</p>
+<p class="dialogue">「そうか。……読む者がいるなら、それでよい」</p>
+<p>家持は、肩をゆらして、声を立てて笑った。</p>
+<p>それから、また、口のなかで、何かをころがしはじめた。今度は、最後まで転がりきったらしい。家持は、満足そうにひとつうなずいた。けれど、その歌を、声には出さなかった。</p>
+<p class="scene">三</p>
+<p>東の空が、白くなりはじめた。</p>
+<p>ドレークが、がばりと起きあがった。</p>
+<p class="dialogue">「朝か！ 潮が変わるぞ」</p>
+<p>ドレークは、すっかり乾いた<ruby>胴着<rp>（</rp><rt>どうぎ</rt><rp>）</rp></ruby>をはたき、<ruby>短剣<rp>（</rp><rt>たんけん</rt><rp>）</rp></ruby>の位置をなおすと、家持の前で、ぴしりと背すじをのばした。</p>
+<p class="dialogue">「船長殿。よい船だった。揺れもせず、酒は薄いが、うまかった」</p>
+<p>家持は、ばくをちらりと見てから、おごそかにうなずいた。</p>
+<p class="dialogue">「……うむ。舵の具合は、よいぞ」</p>
+<p class="dialogue">「がはは！ 違いない」</p>
+<p>ドレークは、ばくの肩をばんとたたいて、のれんを跳ねあげるようにして出ていった。表で、ざぶん、と大きな水音がした。</p>
+<p>レオナルドは、帳面を閉じた。赤いチョークは、もう、小指の先ほどのかけらになっていた。</p>
+<p>レオナルドは立ち上がると、壁ぎわの棚の前に立った。赤い落ち葉、たたんだ手ぬぐい、伏せた紙の切れ端、竹の<ruby>茶杓<rp>（</rp><rt>ちゃしゃく</rt><rp>）</rp></ruby>。伏せた紙には、もう手をのばさなかった。そのかわり、茶杓の隣に、赤いチョークのかけらを、そっと置いた。</p>
+<p class="dialogue">「描かせてもらったお礼だ。小さすぎて、もう、わたしの指ではつまめないからね」</p>
+<p>それから、閉じた帳面を左の脇に抱えなおした。</p>
+<p class="dialogue">「わたしの帳面も、裏返しの字ばかりだ。だれが読むのかは、分からない」</p>
+<p class="dialogue">「読む者は、おりましょう」</p>
+<p>家持が言った。</p>
+<p>レオナルドは、白い髭の奥で、ゆっくりとほほえんだ。<sup><a class="note-ref" id="ref-v5c4n6" href="#v5c4n6" aria-label="注釈 六　手稿のゆくえ">六</a></sup></p>
+<p class="dialogue">「ばく殿の鼻は、象よりずっと短く、猪よりずっと長い。忘れないよ」</p>
+<p class="dialogue">「忘れてもいいんだけどねぇ」</p>
+<p>レオナルドは笑って、のれんをくぐっていった。</p>
+<p>最後に、家持が立った。袍の裾をととのえ、冠をなおすと、ばくに向かって、ていねいに頭を下げた。</p>
+<p class="dialogue">「ばく殿。茶を、馳走になった。よい番人であられよ」</p>
+<p class="dialogue">「家持さんも、気をつけてねぇ」</p>
+<p>家持は、のれんの前で、一度だけ紋を見上げた。それから、来たときと同じように、口のなかで何かをころがしながら、のれんの向こうへ出ていった。</p>
+<p class="scene">四</p>
+<p>誰もいなくなった茶屋で、ばくは<ruby>湯呑み<rp>（</rp><rt>ゆのみ</rt><rp>）</rp></ruby>を三つ洗って、盆に伏せた。</p>
+<p>棚の前に立つと、赤いチョークのかけらが、茶杓の隣にちょこんと載っていた。</p>
+<p>赤い落ち葉と、たたんだ手ぬぐいと、伏せた紙の切れ端と、竹の茶杓。その端に、小さな赤いかけらがひとつ。</p>
+<figure class="illust-img"><img width="1280" height="720" src="assets/art/vol-5-09.jpg" alt="夜明けに、赤いチョークのかけらが加わった棚を見るばく" loading="lazy" decoding="async"><figcaption aria-hidden="true">夜明けに、赤いチョークのかけらが加わった棚を見るばく</figcaption></figure>
+<p>ばくは、しばらく、それを見ていた。</p>
+<p>人が夢に出るのは、その人に思われているから。家持の、低くやわらかな声が、まだ囲炉裏のそばに残っているような気がした。</p>
+<p>表へ出ると、のれんが朝の風に揺れていた。</p>
+<p>ばくは背伸びをして、のれんを軒にかけなおした。藍の布の真ん中で白い輪の中のばくが、丸くなっている。</p>
+<p>ばくは、その紋を、長いこと見上げていた。</p>
+<p class="dialogue">「書いたものは、書いた人より、遠くまで行くんだねぇ」</p>
+<p>どこかの草むらで、虫が、ひと声だけ鳴いた。</p>
+<p class="dialogue">「さて」</p>
+<p>ばくは、鼻をひとつ持ち上げて、のれんの向こうを見やった。</p>
+<p class="dialogue">「次は、どなたかねぇ」</p>
+<p class="scene">（第五巻　了）</p>
+<a class="chapter-continuation" href="yumeutsutsu_vol6.html#chapter-1">
+  <span>次の巻へ</span><strong>六の巻　名残の夜</strong>
+</a>
+</div>
+</div>
+<details class="chapter-notes" open>
+<summary><span class="notes-title">終章の注釈</span><span class="note-count">（6件）</span></summary>
+<div class="reading-strip notes-strip" role="region" aria-label="章末の注釈" tabindex="0">
+<dl class="vertical-flow">
+<div><dt id="v5c4n1"><span class="note-name">一　赤いチョーク</span><a class="back-ref" href="#ref-v5c4n1" aria-label="注釈 一　赤いチョーク の本文へ">本文へ</a></dt>
+<dd><span class="tag hist">史料</span>赤いチョークは、赤い色の土を固めた画材です。レオナルドは、赤いチョークを<ruby>素描<rp>（</rp><rt>そびょう</rt><rp>）</rp></ruby>に使った早い時期の画家のひとりで、赤いチョークで描いた素描が今も数多く残っています。</dd></div>
+<div><dt id="v5c4n2"><span class="note-name">二　集めた歌</span><a class="back-ref" href="#ref-v5c4n2" aria-label="注釈 二　集めた歌 の本文へ">本文へ</a></dt>
+<dd><span class="tag hist">時代考証</span>この歌集が、<ruby>家持<rp>（</rp><rt>やかもち</rt><rp>）</rp></ruby>の生きたころに何と呼ばれていたのかは分かっていません。『<ruby>万葉集<rp>（</rp><rt>まんようしゅう</rt><rp>）</rp></ruby>』という名がいつ付けられたのかもはっきりしないため、本作の家持は、ただ「集めた歌」と呼んでいます。</dd></div>
+<div><dt id="v5c4n3"><span class="note-name">三　最後の歌</span><a class="back-ref" href="#ref-v5c4n3" aria-label="注釈 三　最後の歌 の本文へ">本文へ</a></dt>
+<dd><span class="tag hist">史料</span>『<ruby>万葉集<rp>（</rp><rt>まんようしゅう</rt><rp>）</rp></ruby>』の最後に置かれているのは、天平宝字三年（七五九）の旧暦正月一日に、因幡守だった<ruby>家持<rp>（</rp><rt>やかもち</rt><rp>）</rp></ruby>が詠んだ、新しい年の雪の歌です。これより後に家持が詠んだ歌は、ひとつも伝わっていません。</dd></div>
+<div><dt id="v5c4n4"><span class="note-name">四　うらうらに</span><a class="back-ref" href="#ref-v5c4n4" aria-label="注釈 四　うらうらに の本文へ">本文へ</a></dt>
+<dd><span class="tag hist">史料</span>『<ruby>万葉集<rp>（</rp><rt>まんようしゅう</rt><rp>）</rp></ruby>』巻十九に収められた<ruby>家持<rp>（</rp><rt>やかもち</rt><rp>）</rp></ruby>の歌で、天平勝宝五年（七五三）の旧暦二月二十五日に詠まれました。歌のあとに、晴れない胸のうちは歌でなければ払えないので、この歌を作った、という家持自身の書き添えがあります。もとの歌は漢字だけで書かれており、本文でばくが口ずさむのは、今の一般的な読み方です。平安時代の人が実際にどう読んでいたのかは、ほとんど記録がありません。</dd></div>
+<div><dt id="v5c4n5"><span class="note-name">五　<ruby>梨壺<rp>（</rp><rt>なしつぼ</rt><rp>）</rp></ruby>の五人</span><a class="back-ref" href="#ref-v5c4n5" aria-label="注釈 五　梨壺の五人 の本文へ">本文へ</a></dt>
+<dd><span class="tag hist">史料</span>平安時代の半ばには、漢字だけで書かれた『<ruby>万葉集<rp>（</rp><rt>まんようしゅう</rt><rp>）</rp></ruby>』の歌は、そのままではすらすら読めなくなっていました。天暦五年（九五一）、村上天皇の命で宮中の梨壺（昭陽舎）に和歌所が置かれ、源順、大中臣能宣、<ruby>清原元輔<rp>（</rp><rt>きよはらのもとすけ</rt><rp>）</rp></ruby>、坂上望城、紀時文の五人が、『万葉集』に読み方を付ける仕事と、『後撰和歌集』を選ぶ仕事にあたりました。清原元輔は、清少納言の父です。</dd></div>
+<div><dt id="v5c4n6"><span class="note-name">六　<ruby>手稿<rp>（</rp><rt>しゅこう</rt><rp>）</rp></ruby>のゆくえ</span><a class="back-ref" href="#ref-v5c4n6" aria-label="注釈 六　手稿のゆくえ の本文へ">本文へ</a></dt>
+<dd><span class="tag hist">史料</span>レオナルドの帳面や<ruby>素描<rp>（</rp><rt>そびょう</rt><rp>）</rp></ruby>は、弟子のフランチェスコ・メルツィに遺されました。のちに帳面はばらばらになって人の手を渡り、失われたものも多くありますが、今もヨーロッパ各地に、数千ページが残っています。</dd></div>
+</dl>
+</div>
+</details>
+</section>
+    </article>
+  </div>
+</main>
+<footer class="volume-end"><div class="volume-end-inner"><a class="next-volume" href="yumeutsutsu_vol6.html"><small>次の巻</small><strong>六の巻　名残の夜</strong></a><a class="library-link" href="index.html#library"><span class="library-icon" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span>巻の一覧</span></a></div></footer>
+<dialog class="note-dialog" aria-labelledby="note-title"><div class="note-dialog-inner">
+  <div class="note-tools"><p class="note-context"></p><button type="button" class="close-note" autofocus>本文に戻る</button></div>
+  <div class="reading-strip note-strip" role="region" aria-labelledby="note-title" tabindex="0">
+    <div class="note-copy vertical-flow"><h2 id="note-title"></h2><div class="note-content"></div></div>
+  </div>
+</div></dialog>
+</body>
+</html>

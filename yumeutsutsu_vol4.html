@@ -1,0 +1,590 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f3e8">
+  <title>夢うつつ茶屋 四の巻 ～一碗の夜～</title>
+  <link rel="stylesheet" href="reader.css" id="page-style">
+  <script data-runtime="reader.js">
+    (() => {
+      const runtime = document.currentScript.dataset.runtime;
+      const preference = "yumeutsutsu.asset-revision";
+      const url = new URL(location.href);
+      let revision = url.searchParams.get("assets");
+      try {
+        revision ??= sessionStorage.getItem(preference);
+      } catch {}
+      const resource = (path) => /^\d{13}$/.test(revision) ? path + "?v=" + revision : path;
+      const style = document.getElementById("page-style");
+      style.href = resource(style.getAttribute("href"));
+
+      document.addEventListener("DOMContentLoaded", () => {
+        const refresh = document.querySelector(".refresh-assets");
+        refresh.hidden = false;
+        refresh.addEventListener("click", () => {
+          const version = String(Date.now());
+          try {
+            sessionStorage.setItem(preference, version);
+          } catch {}
+          url.hash = location.hash;
+          url.searchParams.set("assets", version);
+          location.replace(url.href);
+        });
+
+        const script = document.createElement("script");
+        script.src = resource(runtime);
+        document.head.append(script);
+      }, { once: true });
+    })();
+  </script>
+</head>
+<body>
+<a class="skip-link" href="#chapter-1">本文へ移動</a>
+<header class="reader-header">
+  <div class="header-inner">
+    <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true">夢</span><span>夢うつつ茶屋</span></a>
+    <div class="header-nav">
+      <a class="library-link" href="index.html#library"><span class="library-icon" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span>巻の一覧</span></a>
+      <details class="quick-toc"><summary>章目次</summary><nav class="quick-nav" aria-label="章目次">
+<a href="#chapter-1"><small>第一話</small><span>片目の客</span></a>
+<a href="#chapter-2"><small>第二話</small><span>象の鼻</span></a>
+<a href="#chapter-3"><small>第三話</small><span>欠けた碗</span></a>
+<a href="#chapter-4"><small>終章</small><span>一碗</span></a>
+      </nav></details>
+
+      <details class="reader-options" hidden>
+        <summary>読書設定</summary>
+        <div class="reader-options-panel">
+          <fieldset>
+            <legend>文字の向き</legend>
+            <div class="writing-options">
+              <label><input type="radio" name="writing" value="vertical" checked><span>縦書き</span></label>
+              <label><input type="radio" name="writing" value="horizontal"><span>横書き</span></label>
+            </div>
+          </fieldset>
+          <button type="button" class="refresh-assets" hidden>JS・CSSを再読み込み</button>
+        </div>
+      </details>
+    </div>
+  </div>
+</header>
+<main>
+  <div class="volume-intro" id="volume"><div class="volume-layout">
+    <div class="volume-copy"><p class="volume-label">四の巻</p><h1>一碗の夜</h1>
+    <p class="volume-guests"><ruby>千利休<rp>（</rp><rt>せんのりきゅう</rt><rp>）</rp></ruby>・<ruby>夏侯惇<rp>（</rp><rt>かこうとん</rt><rp>）</rp></ruby>・<ruby>徳川吉宗<rp>（</rp><rt>とくがわよしむね</rt><rp>）</rp></ruby></p>
+    <p class="volume-counts"><span>本文 9,967字</span><span>注釈 1,986字</span></p>
+    <a class="read-start" href="#chapter-1"><span class="book-icon" aria-hidden="true"></span>読みはじめる</a></div>
+    <figure class="volume-plate"><img width="1280" height="720" src="assets/art/vol-4-01.jpg" alt="雪のない冬の夜、のれんの紋に落ちる大男の影" fetchpriority="high"></figure>
+  </div></div>
+  <div class="reading-layout">
+    <aside class="chapter-rail"><h2>この巻の目次</h2><nav class="rail-nav" aria-label="この巻の目次">
+<a href="#chapter-1"><small>第一話</small><span>片目の客</span></a>
+<a href="#chapter-2"><small>第二話</small><span>象の鼻</span></a>
+<a href="#chapter-3"><small>第三話</small><span>欠けた碗</span></a>
+<a href="#chapter-4"><small>終章</small><span>一碗</span></a>
+    </nav></aside>
+    <article aria-label="四の巻　一碗の夜">
+<section class="chapter" aria-labelledby="heading-1">
+<h2 id="heading-1"><span class="part">第一話</span>　<span class="chapter-title">片目の客</span></h2>
+<p class="strip-help">右から左へ。横スクロールか ← → キーで読み進めます。</p>
+<div class="reading-strip prose-strip" id="chapter-1" role="region" aria-labelledby="heading-1" tabindex="0">
+<div class="prose vertical-flow">
+<p class="prose-title" aria-hidden="true">四の巻</p>
+<p class="prose-title" aria-hidden="true">第一話　片目の客</p>
+<p class="scene">一</p>
+<p>気がつくと、男は見知らぬ道に立っていた。<sup><a class="note-ref" id="ref-v4n1" href="#v4n1" aria-label="注釈 一　夏侯惇">一</a></sup></p>
+<p>さっきまで、<ruby>洛陽<rp>（</rp><rt>らくよう</rt><rp>）</rp></ruby>の宿舎で灯もつけずに座っていたはずである。主君の<ruby>柩<rp>（</rp><rt>ひつぎ</rt><rp>）</rp></ruby>を送り出した、その夜のことだった。<sup><a class="note-ref" id="ref-v4n2" href="#v4n2" aria-label="注釈 二　主君の柩">二</a></sup></p>
+<p>冬の夜だった。けれど雪はなく、風もない。足もとの道はきれいに掃き清められ、行く手にひとつ、灯がともっている。</p>
+<p>男は右の目だけで、その灯を見た。左の目は古い布で覆われている。</p>
+<p>近づくと、藍色ののれんが掛かっていた。真ん中に白い輪があり、その中で鼻の長い獣が丸くなって眠っている。</p>
+<p class="dialogue">「……妙な旗印だ」</p>
+<p>男は低くつぶやいて、のれんを手で払った。背の高い男である。<ruby>甲冑<rp>（</rp><rt>かっちゅう</rt><rp>）</rp></ruby>の上に厚い<ruby>外套<rp>（</rp><rt>がいとう</rt><rp>）</rp></ruby>をはおり、腰には剣を下げていた。髭は半ば白く、顔には古い傷がいくつも走っている。</p>
+<figure class="illust-img"><img width="1280" height="720" src="assets/art/vol-4-02.jpg" alt="のれんを押して入ってくる夏侯惇と、奥のばく" loading="lazy" decoding="async"><figcaption aria-hidden="true">のれんを押して入ってくる夏侯惇と、奥のばく</figcaption></figure>
+<p class="dialogue">「いらっしゃい。ずいぶん大きなお客さんだねぇ」</p>
+<p><ruby>囲炉裏<rp>（</rp><rt>いろり</rt><rp>）</rp></ruby>の向こうで丸い獣が顔を上げた。のれんの紋と同じ、鼻の長い顔である。</p>
+<p>男の手が、思わず剣の柄にかかった。</p>
+<p class="dialogue">「何者だ」</p>
+<p class="dialogue">「ぼくは、ばく。ここの主だよぉ。お茶屋さんだから、剣はいらないんだねぇ」</p>
+<p>獣はのんびりそう言って、手もとの布で何かをきゅっきゅっと磨いている。</p>
+<p>男はしばらく獣をにらんでいたが、やがて、柄から手をはなした。にらみ合うには相手の顔があまりにのんきすぎた。</p>
+<p class="dialogue">「……<ruby>夏侯惇<rp>（</rp><rt>かこうとん</rt><rp>）</rp></ruby>、字は<ruby>元譲<rp>（</rp><rt>げんじょう</rt><rp>）</rp></ruby>」</p>
+<p>名のってから、男は、なぜ獣などに名のったのかと、自分で首をかしげた。</p>
+<p class="scene">二</p>
+<p>夏侯惇は囲炉裏のそばに腰をおろした。甲冑が、がちゃりと鳴った。</p>
+<p>床に切った囲炉裏の上には<ruby>自在鉤<rp>（</rp><rt>じざいかぎ</rt><rp>）</rp></ruby>から<ruby>鉄瓶<rp>（</rp><rt>てつびん</rt><rp>）</rp></ruby>が下がり、しゅんしゅんと湯気を立てている。ばくが磨いていたのは、もうひとつの鉄瓶だった。替えのものらしい。黒い肌がすっかり磨きこまれて、灯をはね返している。</p>
+<p class="dialogue">「ほら、ぴかぴかだよぉ。顔が映るくらいなんだねぇ」</p>
+<p>ばくは得意げにその鉄瓶を夏侯惇の前に置いた。</p>
+<p>夏侯惇は何気なくそれを見た。</p>
+<p>黒い鉄の肌に、男の顔が映っていた。半ば白い髭。日に焼けた頬。そして、左の目を覆う布。</p>
+<p>夏侯惇は、黙って手をのばした。鉄瓶をつかみ、口を下にして、床に伏せた。ごとり、と重い音がした。<sup><a class="note-ref" id="ref-v4n3" href="#v4n3" aria-label="注釈 三　鏡を投げた話">三</a></sup></p>
+<figure class="illust-img"><img width="1280" height="720" src="assets/art/vol-4-03.jpg" alt="替えの鉄瓶を床に伏せる夏侯惇" loading="lazy" decoding="async"><figcaption aria-hidden="true">替えの鉄瓶を床に伏せる夏侯惇</figcaption></figure>
+<p>ばくは伏せられた鉄瓶を見て、それから夏侯惇の顔を見た。何も言わなかった。</p>
+<p>かわりに、自在鉤の鉄瓶から湯を汲み、<ruby>急須<rp>（</rp><rt>きゅうす</rt><rp>）</rp></ruby>にそそいだ。青い香りが、ふわりと立った。</p>
+<p class="dialogue">「どうぞ。あったまるよぉ」</p>
+<p>夏侯惇は<ruby>湯呑み<rp>（</rp><rt>ゆのみ</rt><rp>）</rp></ruby>を受けとった。武骨な指には小さすぎる器である。ひと口すすって、眉を寄せた。</p>
+<p class="dialogue">「苦い」</p>
+<p class="dialogue">「お茶だからねぇ」</p>
+<p class="dialogue">「……だが、悪くない」</p>
+<p>夏侯惇はもうひと口すすった。それから、湯呑みを両手で包んだまま、囲炉裏の火を見つめた。</p>
+<p class="dialogue">「主を、送ってきた」</p>
+<p>ぽつりと、そう言った。</p>
+<p class="dialogue">「三十年、あの男の隣におった。戦のときも、そうでないときも。……今日、柩を送り出した。それきり、何をしてよいのか分からん」</p>
+<p>ばくは<ruby>火箸<rp>（</rp><rt>ひばし</rt><rp>）</rp></ruby>で炭を少し寄せた。</p>
+<p class="dialogue">「それは、長い夜だねぇ」</p>
+<p>夏侯惇は返事をしなかった。けれど、湯呑みを置こうとはしなかった。</p>
+<p class="scene">三</p>
+<p>しばらくして、表で足音がした。</p>
+<p>草履の、静かな足音だった。</p>
+<p>のれんがゆれて、一人の老人が入ってきた。入るとき、老人は、背の高いのれんの下でわざわざ身をかがめた。まるで小さな戸口をくぐるように。<sup><a class="note-ref" id="ref-v4n4" href="#v4n4" aria-label="注釈 四　にじり口">四</a></sup></p>
+<p>頭はきれいに剃りあげ、黒い衣の上に短い黒の上着を重ねている。手には扇が一本。痩せて背が高く、ことばより先に目がよく動いた。その目が、茶屋の中をひとまわりした。囲炉裏、自在鉤、湯気、急須、そして床に伏せられた鉄瓶。</p>
+<p>老人は、何も言わなかった。ただ、ほんの少しだけ、眉が動いた。</p>
+<p class="dialogue">「いらっしゃい。今夜はお客さんが多いねぇ」</p>
+<p class="dialogue">「千宗易、いまは<ruby>利休<rp>（</rp><rt>りきゅう</rt><rp>）</rp></ruby>と申します」老人は、静かに頭を下げた。「道に迷うたようでございます」<sup><a class="note-ref" id="ref-v4n5" href="#v4n5" aria-label="注釈 五　千利休">五</a></sup></p>
+<p>夏侯惇は老人をじろじろと見ていた。剃った頭。黒い衣。手の扇。何を考えているのか分からない、静かな顔。</p>
+<p class="dialogue">「軍師殿か」</p>
+<p class="dialogue">「……は」</p>
+<p class="dialogue">「<ruby>孟徳<rp>（</rp><rt>もうとく</rt><rp>）</rp></ruby>のところにも、そういう顔の男がおった。黙って扇を持って、何を考えておるか、さっぱり分からん。それでいて、言うことはいつも当たる」</p>
+<p>利休は手の扇を見た。それから、夏侯惇を見た。</p>
+<p class="dialogue">「いいえ。茶を点てる者でございます」</p>
+<p class="dialogue">「茶を点てる軍師か」</p>
+<p class="dialogue">「軍師ではございません」</p>
+<p class="dialogue">「では、茶で何を攻める」</p>
+<p>利休は、少し考えた。</p>
+<p class="dialogue">「……人の心、でございましょうか」</p>
+<p class="dialogue">「やはり軍師ではないか」</p>
+<p>夏侯惇は、満足げにうなずいた。利休は、それ以上言い直すのをやめた。扇を少しひらいて、口もとを隠した。笑ったのか、あきれたのか、ばくには分からなかった。</p>
+<p class="scene">四</p>
+<p>ばくはいそいそと三つ目の湯呑みを出した。</p>
+<p class="dialogue">「さあ、どうぞ。うちのお茶は、おいしいんだよぉ」</p>
+<p>利休は湯呑みを両手で受けた。まず、湯呑みをしばらく眺めた。それから香りをかぎ、ひと口ふくんで、目を閉じた。</p>
+<p>茶屋の中が、しんとした。</p>
+<p>夏侯惇まで、なぜか背すじを伸ばした。</p>
+<p>やがて、利休は目をあけた。</p>
+<p class="dialogue">「……これは、茶の葉を、湯にひたしたものでございますね」<sup><a class="note-ref" id="ref-v4n6" href="#v4n6" aria-label="注釈 六　急須の茶">六</a></sup></p>
+<p class="dialogue">「そうだよぉ」</p>
+<p class="dialogue">「香りは、たいへん結構でございます」</p>
+<p>ばくの鼻が、うれしそうに持ち上がった。</p>
+<p class="dialogue">「ただ」</p>
+<p>ばくの鼻が、宙で止まった。</p>
+<p class="dialogue">「この葉には、湯が煮えすぎております。湯呑みは、手に取る前から熱うて、客の手を急がせます。炭は、つぎ方がにぎやかすぎて、火が落ちつきませぬ。それから」</p>
+<p>利休は、扇の先で床の上の鉄瓶を指した。</p>
+<p class="dialogue">「釜を伏せたままにしておく茶屋は、ございません」</p>
+<p>ばくの鼻が、だらりと下がった。</p>
+<p class="dialogue">「……なってないかねぇ」</p>
+<p class="dialogue">「なっておりませぬ」</p>
+<p>利休は、静かに言った。少しもとげのない声だった。それが、かえってこたえた。ばくはすっかりしょげて、急須を抱えて小さくなった。</p>
+<p>そのとき、横でくっ、と妙な音がした。</p>
+<p>夏侯惇が、肩をふるわせていた。</p>
+<p class="dialogue">「獣が、叱られておる」</p>
+<p>こらえきれずに、夏侯惇は笑い出した。大きな、腹の底からの笑い声だった。笑いながら、自分でも驚いたような顔をしていた。</p>
+<p>今夜はじめて笑ったんだねぇ、と、ばくは思った。しょげたまま、ちょっとだけうれしくなった。</p>
+<p class="scene">五</p>
+<p>笑いがおさまると、利休は、床に伏せられた鉄瓶のほうへ膝を進めた。</p>
+<p class="dialogue">「起こしても、よろしゅうございますか」</p>
+<p>誰にともなく、そう聞いた。</p>
+<p>夏侯惇の顔から、笑いが消えた。</p>
+<p class="dialogue">「……ならん」</p>
+<p>低い声だった。利休は、夏侯惇の顔を見た。左の目を覆う布を見て、それから、伏せられた鉄瓶を見た。黒い鉄の、磨きこまれた肌。</p>
+<p>それだけで、利休には分かったようだった。</p>
+<p class="dialogue">「さようでございますか」</p>
+<p>利休は、鉄瓶に触れずに、もとの座へ戻った。何も聞かなかった。何も言わなかった。ただ、扇を膝の上に置きなおした。</p>
+<p>夏侯惇は、しばらく黙っていた。それから、ぶっきらぼうに言った。</p>
+<p class="dialogue">「……おぬし、やはり軍師だな」</p>
+<p class="dialogue">「茶を点てる者でございます」</p>
+<p>利休は、同じことを、同じ静かさで言った。</p>
+<p>囲炉裏の火が、ぱちりとはぜた。自在鉤の鉄瓶が、しゅんしゅんと鳴った。その横でもうひとつの鉄瓶は、口を下にしたまま、黙って伏せられていた。</p>
+<a class="chapter-continuation" href="#chapter-2">
+  <span>次の話へ</span><strong>象の鼻</strong>
+</a>
+</div>
+</div>
+<details class="chapter-notes" open>
+<summary><span class="notes-title">第一話の注釈</span><span class="note-count">（6件）</span></summary>
+<div class="reading-strip notes-strip" role="region" aria-label="章末の注釈" tabindex="0">
+<dl class="vertical-flow">
+<div><dt id="v4n1"><span class="note-name">一　<ruby>夏侯惇<rp>（</rp><rt>かこうとん</rt><rp>）</rp></ruby></span><a class="back-ref" href="#ref-v4n1" aria-label="注釈 一　夏侯惇 の本文へ">本文へ</a></dt>
+<dd><span class="tag hist">史料</span>夏侯惇、字は<ruby>元譲<rp>（</rp><rt>げんじょう</rt><rp>）</rp></ruby>。<ruby>曹操<rp>（</rp><rt>そうそう</rt><rp>）</rp></ruby>が兵を挙げたころから従った古くからの将で、正史『三国志』の魏書に伝があります。生まれた年は分かっていません。本作では、壮年を過ぎたころとしています。</dd></div>
+<div><dt id="v4n2"><span class="note-name">二　主君の<ruby>柩<rp>（</rp><rt>ひつぎ</rt><rp>）</rp></ruby></span><a class="back-ref" href="#ref-v4n2" aria-label="注釈 二　主君の柩 の本文へ">本文へ</a></dt>
+<dd><span class="tag hist">史料</span><ruby>曹操<rp>（</rp><rt>そうそう</rt><rp>）</rp></ruby>（字は<ruby>孟徳<rp>（</rp><rt>もうとく</rt><rp>）</rp></ruby>）は二二〇年の旧暦正月、<ruby>洛陽<rp>（</rp><rt>らくよう</rt><rp>）</rp></ruby>で亡くなりました。<ruby>夏侯惇<rp>（</rp><rt>かこうとん</rt><rp>）</rp></ruby>は、曹操が兵を挙げた一九〇年ごろから、三十年近くそばに仕えています。</dd></div>
+<div><dt id="v4n3"><span class="note-name">三　鏡を投げた話</span><a class="back-ref" href="#ref-v4n3" aria-label="注釈 三　鏡を投げた話 の本文へ">本文へ</a></dt>
+<dd><span class="tag hist">史料</span><ruby>夏侯惇<rp>（</rp><rt>かこうとん</rt><rp>）</rp></ruby>は呂布との戦いで流れ矢に当たり、左目を傷めました（正史『三国志』）。その注に引かれた『魏略』によれば、軍中で「盲<ruby>夏侯<rp>（</rp><rt>かこう</rt><rp>）</rp></ruby>」と呼ばれるのを嫌い、鏡に映る自分の顔を見るたびに腹を立てて、鏡を地に投げつけたといいます。</dd></div>
+<div><dt id="v4n4"><span class="note-name">四　にじり口</span><a class="back-ref" href="#ref-v4n4" aria-label="注釈 四　にじり口 の本文へ">本文へ</a></dt>
+<dd><span class="tag lore">伝承</span>茶室の、身をかがめなければ入れない小さな入口を「にじり口」といいます。<ruby>利休<rp>（</rp><rt>りきゅう</rt><rp>）</rp></ruby>が、川舟の小さな戸口を見て思いついたと伝えられていますが、確かなことは分かっていません。</dd></div>
+<div><dt id="v4n5"><span class="note-name">五　<ruby>千利休<rp>（</rp><rt>せんのりきゅう</rt><rp>）</rp></ruby></span><a class="back-ref" href="#ref-v4n5" aria-label="注釈 五　千利休 の本文へ">本文へ</a></dt>
+<dd><span class="tag hist">史料</span>千利休は一五二二年、堺の商家に生まれました。はじめ宗易と名のり、織田信長、<ruby>豊臣秀吉<rp>（</rp><rt>とよとみひでよし</rt><rp>）</rp></ruby>の茶頭（茶の湯の指南役）をつとめました。「<ruby>利休<rp>（</rp><rt>りきゅう</rt><rp>）</rp></ruby>」の名は、一五八五年に秀吉が宮中で茶会を開いたとき、天皇から賜ったものです。本作では、六十九歳ごろの冬としています。</dd></div>
+<div><dt id="v4n6"><span class="note-name">六　<ruby>急須<rp>（</rp><rt>きゅうす</rt><rp>）</rp></ruby>の茶</span><a class="back-ref" href="#ref-v4n6" aria-label="注釈 六　急須の茶 の本文へ">本文へ</a></dt>
+<dd><span class="tag hist">時代考証</span><ruby>利休<rp>（</rp><rt>りきゅう</rt><rp>）</rp></ruby>の茶は、粉にした抹茶を<ruby>茶筅<rp>（</rp><rt>ちゃせん</rt><rp>）</rp></ruby>で点てる茶でした。茶の葉を急須で湯にひたして淹れる飲み方が日本で広まるのは、江戸時代に入ってからです。</dd></div>
+</dl>
+</div>
+</details>
+</section>
+<section class="chapter" aria-labelledby="heading-2">
+<h2 id="heading-2"><span class="part">第二話</span>　<span class="chapter-title">象の鼻</span></h2>
+<p class="strip-help">右から左へ。横スクロールか ← → キーで読み進めます。</p>
+<div class="reading-strip prose-strip" id="chapter-2" role="region" aria-labelledby="heading-2" tabindex="0">
+<div class="prose vertical-flow">
+<p class="prose-title" aria-hidden="true">第二話　象の鼻</p>
+<p class="scene">一</p>
+<p>重い足音が、表の道をやってきた。</p>
+<p>どすん、どすん、と、地面ごとゆれるような足音である。<ruby>夏侯惇<rp>（</rp><rt>かこうとん</rt><rp>）</rp></ruby>が、思わず剣の柄に手をやった。</p>
+<p>のれんが、勢いよくはね上がった。</p>
+<p>入ってきたのは、見上げるほど大柄な老人だった。夏侯惇と並んでも、引けをとらない。着ているのは、上等とはいえない木綿の着物と羽織で、左の手にだけ使いこんだ革の手袋をはめていた。日に焼けた顔に太い眉。目はよく光っている。<sup><a class="note-ref" id="ref-v4c2n1" href="#v4c2n1" aria-label="注釈 一　徳川吉宗">一</a></sup></p>
+<p class="dialogue">「ほう、茶屋か。ちょうどよい。夜の野で鷹を待っておったら、道に迷うてな」</p>
+<p>老人はからからと笑いながら上がり框に腰をおろそうとした。そして、<ruby>囲炉裏<rp>（</rp><rt>いろり</rt><rp>）</rp></ruby>の向こうのばくと、目が合った。</p>
+<p>老人の動きが、ぴたりと止まった。</p>
+<p class="dialogue">「……象じゃ」</p>
+<p class="dialogue">「え」</p>
+<p class="dialogue">「象じゃ！　おぬし、象であろう！」</p>
+<p>老人は、腰をおろすのも忘れて、ばくを指さした。子どものような顔だった。</p>
+<p class="dialogue">「ばくだよぉ」</p>
+<p class="dialogue">「いや、象じゃ。その鼻、まちがいない」</p>
+<p class="dialogue">「ばくだよぉ」</p>
+<figure class="illust-img"><img width="1280" height="720" src="assets/art/vol-4-04.jpg" alt="ばくを指さして「象じゃ」と笑う吉宗" loading="lazy" decoding="async"><figcaption aria-hidden="true">ばくを指さして「象じゃ」と笑う吉宗</figcaption></figure>
+<p class="scene">二</p>
+<p>老人はようやく腰をおろすと、身ぶり手ぶりで話しはじめた。</p>
+<p class="dialogue">「余はな、象を見たことがあるのじゃ。南の海の向こうから、長崎へ船で連れてこさせた。そこから江戸まで、てくてくと歩かせたのよ。<sup><a class="note-ref" id="ref-v4c2n2" href="#v4c2n2" aria-label="注釈 二　象の旅">二</a></sup>道中はどこも見物の者で黒山であったそうな。城で見たときは、たまげたぞ。山が歩いてくるかと思うた。鼻が、こう、長うてな」</p>
+<p>老人は、両手をいっぱいに広げた。それから、ばくの鼻を見て、両手の幅を半分くらいに縮めた。</p>
+<p class="dialogue">「……おぬしのは、こう、短いがの」</p>
+<p class="dialogue">「短くないよぉ」</p>
+<p>ばくの頬が、ぷうっとふくらんだ。</p>
+<p class="dialogue">「ぼくの鼻は、ぼくの鼻なんだねぇ。象と比べられても困るんだよぉ」</p>
+<p class="dialogue">「なんじゃ、すねたか」</p>
+<p class="dialogue">「すねてないよぉ」</p>
+<p>ばくはそっぽを向いて、<ruby>急須<rp>（</rp><rt>きゅうす</rt><rp>）</rp></ruby>に湯をそそいだ。そそぎ方が、さっきよりだいぶ乱暴だった。<ruby>利休<rp>（</rp><rt>りきゅう</rt><rp>）</rp></ruby>が、それを見て、ほんの少しだけ眉を寄せた。</p>
+<p>すると、夏侯惇が、腕を組んだまま口をひらいた。</p>
+<p class="dialogue">「象なら、わしも知っておる。南の呉から献じられたことがあった。<ruby>孟徳<rp>（</rp><rt>もうとく</rt><rp>）</rp></ruby>の子の<ruby>倉舒<rp>（</rp><rt>そうじょ</rt><rp>）</rp></ruby>という小せがれが、象を舟に乗せて、舟が沈んだところに印をつけ、かわりに石を積んで目方を量ってみせた」<sup><a class="note-ref" id="ref-v4c2n3" href="#v4c2n3" aria-label="注釈 三　曹沖の象">三</a></sup></p>
+<p>老人の目が、まんまるになった。</p>
+<p class="dialogue">「<ruby>曹沖<rp>（</rp><rt>そうちゅう</rt><rp>）</rp></ruby>の象の話か！　知っておる、知っておるぞ。書で読んだ」</p>
+<p class="dialogue">「……書？」</p>
+<p>夏侯惇が、眉をひそめた。</p>
+<p class="scene">三</p>
+<p class="dialogue">「名のりが遅れたな」</p>
+<p>老人は羽織の襟をちょっと正した。</p>
+<p class="dialogue">「余は、徳川の隠居じゃ。名は<ruby>吉宗<rp>（</rp><rt>よしむね</rt><rp>）</rp></ruby>という。もう倅に家を譲って、気楽な身よ」</p>
+<p>それから、利休のほうを向いた。</p>
+<p class="dialogue">「そちらは」</p>
+<p class="dialogue">「<ruby>千利休<rp>（</rp><rt>せんのりきゅう</rt><rp>）</rp></ruby>と申します」</p>
+<p>吉宗の顔から、一瞬だけ、笑いが消えた。</p>
+<p>ほんの一瞬だった。吉宗は、利休の顔をじっと見た。剃りあげた頭、静かな目、膝の上の扇。それから、黙って、深く頭を下げた。<ruby>大御所<rp>（</rp><rt>おおごしょ</rt><rp>）</rp></ruby>が茶人にするには、深すぎる礼だった。</p>
+<p>利休は、少しふしぎそうな顔をしたが、同じように頭を下げた。</p>
+<p>吉宗は、顔を上げたときには、もう元の顔に戻っていた。そして夏侯惇のほうへ向きなおった。</p>
+<p class="dialogue">「して、そちらの片目の御仁は」</p>
+<p class="dialogue">「夏侯惇、字は<ruby>元譲<rp>（</rp><rt>げんじょう</rt><rp>）</rp></ruby>」</p>
+<p>吉宗は、ぽかんと口をあけた。</p>
+<p>それから、膝をばしりと打った。</p>
+<p class="dialogue">「夏侯惇！　あの夏侯惇か！　<ruby>曹操<rp>（</rp><rt>そうそう</rt><rp>）</rp></ruby>の、いとこの！」</p>
+<p class="dialogue">「……いかにも」</p>
+<p class="dialogue">「おお、おお。書で読んだぞ。『<ruby>通俗三国志<rp>（</rp><rt>つうぞくさんごくし</rt><rp>）</rp></ruby>』じゃ。<sup><a class="note-ref" id="ref-v4c2n4" href="#v4c2n4" aria-label="注釈 四　通俗三国志">四</a></sup>若いころ、夜を徹して読んだものよ。まさか、本人に会えるとは」</p>
+<p>夏侯惇は、まったく分からないという顔で利休を見た。利休も、分からないという顔で扇をひらいた。</p>
+<p class="dialogue">「わしが、書に、書かれておるのか」</p>
+<p class="dialogue">「書かれておるとも。山ほどな」</p>
+<p>吉宗は、身を乗り出した。目が、さっき象を見たときと同じように光っていた。</p>
+<p class="scene">四</p>
+<p class="dialogue">「ひとつ、聞きたいことがあったのじゃ」</p>
+<p class="dialogue">「何だ」</p>
+<p class="dialogue">「その左の目」</p>
+<p>夏侯惇の肩が、わずかにこわばった。けれど吉宗は、少しも遠慮しなかった。</p>
+<p class="dialogue">「矢が刺さったのを、己の手で引き抜いたら、目玉がついて出てきた。そこでおぬしは『父の精、母の血、捨つべからず』と叫んで、その目玉を、ぱくりと食うた。……と、書にある。まことか」<sup><a class="note-ref" id="ref-v4c2n5" href="#v4c2n5" aria-label="注釈 五　目玉を食べた話">五</a></sup></p>
+<p>茶屋の中が、しんとした。</p>
+<p>夏侯惇は、口をあけたまま固まっていた。<ruby>湯呑み<rp>（</rp><rt>ゆのみ</rt><rp>）</rp></ruby>を持った手が、宙で止まっている。</p>
+<p class="dialogue">「……誰が、そんなことを」</p>
+<p class="dialogue">「書に、そう書いてある」</p>
+<p class="dialogue">「食うか！」</p>
+<p>夏侯惇の大声で、囲炉裏の灰がふわりと舞った。</p>
+<p class="dialogue">「矢が当たって、医者が抜いた。それだけだ。誰が、己の目玉など食うか」</p>
+<p class="dialogue">「なんじゃ、食うておらんのか」</p>
+<p>吉宗は、心から残念そうな顔をした。</p>
+<p>利休は、扇で口もとを隠していた。扇の端が、こまかくふるえている。</p>
+<p>ばくが、首をかしげた。</p>
+<p class="dialogue">「おいしくなさそうだもんねぇ」</p>
+<p class="dialogue">「味の話ではない！」</p>
+<figure class="illust-img"><img width="1280" height="720" src="assets/art/vol-4-05.jpg" alt="唖然とする夏侯惇、身を乗り出して笑う吉宗、扇で口もとを隠す利休" loading="lazy" decoding="async"><figcaption aria-hidden="true">唖然とする夏侯惇、身を乗り出して笑う吉宗、扇で口もとを隠す利休</figcaption></figure>
+<p>夏侯惇はどっかりと座りなおして、ぶつぶつと言った。</p>
+<p class="dialogue">「書というものは、ずいぶんいいかげんなものだな。……そういえば」</p>
+<p>夏侯惇は、ばくの顔を、右の目でじろりと見た。</p>
+<p class="dialogue">「わしも、字書で<ruby>貘<rp>（</rp><rt>ばく</rt><rp>）</rp></ruby>という字を見たことがある。『<ruby>爾雅<rp>（</rp><rt>じが</rt><rp>）</rp></ruby>』だ。<sup><a class="note-ref" id="ref-v4c2n6" href="#v4c2n6" aria-label="注釈 六　『爾雅』の貘">六</a></sup>貘は白い豹だ、と書いてあった」</p>
+<p class="dialogue">「豹？」吉宗が、ばくを見た。「この丸いのがか。貘というたら、悪い夢を食うてくれる獣であろう。宝船の絵の帆に『<ruby>獏<rp>（</rp><rt>ばく</rt><rp>）</rp></ruby>』と書いて、枕の下に敷いたりするぞ」<sup><a class="note-ref" id="ref-v4c2n7" href="#v4c2n7" aria-label="注釈 七　宝船と獏">七</a></sup></p>
+<p class="dialogue">「夢を食う？」夏侯惇が、眉をひそめた。「そんなことは、どこにも書いておらなんだ。書の貘は、白い豹だ。お主とは、まるで違う」</p>
+<p>ばくは、自分の丸いおなかを見下ろした。それから、短い……いや、ちょうどいい長さの鼻を、くるりと内に巻いた。</p>
+<p class="dialogue">「ふうん。書いた人によって、ずいぶん変わるものなんだねぇ」</p>
+<p>のんびりした声だった。夏侯惇は、なおしばらく首をかしげていたが、やがて、考えるのをやめた。</p>
+<p class="scene">五</p>
+<p>吉宗は象の話の続きをした。</p>
+<p>象が京を通ったとき、帝の前に出るには位が要るというので、象に位を授けたこと。江戸に着いた象は、よく食べ、よく水を浴び、見物の者に鼻で水をかけたこと。夏侯惇はときどき「ほう」と言い、利休は黙ってうなずいていた。ばくも、いつのまにかすねていたのを忘れて聞き入っていた。</p>
+<p class="dialogue">「象というのはな、何を考えておるのか分からん顔をしておる。だが、こちらの言うことは、ちゃんと分かっておるのじゃ。鼻の先で、手のひらを、そっとさわってきおった」</p>
+<p>吉宗は自分の大きな手のひらを見た。</p>
+<p class="dialogue">「……<ruby>家重<rp>（</rp><rt>いえしげ</rt><rp>）</rp></ruby>も、あのくらい」</p>
+<p>言いかけて、吉宗は口をつぐんだ。</p>
+<p>囲炉裏の火が、小さく鳴った。</p>
+<p class="dialogue">「家重というのは、余の倅じゃ」<sup><a class="note-ref" id="ref-v4c2n8" href="#v4c2n8" aria-label="注釈 八　家重">八</a></sup></p>
+<p>それだけ言って、吉宗は黙った。手のひらを、ゆっくりと握った。</p>
+<p>誰も、何も聞かなかった。ばくは吉宗の湯呑みにそっと熱い茶をそそいだ。今度は、静かなそそぎ方だった。</p>
+<a class="chapter-continuation" href="#chapter-3">
+  <span>次の話へ</span><strong>欠けた<ruby>碗<rp>（</rp><rt>わん</rt><rp>）</rp></ruby></strong>
+</a>
+</div>
+</div>
+<details class="chapter-notes" open>
+<summary><span class="notes-title">第二話の注釈</span><span class="note-count">（8件）</span></summary>
+<div class="reading-strip notes-strip" role="region" aria-label="章末の注釈" tabindex="0">
+<dl class="vertical-flow">
+<div><dt id="v4c2n1"><span class="note-name">一　<ruby>徳川吉宗<rp>（</rp><rt>とくがわよしむね</rt><rp>）</rp></ruby></span><a class="back-ref" href="#ref-v4c2n1" aria-label="注釈 一　徳川吉宗 の本文へ">本文へ</a></dt>
+<dd><span class="tag hist">史料</span>徳川吉宗は一六八四年、紀州徳川家に生まれ、一七一六年に江戸幕府の八代将軍となりました。倹約や新田開発を進めた「享保の改革」で知られ、鷹狩りを好みました。一七四五年に将軍職を長男の<ruby>家重<rp>（</rp><rt>いえしげ</rt><rp>）</rp></ruby>に譲り、その後は<ruby>大御所<rp>（</rp><rt>おおごしょ</rt><rp>）</rp></ruby>と呼ばれました。本作では、六十六歳ごろとしています。</dd></div>
+<div><dt id="v4c2n2"><span class="note-name">二　象の旅</span><a class="back-ref" href="#ref-v4c2n2" aria-label="注釈 二　象の旅 の本文へ">本文へ</a></dt>
+<dd><span class="tag hist">史料</span>一七二八年、<ruby>吉宗<rp>（</rp><rt>よしむね</rt><rp>）</rp></ruby>の注文で、広南（今のベトナム）から長崎へ象が二頭運ばれました。雌はまもなく死にましたが、雄は翌年、長崎から江戸まで歩いて旅をしています。途中の京都では、天皇の前に出るために「広南従四位白象」という位を与えられました。江戸城で吉宗が象を見たのは、一七二九年の旧暦五月のことです。</dd></div>
+<div><dt id="v4c2n3"><span class="note-name">三　<ruby>曹沖<rp>（</rp><rt>そうちゅう</rt><rp>）</rp></ruby>の象</span><a class="back-ref" href="#ref-v4c2n3" aria-label="注釈 三　曹沖の象 の本文へ">本文へ</a></dt>
+<dd><span class="tag hist">史料</span>正史『三国志』によれば、呉の孫権から象が贈られたとき、<ruby>曹操<rp>（</rp><rt>そうそう</rt><rp>）</rp></ruby>の幼い息子の曹沖（字は<ruby>倉舒<rp>（</rp><rt>そうじょ</rt><rp>）</rp></ruby>）が、象を舟に乗せて舟の沈んだところに印をつけ、かわりに石を積んで重さを量る方法を考えたといいます。後の世の作り話ではないかとする見方もあります。</dd></div>
+<div><dt id="v4c2n4"><span class="note-name">四　<ruby>通俗三国志<rp>（</rp><rt>つうぞくさんごくし</rt><rp>）</rp></ruby></span><a class="back-ref" href="#ref-v4c2n4" aria-label="注釈 四　通俗三国志 の本文へ">本文へ</a></dt>
+<dd><span class="tag hist">史料</span>『通俗三国志』は、中国の小説『<ruby>三国志演義<rp>（</rp><rt>さんごくしえんぎ</rt><rp>）</rp></ruby>』を日本語に訳したもので、一六八九年から一六九二年にかけて刊行され、広く読まれました。<ruby>夏侯惇<rp>（</rp><rt>かこうとん</rt><rp>）</rp></ruby>を<ruby>曹操<rp>（</rp><rt>そうそう</rt><rp>）</rp></ruby>のいとことするのは『演義』の書き方で、正史には二人の続柄ははっきり書かれていません。</dd></div>
+<div><dt id="v4c2n5"><span class="note-name">五　目玉を食べた話</span><a class="back-ref" href="#ref-v4c2n5" aria-label="注釈 五　目玉を食べた話 の本文へ">本文へ</a></dt>
+<dd><span class="tag myth">俗説</span><ruby>夏侯惇<rp>（</rp><rt>かこうとん</rt><rp>）</rp></ruby>が矢の刺さった左目を引き抜き、「父の精、母の血、捨つべからず」と言って目玉を食べたという話は、『<ruby>三国志演義<rp>（</rp><rt>さんごくしえんぎ</rt><rp>）</rp></ruby>』の創作です。正史には、流れ矢で左目を傷めたことしか書かれていません。</dd></div>
+<div><dt id="v4c2n6"><span class="note-name">六　『<ruby>爾雅<rp>（</rp><rt>じが</rt><rp>）</rp></ruby>』の<ruby>貘<rp>（</rp><rt>ばく</rt><rp>）</rp></ruby></span><a class="back-ref" href="#ref-v4c2n6" aria-label="注釈 六　『爾雅』の貘 の本文へ">本文へ</a></dt>
+<dd><span class="tag hist">史料</span>『爾雅』は中国で最も古い字書の一つで、漢の時代にはすでに読まれていました。獣の部に「貘は白豹なり」とあり、夢を食べるとは書かれていません。</dd></div>
+<div><dt id="v4c2n7"><span class="note-name">七　宝船と<ruby>獏<rp>（</rp><rt>ばく</rt><rp>）</rp></ruby></span><a class="back-ref" href="#ref-v4c2n7" aria-label="注釈 七　宝船と獏 の本文へ">本文へ</a></dt>
+<dd><span class="tag lore">伝承</span>室町時代の宮中では、節分の夜に、帆に「獏」の字を書いた宝船の絵を枕の下に敷いて、悪い夢を払ったと伝えられます。江戸時代には、正月に宝船の絵を敷いて初夢を見る習わしが町にも広まりました。</dd></div>
+<div><dt id="v4c2n8"><span class="note-name">八　<ruby>家重<rp>（</rp><rt>いえしげ</rt><rp>）</rp></ruby></span><a class="back-ref" href="#ref-v4c2n8" aria-label="注釈 八　家重 の本文へ">本文へ</a></dt>
+<dd><span class="tag hist">史料</span><ruby>徳川家重<rp>（</rp><rt>とくがわいえしげ</rt><rp>）</rp></ruby>は一七一一年生まれの<ruby>吉宗<rp>（</rp><rt>よしむね</rt><rp>）</rp></ruby>の長男で、九代将軍となりました。生まれつき体が弱く、ことばが聞きとりにくかったと伝えられ、側近の大岡忠光だけがそのことばを聞き分けたといいます。</dd></div>
+</dl>
+</div>
+</details>
+</section>
+<section class="chapter" aria-labelledby="heading-3">
+<h2 id="heading-3"><span class="part">第三話</span>　<span class="chapter-title">欠けた<ruby>碗<rp>（</rp><rt>わん</rt><rp>）</rp></ruby></span></h2>
+<p class="strip-help">右から左へ。横スクロールか ← → キーで読み進めます。</p>
+<div class="reading-strip prose-strip" id="chapter-3" role="region" aria-labelledby="heading-3" tabindex="0">
+<div class="prose vertical-flow">
+<p class="prose-title" aria-hidden="true">第三話　欠けた<ruby>碗<rp>（</rp><rt>わん</rt><rp>）</rp></ruby></p>
+<p class="scene">一</p>
+<p>ばくは新しい茶を淹れていた。</p>
+<p>今度は、<ruby>鉄瓶<rp>（</rp><rt>てつびん</rt><rp>）</rp></ruby>から汲んだ湯をいったん別の器に移して、しばらく待った。湯気が少し落ちついたところで、<ruby>急須<rp>（</rp><rt>きゅうす</rt><rp>）</rp></ruby>にそそぐ。炭もつぎ足すのをやめて、火が静かになるのを待った。</p>
+<p>それから、ちらりと<ruby>利休<rp>（</rp><rt>りきゅう</rt><rp>）</rp></ruby>を見た。</p>
+<p>利休は<ruby>湯呑み<rp>（</rp><rt>ゆのみ</rt><rp>）</rp></ruby>を両手で受けて、ひと口ふくんだ。</p>
+<p class="dialogue">「……先ほどより、よろしゅうございます」</p>
+<p>ばくの鼻が、ぴんと持ち上がった。</p>
+<p class="dialogue">「よろしいかねぇ」</p>
+<p class="dialogue">「よろしゅうございます」</p>
+<p>利休は、ほんの少しだけ口もとをゆるめた。ばくはうれしくなって、湯呑みを片づけに奥の戸棚をあけた。</p>
+<p>戸棚の奥に<ruby>茶碗<rp>（</rp><rt>ちゃわん</rt><rp>）</rp></ruby>がひとつ、しまいこまれていた。土の色の、ずんぐりした茶碗である。縁のところが、小さく欠けていた。</p>
+<p>利休の目が、そこで止まった。</p>
+<p class="dialogue">「その<ruby>碗<rp>（</rp><rt>わん</rt><rp>）</rp></ruby>は」</p>
+<p class="dialogue">「あ、これかい。欠けちゃったから、もう使ってないんだよぉ」</p>
+<p class="dialogue">「拝見しても、よろしゅうございますか」</p>
+<p>ばくが差し出すと、利休は、茶碗を両手で受けとった。灯にかざし、ゆっくりと回す。欠けたところで、手が止まった。利休は、そこを、しばらく黙って見ていた。</p>
+<figure class="illust-img"><img width="1280" height="720" src="assets/art/vol-4-06.jpg" alt="欠けた碗を夏侯惇に差し出す利休" loading="lazy" decoding="async"><figcaption aria-hidden="true">欠けた碗を夏侯惇に差し出す利休</figcaption></figure>
+<p class="scene">二</p>
+<p><ruby>夏侯惇<rp>（</rp><rt>かこうとん</rt><rp>）</rp></ruby>も、いつのまにかその茶碗を見ていた。</p>
+<p class="dialogue">「欠けておるではないか」</p>
+<p class="dialogue">「欠けております」</p>
+<p>利休は、茶碗を回して、欠けたところを夏侯惇のほうへ向けた。</p>
+<p class="dialogue">「欠けのない碗は、誰もじっとは見ませぬ。手に取って、飲んで、置いて、それきりでございます。けれど欠けた碗は、手に取った者が、かならず、ここで手を止めて見る。どうして欠けたのか。どのくらい使われてきたのか。見ているうちに、だんだんと、その碗が好きになるのでございます」</p>
+<p>夏侯惇は、黙っていた。</p>
+<p class="dialogue">「わたくしの家の庭に、朝顔がたくさん咲いたことがございます」</p>
+<p>利休は茶碗を膝の上に置いた。</p>
+<p class="dialogue">「見事だと聞いて、さるお方が、朝早くに見にお越しになりました。わたくしは、その前に、庭の朝顔をみな摘んでしまいました。そうして、茶室に、一輪だけ生けておきました」<sup><a class="note-ref" id="ref-v4c3n1" href="#v4c3n1" aria-label="注釈 一　朝顔の茶会">一</a></sup></p>
+<p class="dialogue">「みな、摘んだのか」</p>
+<p class="dialogue">「みな、摘みました」</p>
+<p class="dialogue">「なぜだ」</p>
+<p class="dialogue">「ひとつきりのものは、よう見えまするゆえ」</p>
+<p>夏侯惇は、左の目を覆う布に、指で触れた。</p>
+<p class="dialogue">「……わしは、鏡を投げた」</p>
+<p>低い声だった。</p>
+<p class="dialogue">「陣中で、わしを盲<ruby>夏侯<rp>（</rp><rt>かこう</rt><rp>）</rp></ruby>と呼ぶ者がおった。鏡を見るたびに、腹が立った。それで、投げた。何枚も、投げた」</p>
+<p>利休は、何も言わなかった。茶碗を、もう一度、夏侯惇のほうへ向けただけだった。</p>
+<p>夏侯惇は、その欠けた縁を、右の目で、長いこと見ていた。</p>
+<p class="scene">三</p>
+<p class="dialogue">「欠けたものといえば」</p>
+<p><ruby>吉宗<rp>（</rp><rt>よしむね</rt><rp>）</rp></ruby>が、空気を変えるように、大きな声を出した。</p>
+<p class="dialogue">「夏侯殿。書には、おぬしが自ら土を運んで、田を作ったとあった。あれも、いいかげんな話か」</p>
+<p class="dialogue">「いや、それはまことだ」</p>
+<p>夏侯惇は、少し照れくさそうに顎をかいた。</p>
+<p class="dialogue">「日照りと、いなごの年があった。民が飢えておった。それで、川をせき止めて池を作った。兵だけに運ばせるわけにもいかんから、わしも土を担いだ。それから、兵に稲を植えさせた」<sup><a class="note-ref" id="ref-v4c3n2" href="#v4c3n2" aria-label="注釈 二　池と稲">二</a></sup></p>
+<p>吉宗の目が、また光った。</p>
+<p class="dialogue">「将が、自ら土を担ぐか！　よいな。実によい。余も、新しい田を開かせるのに、ずいぶん骨を折ったのじゃ。米ができねば、何もはじまらん」</p>
+<p class="dialogue">「食えねば、戦もできん」</p>
+<p class="dialogue">「食えねば、政もできん」</p>
+<p>二人は、顔を見合わせて、うなずき合った。</p>
+<p class="dialogue">「それに、おぬし、財を人にやってしまうので、家には何も残らなんだと書いてあった」</p>
+<p class="dialogue">「余ったものを、持っておっても仕方がない」</p>
+<p class="dialogue">「余も、着物は木綿じゃ。飯も、一日二度でよい」<sup><a class="note-ref" id="ref-v4c3n3" href="#v4c3n3" aria-label="注釈 三　木綿と一日二食">三</a></sup></p>
+<p>吉宗は、自分の袖をつまんでみせた。夏侯惇は自分の<ruby>外套<rp>（</rp><rt>がいとう</rt><rp>）</rp></ruby>のすり切れた裾を見た。二人とも少し得意げだった。</p>
+<p>利休が、扇の陰でふっと息をもらした。</p>
+<p class="dialogue">「お二方とも、侘びておいででございますね」</p>
+<p class="dialogue">「わび？」</p>
+<p class="dialogue">「足りないことを、楽しんでおられる、ということでございます」</p>
+<p class="scene">四</p>
+<p>吉宗は、しばらく笑っていた。それから、ふいに、笑うのをやめた。</p>
+<p class="dialogue">「……夏侯殿」</p>
+<p class="dialogue">「何だ」</p>
+<p class="dialogue">「さっき言いかけた、倅のことじゃ」</p>
+<p>吉宗は、<ruby>囲炉裏<rp>（</rp><rt>いろり</rt><rp>）</rp></ruby>の火を見ていた。</p>
+<p class="dialogue">「<ruby>家重<rp>（</rp><rt>いえしげ</rt><rp>）</rp></ruby>は、ことばがうまく出ぬ。生まれつき、体も弱い。あれの言うことは、そばに仕える忠光という者にしか聞き分けられん。父の余にも、半分も分からん」</p>
+<p>大きな手が、膝の上で、握ったりひらいたりしていた。</p>
+<p class="dialogue">「世の者は、陰でいろいろ言う。余も、迷うた。それでも、あれに家を譲った。……譲ってから、毎晩、考える。あれで、よかったのか、と」</p>
+<p>夏侯惇は、すぐには答えなかった。湯呑みの茶を、ゆっくりと飲みほした。</p>
+<p class="dialogue">「<ruby>孟徳<rp>（</rp><rt>もうとく</rt><rp>）</rp></ruby>は、口のうまい男だった」</p>
+<p>やがて、そう言った。</p>
+<p class="dialogue">「詩も作る。人を笑わせる。人を泣かせる。人をだます。何でもできた。わしは、口がまるでうまくない。軍略も、たいしてうまくはなかった。負けた戦も多い」</p>
+<p>夏侯惇は、空になった湯呑みを、手のひらの上で転がした。</p>
+<p class="dialogue">「だが、孟徳は、わしを同じ車に乗せた。<ruby>寝所<rp>（</rp><rt>しんじょ</rt><rp>）</rp></ruby>にも、好きに出入りさせた。<sup><a class="note-ref" id="ref-v4c3n4" href="#v4c3n4" aria-label="注釈 四　同じ車">四</a></sup>何かを言うためではない。黙って、隣におるためだ」</p>
+<p>吉宗が、顔を上げた。</p>
+<p class="dialogue">「主に要るのは、うまい口ではない。黙って隣に立つ者だ。その忠光とやらが、おぬしの倅の隣に立っておるのなら」</p>
+<p>夏侯惇は湯呑みを置いた。</p>
+<p class="dialogue">「おぬしの倅は、ひとりではない」</p>
+<p>吉宗は、何か言おうとして、言えなかった。太い眉の下で、目が、少しだけ赤くなっていた。吉宗は、それを隠すように、大きく鼻をすすった。</p>
+<p class="dialogue">「……そうか」</p>
+<p>それだけ言って、吉宗は、何度も小さくうなずいた。</p>
+<p class="scene">五</p>
+<p class="dialogue">「よいお話を、うかがいました」</p>
+<p>利休が、静かに言った。膝の上の欠けた碗を、そっと撫でている。</p>
+<p class="dialogue">「わたくしも、隣に立つ者でございました。もう、長いこと。このごろは、殿下のお顔が、少し遠うございますが」<sup><a class="note-ref" id="ref-v4c3n5" href="#v4c3n5" aria-label="注釈 五　利休と秀吉">五</a></sup></p>
+<p>利休は、そう言って、ほほえんだ。何でもないことのような、おだやかな顔だった。</p>
+<p class="dialogue">「来年の春には、殿下に、新しい碗で一服さしあげるお約束がございます。それまでに、この碗のような、よい碗を見つけておかねばなりませぬ」</p>
+<p>ばくは、そのとき、鉄瓶の蓋を取ろうとしていた。</p>
+<p>その手が、鉄瓶の上で、止まった。</p>
+<figure class="illust-img"><img width="1280" height="720" src="assets/art/vol-4-07.jpg" alt="鉄瓶の上で止まるばくの手" loading="lazy" decoding="async"><figcaption aria-hidden="true">鉄瓶の上で止まるばくの手</figcaption></figure>
+<p>ほんのひと息のあいだのことだった。夏侯惇は、利休の膝の碗を見ていた。利休は、春のことを思っているような目をしていた。</p>
+<p>吉宗だけが、ばくの手を見ていた。</p>
+<p>吉宗は、それから利休の横顔を見て、すぐに目をそらした。囲炉裏の火を見つめたまま、もう、利休のほうを見なかった。</p>
+<p>ばくの手が、また動いた。鉄瓶の蓋を取ると、白い湯気が、ふわりと立ちのぼった。</p>
+<p class="dialogue">「湯が、ちょうどよくなったんだよぉ」</p>
+<p>ばくはのんびりとそう言って、四つの湯呑みに順に茶をそそいでいった。</p>
+<a class="chapter-continuation" href="#chapter-4">
+  <span>次の話へ</span><strong><ruby>一碗<rp>（</rp><rt>いちわん</rt><rp>）</rp></ruby></strong>
+</a>
+</div>
+</div>
+<details class="chapter-notes" open>
+<summary><span class="notes-title">第三話の注釈</span><span class="note-count">（5件）</span></summary>
+<div class="reading-strip notes-strip" role="region" aria-label="章末の注釈" tabindex="0">
+<dl class="vertical-flow">
+<div><dt id="v4c3n1"><span class="note-name">一　朝顔の茶会</span><a class="back-ref" href="#ref-v4c3n1" aria-label="注釈 一　朝顔の茶会 の本文へ">本文へ</a></dt>
+<dd><span class="tag lore">伝承</span><ruby>利休<rp>（</rp><rt>りきゅう</rt><rp>）</rp></ruby>の庭の朝顔が見事だと聞いた秀吉が、朝早くに訪ねると、庭の朝顔はすべて摘みとられ、茶室の床に一輪だけが生けてあった、という話です。江戸時代の茶書『茶話指月集』などに見える逸話で、本当にあったことかどうかは分かっていません。</dd></div>
+<div><dt id="v4c3n2"><span class="note-name">二　池と稲</span><a class="back-ref" href="#ref-v4c3n2" aria-label="注釈 二　池と稲 の本文へ">本文へ</a></dt>
+<dd><span class="tag hist">史料</span>正史『三国志』によれば、日照りといなごの害が重なった年、<ruby>夏侯惇<rp>（</rp><rt>かこうとん</rt><rp>）</rp></ruby>は川をせき止めて池を造り、自ら土を運んで、将兵に稲を植えさせ、民を助けました。また、余った財は人に分け与え、家に財を残さなかったといいます。</dd></div>
+<div><dt id="v4c3n3"><span class="note-name">三　木綿と一日二食</span><a class="back-ref" href="#ref-v4c3n3" aria-label="注釈 三　木綿と一日二食 の本文へ">本文へ</a></dt>
+<dd><span class="tag lore">伝承</span><ruby>吉宗<rp>（</rp><rt>よしむね</rt><rp>）</rp></ruby>は、ふだん木綿の着物を着て、食事は一日二度、品数も少なくしていたと伝えられています。倹約を説く将軍みずから、手本を示したといわれる話です。</dd></div>
+<div><dt id="v4c3n4"><span class="note-name">四　同じ車</span><a class="back-ref" href="#ref-v4c3n4" aria-label="注釈 四　同じ車 の本文へ">本文へ</a></dt>
+<dd><span class="tag hist">史料</span>正史『三国志』によれば、<ruby>曹操<rp>（</rp><rt>そうそう</rt><rp>）</rp></ruby>は<ruby>夏侯惇<rp>（</rp><rt>かこうとん</rt><rp>）</rp></ruby>を特に重んじ、同じ車に乗せ、<ruby>寝所<rp>（</rp><rt>しんじょ</rt><rp>）</rp></ruby>にも自由に出入りさせました。曹操の将の中で、このような扱いを受けたのは夏侯惇だけだったといいます。</dd></div>
+<div><dt id="v4c3n5"><span class="note-name">五　<ruby>利休<rp>（</rp><rt>りきゅう</rt><rp>）</rp></ruby>と秀吉</span><a class="back-ref" href="#ref-v4c3n5" aria-label="注釈 五　利休と秀吉 の本文へ">本文へ</a></dt>
+<dd><span class="tag hist">史料</span>利休は長く秀吉の茶頭をつとめましたが、晩年には二人の間が冷えていったとされます。その理由については多くの説があり、今もはっきりとは分かっていません。</dd></div>
+</dl>
+</div>
+</details>
+</section>
+<section class="chapter" aria-labelledby="heading-4">
+<h2 id="heading-4"><span class="part">終章</span>　<span class="chapter-title"><ruby>一碗<rp>（</rp><rt>いちわん</rt><rp>）</rp></ruby></span></h2>
+<p class="strip-help">右から左へ。横スクロールか ← → キーで読み進めます。</p>
+<div class="reading-strip prose-strip" id="chapter-4" role="region" aria-labelledby="heading-4" tabindex="0">
+<div class="prose vertical-flow">
+<p class="prose-title" aria-hidden="true">終章　<ruby>一碗<rp>（</rp><rt>いちわん</rt><rp>）</rp></ruby></p>
+<p class="scene">一</p>
+<p>夜明けが近づくと、のれんの向こうの闇が、ほんの少しだけ薄くなった。</p>
+<p><ruby>利休<rp>（</rp><rt>りきゅう</rt><rp>）</rp></ruby>が、膝の上の欠けた<ruby>碗<rp>（</rp><rt>わん</rt><rp>）</rp></ruby>を、そっと持ち上げた。</p>
+<p class="dialogue">「主殿。お別れの前に、一服、点てさせていただけませぬか」</p>
+<p class="dialogue">「お茶を？　ぼくのお茶じゃ、なってないんだよぉ」</p>
+<p class="dialogue">「道具を、お借りしたいのでございます」</p>
+<p>ばくは奥の戸棚をひっかきまわした。出てきたのは、いつ誰にもらったのか分からない、粉の茶の小さな壺と、穂先のすり切れた古い<ruby>茶筅<rp>（</rp><rt>ちゃせん</rt><rp>）</rp></ruby>がひとつだけだった。</p>
+<p class="dialogue">「<ruby>茶杓<rp>（</rp><rt>ちゃしゃく</rt><rp>）</rp></ruby>は、ないかねぇ」</p>
+<p class="dialogue">「なければ、作りまする」</p>
+<p>利休は、<ruby>囲炉裏<rp>（</rp><rt>いろり</rt><rp>）</rp></ruby>のわきに積んである薪の中から、細い竹を一本ぬき出した。ばくから小刀を借りると、灯の下で、竹を削りはじめた。</p>
+<p>しゃっ、しゃっ、と、小さな音がした。</p>
+<p>誰も、口をきかなかった。<ruby>夏侯惇<rp>（</rp><rt>かこうとん</rt><rp>）</rp></ruby>も、<ruby>吉宗<rp>（</rp><rt>よしむね</rt><rp>）</rp></ruby>も、ばくも、利休の手もとを見ていた。細い竹が、少しずつ、薄く、なめらかになっていく。先のところを火にかざして、ゆっくりと曲げる。やがて、利休の指のあいだに、一本の茶杓ができあがっていた。<sup><a class="note-ref" id="ref-v4c4n1" href="#v4c4n1" aria-label="注釈 一　茶杓">一</a></sup></p>
+<p class="dialogue">「ありあわせで、ございます」</p>
+<p>利休は、そう言って、少しだけ笑った。</p>
+<p class="scene">二</p>
+<p>利休は、欠けた碗に湯をそそいで温め、その湯を捨てた。茶杓で粉の茶をすくい、碗に落とす。湯をそそぎ、すり切れた茶筅を、さらさらと振った。</p>
+<p>茶屋の中に、青い香りが満ちた。さっきまでのばくの茶とは、まるで違う、深い香りだった。</p>
+<p>利休は、碗を手のひらの上でまわした。欠けたところが、飲む者の口に当たらない向きにして、夏侯惇の前に置いた。</p>
+<p class="dialogue">「どうぞ」</p>
+<p>夏侯惇は、碗を両手で取った。</p>
+<p>碗の中には、こまかな泡の立った、深い緑の茶が満ちていた。囲炉裏の灯が、その上にゆれている。</p>
+<p>夏侯惇は、碗をのぞきこんだ。</p>
+<p>緑の水面に、男の顔が映っていた。半ば白い髭。日に焼けた頬。左の目を覆う布。そして、右の目。</p>
+<p>夏侯惇は、目をそらさなかった。</p>
+<figure class="illust-img"><img width="1280" height="720" src="assets/art/vol-4-08.jpg" alt="茶の水面に映る夏侯惇の片目" loading="lazy" decoding="async"><figcaption aria-hidden="true">茶の水面に映る夏侯惇の片目</figcaption></figure>
+<p>長いこと、夏侯惇は、碗の中の自分の顔を見ていた。それから、ふっと、息をもらした。</p>
+<p class="dialogue">「……ひどい顔だ」</p>
+<p class="dialogue">「さようでございますか」</p>
+<p class="dialogue">「だが、見られぬほどでもない」</p>
+<p>夏侯惇は、碗に口をつけた。ゆっくりと、ひと口ずつ、飲みほした。</p>
+<p>碗を置くと、夏侯惇は、黙って膝を進めた。床の上に、ひと晩じゅう伏せられていた<ruby>鉄瓶<rp>（</rp><rt>てつびん</rt><rp>）</rp></ruby>に、手をのばす。</p>
+<p>ごとり、と音がして、鉄瓶が、口を上にして起こされた。</p>
+<p>磨きこまれた黒い肌に、夏侯惇の顔が映った。夏侯惇は、もう、それを伏せなかった。</p>
+<p class="scene">三</p>
+<p>利休は、二服目を点てて、吉宗の前に置いた。</p>
+<p>吉宗は、大きな手で碗を包み、ひと口飲んで、目を閉じた。</p>
+<p class="dialogue">「……うまいな」</p>
+<p>しばらく、吉宗は目を閉じたままだった。それから、碗の中の緑を見つめた。何かを考えているようだった。帰ったら、誰かに何かを言おうとしているような顔だった。</p>
+<p>けれど吉宗は、それを口には出さなかった。ただ、碗を置くとき、ひとつ、大きくうなずいた。</p>
+<p>三服目は、ばくの前に置かれた。</p>
+<p class="dialogue">「ぼくにも、かい」</p>
+<p class="dialogue">「主殿にも」</p>
+<p>ばくは、両手で碗を持ち上げ、鼻の先を少し上げて、ひと口飲んだ。</p>
+<p>しばらく、何も言わなかった。</p>
+<p class="dialogue">「……なってるねぇ」</p>
+<p>利休は、扇で口もとを隠した。今度は、ばくにも、笑っているのが分かった。</p>
+<p class="scene">四</p>
+<p>東の空が、白くなりはじめた。</p>
+<p>最初に立ち上がったのは、夏侯惇だった。<ruby>外套<rp>（</rp><rt>がいとう</rt><rp>）</rp></ruby>をはおりなおすと、のれんの前で振り返った。</p>
+<p class="dialogue">「獣。茶を、馳走になった」</p>
+<p>それから、利休を見た。</p>
+<p class="dialogue">「軍師殿」</p>
+<p class="dialogue">「茶を点てる者でございます」</p>
+<p>夏侯惇は、声を出さずに笑った。何も言わずに、のれんをくぐっていった。右の目は、まっすぐ前を見ていた。</p>
+<p>次に、吉宗が、どっこいしょと立ち上がった。</p>
+<p class="dialogue">「さて、余も帰るか。鷹が待っておる」</p>
+<p>吉宗は、のれんに手をかけて、ばくを振り返った。</p>
+<p class="dialogue">「達者でな、象」</p>
+<p class="dialogue">「ばくだよぉ」</p>
+<p>吉宗は、からからと笑いながら、のれんの向こうへ出ていった。</p>
+<p>最後に、利休が立った。</p>
+<p>利休は、削った茶杓を、囲炉裏のふちに、そっと置いた。持って帰るとも、置いていくとも言わなかった。</p>
+<p class="dialogue">「主殿。よいお茶屋でございました」</p>
+<p class="dialogue">「なってないのに、かい」</p>
+<p class="dialogue">「なっておらぬところが、よろしゅうございます」<sup><a class="note-ref" id="ref-v4c4n2" href="#v4c4n2" aria-label="注釈 二　侘び茶">二</a></sup></p>
+<p>利休は、背の高いのれんの下で、来たときと同じように、静かに身をかがめた。そうして、のれんをくぐっていった。</p>
+<p class="scene">五</p>
+<p>誰もいなくなった茶屋で、ばくは欠けた碗を洗って、戸棚のいちばん手前にしまった。</p>
+<p>囲炉裏のふちには、竹の茶杓が残っていた。ばくはそれを拾い上げて、棚の前に立った。</p>
+<p>棚の上には、赤い落ち葉と、たたんだ手ぬぐいと、伏せた紙の切れ端が並んでいる。ばくは、その隣に、茶杓をそっと置いた。</p>
+<figure class="illust-img"><img width="1280" height="720" src="assets/art/vol-4-09.jpg" alt="夜明けの棚に並ぶ落ち葉、手ぬぐい、伏せた紙、茶杓" loading="lazy" decoding="async"><figcaption aria-hidden="true">夜明けの棚に並ぶ落ち葉、手ぬぐい、伏せた紙、茶杓</figcaption></figure>
+<p>それから、伏せた紙の切れ端を、しばらく見ていた。裏に何が書いてあるのか、ここからは見えない。</p>
+<p class="dialogue">「見えなくても、見えるんだねぇ」</p>
+<p>ばくは、ひとりごとのように言った。</p>
+<p>表へ出ると、のれんが朝の風に揺れていた。</p>
+<p>ばくは背伸びをして、のれんを軒にかけなおした。藍の布の真ん中で白い輪の中のばくが、すやすやと眠っている。</p>
+<p>のれんのすきまから、囲炉裏のそばの起こされた鉄瓶が見えた。磨きこまれた黒い肌が、朝の光をはね返していた。</p>
+<p class="dialogue">「さて」</p>
+<p>ばくは大きなあくびをひとつして、のれんの向こうを見やった。</p>
+<p class="dialogue">「次は、どなたかねぇ」</p>
+<p class="scene">（第四巻　了）</p>
+<a class="chapter-continuation" href="yumeutsutsu_vol5.html#chapter-1">
+  <span>次の巻へ</span><strong>五の巻　夢路の夜</strong>
+</a>
+</div>
+</div>
+<details class="chapter-notes" open>
+<summary><span class="notes-title">終章の注釈</span><span class="note-count">（2件）</span></summary>
+<div class="reading-strip notes-strip" role="region" aria-label="章末の注釈" tabindex="0">
+<dl class="vertical-flow">
+<div><dt id="v4c4n1"><span class="note-name">一　<ruby>茶杓<rp>（</rp><rt>ちゃしゃく</rt><rp>）</rp></ruby></span><a class="back-ref" href="#ref-v4c4n1" aria-label="注釈 一　茶杓 の本文へ">本文へ</a></dt>
+<dd><span class="tag hist">史料</span>茶杓は、抹茶をすくって<ruby>茶碗<rp>（</rp><rt>ちゃわん</rt><rp>）</rp></ruby>に入れるための細いさじで、多くは竹を削って作ります。<ruby>利休<rp>（</rp><rt>りきゅう</rt><rp>）</rp></ruby>は自ら茶杓を削ったことで知られ、利休が削った茶杓が今も残っています。</dd></div>
+<div><dt id="v4c4n2"><span class="note-name">二　<ruby>侘び茶<rp>（</rp><rt>わびちゃ</rt><rp>）</rp></ruby></span><a class="back-ref" href="#ref-v4c4n2" aria-label="注釈 二　侘び茶 の本文へ">本文へ</a></dt>
+<dd><span class="tag hist">史料</span><ruby>利休<rp>（</rp><rt>りきゅう</rt><rp>）</rp></ruby>が大成した「侘び茶」は、豪華な道具よりも、質素なもの、足りないもの、不ぞろいなものに美しさを見いだす茶の湯です。高価な唐物の<ruby>茶碗<rp>（</rp><rt>ちゃわん</rt><rp>）</rp></ruby>のかわりに、長次郎に焼かせた素朴な楽茶碗を好んだことでも知られています。</dd></div>
+</dl>
+</div>
+</details>
+</section>
+    </article>
+  </div>
+</main>
+<footer class="volume-end"><div class="volume-end-inner"><a class="next-volume" href="yumeutsutsu_vol5.html"><small>次の巻</small><strong>五の巻　夢路の夜</strong></a><a class="library-link" href="index.html#library"><span class="library-icon" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span>巻の一覧</span></a></div></footer>
+<dialog class="note-dialog" aria-labelledby="note-title"><div class="note-dialog-inner">
+  <div class="note-tools"><p class="note-context"></p><button type="button" class="close-note" autofocus>本文に戻る</button></div>
+  <div class="reading-strip note-strip" role="region" aria-labelledby="note-title" tabindex="0">
+    <div class="note-copy vertical-flow"><h2 id="note-title"></h2><div class="note-content"></div></div>
+  </div>
+</div></dialog>
+</body>
+</html>

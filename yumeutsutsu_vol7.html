@@ -1,0 +1,523 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f3e8">
+  <title>夢うつつ茶屋 七の巻 ～松風の夜～</title>
+  <link rel="stylesheet" href="reader.css" id="page-style">
+  <script data-runtime="reader.js">
+    (() => {
+      const runtime = document.currentScript.dataset.runtime;
+      const preference = "yumeutsutsu.asset-revision";
+      const url = new URL(location.href);
+      let revision = url.searchParams.get("assets");
+      try {
+        revision ??= sessionStorage.getItem(preference);
+      } catch {}
+      const resource = (path) => /^\d{13}$/.test(revision) ? path + "?v=" + revision : path;
+      const style = document.getElementById("page-style");
+      style.href = resource(style.getAttribute("href"));
+
+      document.addEventListener("DOMContentLoaded", () => {
+        const refresh = document.querySelector(".refresh-assets");
+        refresh.hidden = false;
+        refresh.addEventListener("click", () => {
+          const version = String(Date.now());
+          try {
+            sessionStorage.setItem(preference, version);
+          } catch {}
+          url.hash = location.hash;
+          url.searchParams.set("assets", version);
+          location.replace(url.href);
+        });
+
+        const script = document.createElement("script");
+        script.src = resource(runtime);
+        document.head.append(script);
+      }, { once: true });
+    })();
+  </script>
+</head>
+<body>
+<a class="skip-link" href="#chapter-1">本文へ移動</a>
+<header class="reader-header">
+  <div class="header-inner">
+    <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true">夢</span><span>夢うつつ茶屋</span></a>
+    <div class="header-nav">
+      <a class="library-link" href="index.html#library"><span class="library-icon" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span>巻の一覧</span></a>
+      <details class="quick-toc"><summary>章目次</summary><nav class="quick-nav" aria-label="章目次">
+<a href="#chapter-1"><small>第一話</small><span>音のない部屋</span></a>
+<a href="#chapter-2"><small>第二話</small><span>六十粒</span></a>
+<a href="#chapter-3"><small>第三話</small><span>松風</span></a>
+<a href="#chapter-4"><small>終章</small><span>鼻の先</span></a>
+      </nav></details>
+
+      <details class="reader-options" hidden>
+        <summary>読書設定</summary>
+        <div class="reader-options-panel">
+          <fieldset>
+            <legend>文字の向き</legend>
+            <div class="writing-options">
+              <label><input type="radio" name="writing" value="vertical" checked><span>縦書き</span></label>
+              <label><input type="radio" name="writing" value="horizontal"><span>横書き</span></label>
+            </div>
+          </fieldset>
+          <button type="button" class="refresh-assets" hidden>JS・CSSを再読み込み</button>
+        </div>
+      </details>
+    </div>
+  </div>
+</header>
+<main>
+  <div class="volume-intro" id="volume"><div class="volume-layout">
+    <div class="volume-copy"><p class="volume-label">七の巻</p><h1>松風の夜</h1>
+    <p class="volume-guests"><ruby>芥川龍之介<rp>（</rp><rt>あくたがわりゅうのすけ</rt><rp>）</rp></ruby>・ベートーヴェン・<ruby>今井宗久<rp>（</rp><rt>いまいそうきゅう</rt><rp>）</rp></ruby></p>
+    <p class="volume-counts"><span>本文 11,097字</span><span>注釈 2,310字</span></p>
+    <a class="read-start" href="#chapter-1"><span class="book-icon" aria-hidden="true"></span>読みはじめる</a></div>
+    <figure class="volume-plate"><img width="1280" height="720" src="assets/art/vol-7-01.jpg" alt="七の巻 扉　鉄瓶の湯気の向こうに並ぶ三人の客" fetchpriority="high"></figure>
+  </div></div>
+  <div class="reading-layout">
+    <aside class="chapter-rail"><h2>この巻の目次</h2><nav class="rail-nav" aria-label="この巻の目次">
+<a href="#chapter-1"><small>第一話</small><span>音のない部屋</span></a>
+<a href="#chapter-2"><small>第二話</small><span>六十粒</span></a>
+<a href="#chapter-3"><small>第三話</small><span>松風</span></a>
+<a href="#chapter-4"><small>終章</small><span>鼻の先</span></a>
+    </nav></aside>
+    <article aria-label="七の巻　松風の夜">
+<section class="chapter" aria-labelledby="heading-1">
+<h2 id="heading-1"><span class="part">第一話</span>　<span class="chapter-title">音のない部屋</span></h2>
+<p class="strip-help">右から左へ。横スクロールか ← → キーで読み進めます。</p>
+<div class="reading-strip prose-strip" id="chapter-1" role="region" aria-labelledby="heading-1" tabindex="0">
+<div class="prose vertical-flow">
+<p class="prose-title" aria-hidden="true">七の巻</p>
+<p class="prose-title" aria-hidden="true">第一話　音のない部屋</p>
+<p class="scene">一</p>
+<p>気がつくと、男はもう座っていた。</p>
+<p>床は黒光りのする板だった。目の前の床が四角く切られて、灰が敷いてある。灰の中では、炭が赤く息をしていた。その上へ、天井から一本の竹が下りていて、先の鉤に黒い鉄の湯沸かしが掛かっている。湯沸かしの口から、白い湯気が細くのぼっては、<ruby>梁<rp>（</rp><rt>はり</rt><rp>）</rp></ruby>のほうへほどけていった。</p>
+<p>男はまばたきをした。</p>
+<p>さっきまで、ウィーンの部屋の寝台にいたはずだった。灰色の窓。枕もとの薬のびん。ふとんの上にまで積みあげた楽譜。それがどこにもない。</p>
+<p>男は自分の手を見た。太い指が少しむくんでいる。白いシャツに黒い襟飾りを結び、チョッキの上にいつものよれた黒い上着を着ていた。ぼさぼさの髪は白いものがまじったまま、好き勝手な方へはねている。上着の隠しが四角くふくらんでいた。<sup><a class="note-ref" id="ref-v7c1n1" href="#v7c1n1" aria-label="注釈 一　ベートーヴェン">一</a></sup></p>
+<p>炉のまわりにはほかにも人がいた。</p>
+<p>右手には、小柄な老人が座っている。頭をきれいに丸め、渋い茶の色の、袖の広い羽織のようなものを着ていた。背すじが竿を立てたようにまっすぐだった。</p>
+<p>左手には、やせた男がいる。背が高く、長めの髪を後ろへなでつけ、帯をしめた長い衣をゆったりと着ていた。目が大きい。顔色はあまりよくなかった。ひざの上で組んだ指がびっくりするほど長い。</p>
+<p>そして、炉の向こうに、獣がいた。</p>
+<p>丸い体に、やわらかそうな毛。前へ長くのびた鼻。その獣が、前足で器用に湯沸かしの取っ手をつかみ、注ぎ口のついた小さな土の壺へ、湯をそそいでいた。</p>
+<p>男は獣を見た。獣も、男を見た。獣は鼻の先をくいと持ち上げて、目をなくすようにした。笑ったのだ、と、少しおくれて男は分かった。</p>
+<figure class="illust-img"><img width="1280" height="720" src="assets/art/vol-7-02.jpg" alt="音のない部屋で、茶屋を見まわすベートーヴェン" loading="lazy" decoding="async"><figcaption aria-hidden="true">音のない部屋で、茶屋を見まわすベートーヴェン</figcaption></figure>
+<p class="scene">二</p>
+<p>三人と一匹は何か話していた。</p>
+<p>老人の口が動く。やせた男がそれに答えて口を動かす。獣が鼻をゆらして体をゆすり、老人が手にした扇で自分のひざを軽く打った。やせた男の口のはしが少しだけ上がった。</p>
+<p>獣が大きく口をあけた。老人の肩がゆれた。</p>
+<p>笑っているのは分かる。顔がくずれ、肩がゆれ、口が開く。けれど、その笑いには、音がなかった。</p>
+<p>男は、驚かなかった。</p>
+<p>音がないのは、いつものことだった。もう何年も、世界は、口だけが動く絵のようなものだった。人が笑えば、顔を見て、笑ったと知る。扉がしまれば、床のかすかなふるえで、しまったと知る。馬車が通れば、窓のガラスがゆれるのを見て、通ったと知る。</p>
+<p>驚いたのは、ほかのことだった。見たことのない部屋。見たことのない人たち。見たことのない獣。</p>
+<p>炭のかけらが小さくはじけて、灰の上に赤い点が散った。湯気がゆらりと横へなびいて、またまっすぐにもどる。火の明かりが老人の丸い頭の上で、ゆっくりと形を変えていた。</p>
+<p>やせた男がふと、こちらの胸のあたりに目を留めた。上着の隠しから、帳面の角がのぞいている。</p>
+<p>やせた男は、自分の胸の前で指先を小さく動かしてみせた。ものを書くしぐさだった。それから帳面の角を指さし、首をかしげる。よろしいですか、と、大きな目がたずねていた。</p>
+<p>男は、うなずいた。この身ぶりなら、ウィーンでも毎日見ている。</p>
+<p>やせた男は長い指で、帳面と鉛筆をつまみ出した。ページをめくると、いろいろな人の、いろいろな字がぎっしりと書きこまれていた。甥のはねるような字。友人の几帳面な字。料理女が書いた、卵と牛乳の値段。<sup><a class="note-ref" id="ref-v7c1n2" href="#v7c1n2" aria-label="注釈 二　会話帳">二</a></sup>やせた男は白いページを探しあてると、鉛筆を走らせた。速かった。</p>
+<p>書き終えると、やせた男は帳面をくるりと回して、男のひざの上に置いた。</p>
+<p>見たこともない字だった。縦に並んだ、細かい、角ばった字。それなのに、目を落としたとたん、意味が、すっと胸に入ってきた。</p>
+<p class="dialogue">「驚かせて、すみません。ここは、茶屋だそうです。僕たちも、さっき来たばかりです」</p>
+<p>男が顔を上げると、やせた男は、少しはにかんで頭を下げた。そして帳面をとりもどし、もう一行、書き足した。今度は、鉛筆の先が、かすかにふるえていた。</p>
+<p class="dialogue">「あなたは、ベートーヴェンさんではありませんか」</p>
+<figure class="illust-img"><img width="1280" height="720" src="assets/art/vol-7-03.jpg" alt="会話帳に鉛筆で書きつける芥川龍之介" loading="lazy" decoding="async"><figcaption aria-hidden="true">会話帳に鉛筆で書きつける芥川龍之介</figcaption></figure>
+<p>男は、目をむいた。</p>
+<p>こんな見知らぬところで、名を言いあてられるとは思わなかった。男は、ぐいと胸をそらし、腹の底から名乗った。自分の声がどれほど大きいのか、もう長いこと、彼には分からない。</p>
+<p>老人が、両手で耳をふさいだ。獣は、ころりと後ろへ転がりそうになって、短い足をばたつかせた。笑っているのだった。やせた男は、目を丸くしたあとで、ゆっくりと口もとをゆるめた。</p>
+<p>湯沸かしの湯気が、ふっと、横へなびいた。</p>
+<p class="scene">三</p>
+<p>実のところ、その声は、茶屋の梁を、びりびりとふるわせていた。</p>
+<p class="dialogue">「ルートヴィヒ・ヴァン・ベートーヴェンだ！」</p>
+<p><ruby>囲炉裏<rp>（</rp><rt>いろり</rt><rp>）</rp></ruby>の上で、<ruby>自在鉤<rp>（</rp><rt>じざいかぎ</rt><rp>）</rp></ruby>に掛かった<ruby>鉄瓶<rp>（</rp><rt>てつびん</rt><rp>）</rp></ruby>が、しゅんしゅんと鳴っている。炭が、ぱちんとはぜる。ばくが、ころころと笑っている。ベートーヴェンの耳にだけ届かない音が、茶屋には、はじめから、ちゃんと満ちていたのである。</p>
+<p class="dialogue">「……なんと、まあ」</p>
+<p>老人が、耳から手をはなして、首を振った。</p>
+<p class="dialogue">「よう通る声じゃ。堺の市で、売り声を張らせとうござるな。三町先の客まで、振り向きましょうぞ」</p>
+<p>やせた男が目だけで笑って、老人の言葉を帳面に書いた。ベートーヴェンはそれを読むと、太い眉をよせた。</p>
+<p class="dialogue">「売り声だと？　わたしは魚売りではないぞ」</p>
+<p class="dialogue">「褒めておるのでござる」</p>
+<p>老人が言い、やせた男が、また書いた。ベートーヴェンは帳面をのぞきこみ、それから老人の顔を見て、ふん、と鼻を鳴らした。鳴らしたけれど、口のはしが、少し持ち上がっていた。</p>
+<p>老人は、扇をたたんでひざの前に置き、ベートーヴェンに向かって、丸い頭を下げた。</p>
+<p class="dialogue">「堺の商人、<ruby>今井宗久<rp>（</rp><rt>いまいそうきゅう</rt><rp>）</rp></ruby>と申す。南蛮の御方、お見知りおきを」<sup><a class="note-ref" id="ref-v7c1n3" href="#v7c1n3" aria-label="注釈 三　今井宗久">三</a></sup></p>
+<p>やせた男が、それを書きとる手を、ほんのひと息だけゆるめた。<ruby>宗久<rp>（</rp><rt>そうきゅう</rt><rp>）</rp></ruby>という名を、どこかで聞いたことがあった。堺の茶人。知っているのは、それくらいのことだった。男は何も言わずに、名前のところまで書きおえ、自分の名をその下に書き足した。</p>
+<p class="dialogue">「芥川と申します。東京で、ものを書いております」<sup><a class="note-ref" id="ref-v7c1n4" href="#v7c1n4" aria-label="注釈 四　芥川龍之介">四</a></sup></p>
+<p>ばくが、そろりと前足を上げた。</p>
+<p class="dialogue">「ぼくも、書いていいかなぁ」</p>
+<p>芥川が鉛筆を渡すと、ばくはそれを両の前足ではさみこむように持って、帳面にゆっくりと字を書いた。ひとつひとつが大きく、どれも右へ左へかしいでいた。</p>
+<p class="dialogue">「ぼくは、ばく。ここの、あるじ。ゆめを、たべる」</p>
+<p>ベートーヴェンは、帳面を目の高さまで持ち上げて、まじまじと見た。</p>
+<p class="dialogue">「……ひどい字だ。わたしの楽譜といい勝負だ」</p>
+<p>そして、はじめて、声を立てて笑った。子どもが笑うときのような、まっすぐな顔だった。宗久が、また耳に手をやりかけて、途中であきらめた。</p>
+<p class="scene">四</p>
+<p>ばくは<ruby>急須<rp>（</rp><rt>きゅうす</rt><rp>）</rp></ruby>の茶を三つの碗に分けてついだ。どれも土の色をした、取っ手のない碗である。</p>
+<p>ベートーヴェンは碗を片手でつかんで、鼻を近づけた。においをかぎ、首をかしげ、それから、ひと息に半分ほど飲んだ。</p>
+<p class="dialogue">「草の汁だな。悪くない」</p>
+<p>芥川は長い指で碗をそっと包むように持ち、湯気に顔をあずけていた。目の下にうすい影がある。湯気にあたっているあいだだけ、その影が、少しやわらいで見えた。</p>
+<p>宗久は碗を両手で受けとった。</p>
+<p>すぐには飲まなかった。碗を手の上でゆっくりと回し、土の肌を見て、縁の厚みを見て、ひっくり返さんばかりに傾けて、底の高台まで見た。値をつける者の目だった。けれど、その目のことは、口にはしなかった。</p>
+<p>宗久は茶を、ひと口だけふくんだ。</p>
+<p>そして、何も言わずに、碗を、静かに自分のひざの前へ置いた。</p>
+<p>ばくの鼻が、少しだけ下を向いた。</p>
+<a class="chapter-continuation" href="#chapter-2">
+  <span>次の話へ</span><strong>六十粒</strong>
+</a>
+</div>
+</div>
+<details class="chapter-notes" open>
+<summary><span class="notes-title">第一話の注釈</span><span class="note-count">（4件）</span></summary>
+<div class="reading-strip notes-strip" role="region" aria-label="章末の注釈" tabindex="0">
+<dl class="vertical-flow">
+<div><dt id="v7c1n1"><span class="note-name">一　ベートーヴェン</span><a class="back-ref" href="#ref-v7c1n1" aria-label="注釈 一　ベートーヴェン の本文へ">本文へ</a></dt>
+<dd><span class="tag hist">史料</span>ルートヴィヒ・ヴァン・ベートーヴェンは、一七七〇年にボンで生まれた作曲家です。二十代の終わりごろから耳が悪くなりはじめ、晩年には、ほとんど聞こえなくなっていました。一八二六年の暮れから病の床につき、一八二七年三月二十六日（西暦）、ウィーンで亡くなりました。五十六歳でした。</dd></div>
+<div><dt id="v7c1n2"><span class="note-name">二　会話帳</span><a class="back-ref" href="#ref-v7c1n2" aria-label="注釈 二　会話帳 の本文へ">本文へ</a></dt>
+<dd><span class="tag hist">史料</span>耳が聞こえなくなってから、ベートーヴェンは、まわりの人に帳面へ言葉を書いてもらい、自分は声で答えていました。この「会話帳」は一八一八年ごろから使われはじめ、今も百数十冊が残っています。書きこみの多くは鉛筆で、身内や友人との話から、日々の買い物のことまでが書かれています。</dd></div>
+<div><dt id="v7c1n3"><span class="note-name">三　<ruby>今井宗久<rp>（</rp><rt>いまいそうきゅう</rt><rp>）</rp></ruby></span><a class="back-ref" href="#ref-v7c1n3" aria-label="注釈 三　今井宗久 の本文へ">本文へ</a></dt>
+<dd><span class="tag hist">史料</span>今井宗久は、永正十七年（一五二〇）生まれの堺の商人で、茶人です。<ruby>武野紹鷗<rp>（</rp><rt>たけのじょうおう</rt><rp>）</rp></ruby>に茶を学び、その娘婿となりました。早くから織田信長に近づき、鉄砲や火薬の商いにもかかわりました。信長と秀吉の茶頭をつとめ、<ruby>千利休<rp>（</rp><rt>せんのりきゅう</rt><rp>）</rp></ruby>・津田<ruby>宗及<rp>（</rp><rt>そうぎゅう</rt><rp>）</rp></ruby>とともに「天下三宗匠」と呼ばれます。文禄二年（一五九三）旧暦八月五日に亡くなりました。数えで七十四歳でした。</dd></div>
+<div><dt id="v7c1n4"><span class="note-name">四　<ruby>芥川龍之介<rp>（</rp><rt>あくたがわりゅうのすけ</rt><rp>）</rp></ruby></span><a class="back-ref" href="#ref-v7c1n4" aria-label="注釈 四　芥川龍之介 の本文へ">本文へ</a></dt>
+<dd><span class="tag hist">史料</span>芥川龍之介は、明治二十五年（一八九二）に東京で生まれた小説家です。大正四年（一九一五）の「羅生門」、翌年の「鼻」「芋粥」など、『<ruby>今昔物語集<rp>（</rp><rt>こんじゃくものがたりしゅう</rt><rp>）</rp></ruby>』をはじめとする古い説話をもとにした短編で知られます。昭和二年（一九二七）七月二十四日（新暦）に亡くなりました。三十五歳でした。</dd></div>
+</dl>
+</div>
+</details>
+</section>
+<section class="chapter" aria-labelledby="heading-2">
+<h2 id="heading-2"><span class="part">第二話</span>　<span class="chapter-title">六十粒</span></h2>
+<p class="strip-help">右から左へ。横スクロールか ← → キーで読み進めます。</p>
+<div class="reading-strip prose-strip" id="chapter-2" role="region" aria-labelledby="heading-2" tabindex="0">
+<div class="prose vertical-flow">
+<p class="prose-title" aria-hidden="true">第二話　六十粒</p>
+<p class="scene">一</p>
+<p><ruby>宗久<rp>（</rp><rt>そうきゅう</rt><rp>）</rp></ruby>は、ひざの前の碗に目を落としたまま、ばくに向かって、ていねいに頭を下げた。</p>
+<p class="dialogue">「主殿。湯が、少し熱うござる」</p>
+<p class="dialogue">「えっ」</p>
+<p class="dialogue">「茶の葉が、湯に驚いておりまする。この釜、しばし、それがしにお預けくだされ」</p>
+<p>ばくは、きょとんとして、<ruby>囲炉裏<rp>（</rp><rt>いろり</rt><rp>）</rp></ruby>の上を見た。</p>
+<p class="dialogue">「それ、釜じゃなくて、<ruby>鉄瓶<rp>（</rp><rt>てつびん</rt><rp>）</rp></ruby>っていうんだよぉ」</p>
+<p class="dialogue">「湯を煮る鉄は、みな釜でござる。口と弦の付いた釜とは、珍しゅうござるが」</p>
+<p>宗久は、もう膝をすべらせて、ばくのいた座へ移っていた。小柄な体が、すっと鉄瓶の前におさまる。ばくは、押し出されるようにして、ころころと囲炉裏の向こう側、客の座へ転がっていった。</p>
+<p>宗久はかたわらの手桶から<ruby>柄杓<rp>（</rp><rt>ひしゃく</rt><rp>）</rp></ruby>で水をすくい、鉄瓶のふたをずらして、ほんの少しだけ差した。鉄瓶の鳴る声が、すうっと低くなった。それから、<ruby>急須<rp>（</rp><rt>きゅうす</rt><rp>）</rp></ruby>を手にとって、ためつすがめつ眺めた。</p>
+<p class="dialogue">「注ぎ口の付いた、小さき土瓶。これは、便のよいものじゃ」<sup><a class="note-ref" id="ref-v7c2n1" href="#v7c2n1" aria-label="注釈 一　急須と鉄瓶">一</a></sup></p>
+<p>ばくは客の座で、落ち着かなかった。</p>
+<p>前足をひざにのせてみる。おろしてみる。また、のせる。鉄瓶の湯気が少しでもゆらぐと、つい前足がそちらへのびる。そのたびに、宗久が柄杓の柄の先で、ばくの前足を、こつんと押しもどした。</p>
+<figure class="illust-img"><img width="1280" height="720" src="assets/art/vol-7-04.jpg" alt="亭主の座で鉄瓶を「釜」と呼ぶ今井宗久と、客の座のばく" loading="lazy" decoding="async"><figcaption aria-hidden="true">亭主の座で鉄瓶を「釜」と呼ぶ今井宗久と、客の座のばく</figcaption></figure>
+<p class="dialogue">「お客さんって、なにをしていればいいのかなぁ」</p>
+<p class="dialogue">「待つのでござる」</p>
+<p class="dialogue">「待つだけかい」</p>
+<p class="dialogue">「待つのが、いちばんむずかしゅうござる」</p>
+<p>芥川が、そのやりとりを帳面に書いてベートーヴェンに見せると、ベートーヴェンは、膝をたたいて笑った。さっきから、ベートーヴェンは、芥川が何か書くたびに帳面をのぞきこみ、書くのがおそいと、太い指で帳面のふちをとんとんたたく。芥川は苦笑しながら、それでもひとことも落とさずに書きとっていた。</p>
+<p class="dialogue">「宗久さんは、茶を、どなたに習われたのですか」</p>
+<p>芥川がたずねると、宗久は湯気を見ながら答えた。</p>
+<p class="dialogue">「<ruby>武野紹鷗<rp>（</rp><rt>たけのじょうおう</rt><rp>）</rp></ruby>さまに。茶を習いに通ううちに、娘御までいただいてしもうた。欲の深い弟子でござる」</p>
+<p>宗久は、少し胸をそらした。</p>
+<p class="dialogue">「号は、<ruby>昨夢斎<rp>（</rp><rt>さくむさい</rt><rp>）</rp></ruby>と申す」<sup><a class="note-ref" id="ref-v7c2n2" href="#v7c2n2" aria-label="注釈 二　昨夢斎">二</a></sup></p>
+<p>ばくの鼻が、ぴょこんと持ち上がった。</p>
+<p class="dialogue">「いい名前だねぇ。ここに来るのに、ぴったりだねぇ」</p>
+<p class="dialogue">「はて。ぴったり、とは」</p>
+<p>ばくは、にこにこするばかりで、答えなかった。宗久はしばらく、ばくの顔を見ていたが、やがて、ふむ、と言って、また鉄瓶に目をもどした。</p>
+<p class="scene">二</p>
+<p>宗久は茶の葉の入った壺のふたをとると、<ruby>懐紙<rp>（</rp><rt>かいし</rt><rp>）</rp></ruby>を一枚ひろげて、その上に葉をひとつまみ落とした。</p>
+<p>指先で葉をならし、灯にかざして、色を見る。一枚をつまんで、においをかぐ。</p>
+<p class="dialogue">「葉の形は悪うない。摘みが、ちと遅うござったな」</p>
+<p>ベートーヴェンが、身を乗り出した。そして、太い指で、懐紙の上の葉を一枚ずつ、手もとへよせはじめた。</p>
+<p class="dialogue">「一。二。三」</p>
+<p>声が大きいので、数えているのが茶屋じゅうに聞こえる。宗久は、目をしばたたいた。</p>
+<p class="dialogue">「……何をしておいでじゃ」</p>
+<p>芥川が書いて見せると、ベートーヴェンは、数えるのをやめずに答えた。</p>
+<p class="dialogue">「量っているのだ。十七。十八。わたしは、コーヒーは一杯ぶん、豆を六十粒と決めている。多くても、少なくても、いけない。二十一」<sup><a class="note-ref" id="ref-v7c2n3" href="#v7c2n3" aria-label="注釈 三　六十粒のコーヒー">三</a></sup></p>
+<p>宗久は、あきれた顔で、扇の先を額に当てた。</p>
+<p class="dialogue">「茶は、数えるものではござらぬ」</p>
+<p>芥川が、それを書いた。ベートーヴェンは、ちらりと読んで、ふん、と言った。そして、また数えた。</p>
+<p>宗久は、ベートーヴェンの指を、しばらく黙って見ていた。指は、ふるえもせず、一枚、また一枚と、葉を動かしていく。</p>
+<p class="dialogue">「……いや。量るのは、同じか」</p>
+<p>宗久は、扇をおろした。</p>
+<p class="dialogue">「わしら堺の商人も、葉茶の目方を、秤ではかって売り買いいたす。茶の湯で、ひとすくいの加減を手に覚えこませるのも、つまるところは、量っておるのでござるな。この御方は、それを、指でなさる」</p>
+<p>芥川が書いて見せると、ベートーヴェンは、勝ちほこったように胸をそらした。</p>
+<p class="dialogue">「そうだろう！　五十九。六十」</p>
+<p>宗久は、思わず体を後ろへそらした。それから、ふっと吹き出した。</p>
+<p>六十枚の葉は、懐紙の上に、きちんと一山になっていた。宗久はそれを急須に、そっくりそのまま入れた。</p>
+<p class="scene">三</p>
+<p>そのあいだ、芥川は別のものを見ていた。</p>
+<p>ばくの鼻だった。</p>
+<p>客の座でかしこまっているばくの、前へ長くのびた鼻。それが、宗久の手つきを追って、右へ、左へ、ゆるやかに動く。芥川の大きな目が、その鼻の先を、じっと追っていた。</p>
+<figure class="illust-img"><img width="1280" height="720" src="assets/art/vol-7-05.jpg" alt="となりのばくの鼻先を見る芥川龍之介" loading="lazy" decoding="async"><figcaption aria-hidden="true">となりのばくの鼻先を見る芥川龍之介</figcaption></figure>
+<p>ばくは、だんだん落ち着かなくなってきた。</p>
+<p class="dialogue">「ぼくの鼻、なにか付いてるかい」</p>
+<p class="dialogue">「いえ。失礼しました」</p>
+<p>芥川は、長い指で、自分の鼻すじをこすった。</p>
+<p class="dialogue">「昔、長い鼻の坊さんの話を書いたことがありましてね。あごの下まで鼻が垂れていて、本人は、それを気にしていないふりをしている。弟子に頼んで、鼻を湯でゆでて、踏ませて、やっと短くするんです。ところが、短くなったら、かえって人に笑われる。それで最後に、鼻がもとの長さにもどって、ほっとする」</p>
+<p class="dialogue">「ほっとするのかい」</p>
+<p class="dialogue">「ほっとするんです。そういう話です」</p>
+<p>芥川は、目もとだけで、少しほほえんだ。</p>
+<p class="dialogue">「漱石先生が、手紙でほめてくださいました。ああいうものを、これから二三十並べてごらんなさい、と。……あの手紙は、何度読んだか分からない」<sup><a class="note-ref" id="ref-v7c2n4" href="#v7c2n4" aria-label="注釈 四　「鼻」と漱石の手紙">四</a></sup></p>
+<p>そう言ったときだけ、芥川の青白い頬に、うっすらと血の色がのぼった。</p>
+<p class="dialogue">「もとは、『<ruby>今昔物語集<rp>（</rp><rt>こんじゃくものがたりしゅう</rt><rp>）</rp></ruby>』という、古い本の話なんです。巻二十八。おかしな話ばかり集めた巻でね。同じ巻に、清原元輔という歌詠みが、祭の日に馬から落ちて、冠を落とす話もあるんですよ。禿げ頭をさらしたまま、笑う見物人に向かって、冠が落ちるのにはわけがある、と、長々と言って聞かせる」<sup><a class="note-ref" id="ref-v7c2n5" href="#v7c2n5" aria-label="注釈 五　『今昔物語集』巻二十八">五</a></sup></p>
+<p>ばくは、鼻の先を、ほんの少し下げた。</p>
+<p class="dialogue">「その話、ぼく、好きだねぇ」</p>
+<p>いつもより、やわらかい声だった。芥川はおや、という顔をして、ばくを見たが、何もたずねなかった。</p>
+<p class="scene">四</p>
+<p>話がとぎれると、芥川の右手が、ひとりでに懐へもぐった。</p>
+<p>指先が、何かを探している。紙の箱に触れて、からりと、小さな音がした。</p>
+<p>宗久が、急須から目を上げた。</p>
+<p class="dialogue">「芥川殿」</p>
+<p class="dialogue">「はい」</p>
+<p class="dialogue">「お袖から、煙の匂いがいたす。席で煙は、ご無用に」<sup><a class="note-ref" id="ref-v7c2n6" href="#v7c2n6" aria-label="注釈 六　席の煙">六</a></sup></p>
+<p>芥川は、懐の中で箱から指をはなした。それから、ゆっくりと、何もつかまずに手を引きぬいた。</p>
+<p class="dialogue">「……失礼しました。手が、さびしくなると、つい」</p>
+<p>ベートーヴェンは、帳面を読むまでもなかった。芥川のばつの悪そうな顔と、宗久のすました顔を見くらべて、腹をかかえて笑った。</p>
+<p class="dialogue">「叱られたな、若いの！」</p>
+<p>芥川は、耳のうしろをかいた。</p>
+<p>宗久は三つの碗に茶をついだ。湯を少しさましたぶん、茶の色はさっきより、やわらかい緑をしていた。</p>
+<p>ついで終えると、宗久は、ふと目を上げて、壁ぎわの棚を見た。</p>
+<p>赤い落ち葉が一枚。たたんだ手ぬぐい。細長い紙の切れ端が一枚、裏を上にして伏せてある。竹の<ruby>茶杓<rp>（</rp><rt>ちゃしゃく</rt><rp>）</rp></ruby>。小さな赤いかけら。にじんだ字の、古い札。</p>
+<p>宗久の目が、そのうちのひとつで、ぴたりと動かなくなった。</p>
+<p class="dialogue">「主殿。あの棚、拝見してもよろしゅうござるか」</p>
+<p class="dialogue">「どうぞ、どうぞ」</p>
+<p>宗久は立ち上がって棚の前へ行くと、懐紙を手のひらにひろげ、その上に竹の茶杓をそっと受けとった。灯のほうへ向けて、ゆっくりと回す。細い竹の先が、火の色をうけて、かすかに光った。</p>
+<p>宗久は、長いこと、黙っていた。</p>
+<p class="dialogue">「……<ruby>宗易<rp>（</rp><rt>そうえき</rt><rp>）</rp></ruby>の削りじゃ」<sup><a class="note-ref" id="ref-v7c2n7" href="#v7c2n7" aria-label="注釈 七　宗易">七</a></sup></p>
+<a class="chapter-continuation" href="#chapter-3">
+  <span>次の話へ</span><strong>松風</strong>
+</a>
+</div>
+</div>
+<details class="chapter-notes" open>
+<summary><span class="notes-title">第二話の注釈</span><span class="note-count">（7件）</span></summary>
+<div class="reading-strip notes-strip" role="region" aria-label="章末の注釈" tabindex="0">
+<dl class="vertical-flow">
+<div><dt id="v7c2n1"><span class="note-name">一　<ruby>急須<rp>（</rp><rt>きゅうす</rt><rp>）</rp></ruby>と<ruby>鉄瓶<rp>（</rp><rt>てつびん</rt><rp>）</rp></ruby></span><a class="back-ref" href="#ref-v7c2n1" aria-label="注釈 一　急須と鉄瓶 の本文へ">本文へ</a></dt>
+<dd><span class="tag hist">時代考証</span>注ぎ口と取っ手の付いた急須が日本で広く使われるようになるのは、江戸時代に、茶の葉を湯にひたして飲む煎茶が広まってからです。口と弦の付いた鉄瓶も、江戸時代に広まった道具です。<ruby>宗久<rp>（</rp><rt>そうきゅう</rt><rp>）</rp></ruby>の時代の茶の湯は、粉にした抹茶を、釜の湯で点てるものでした。宗久にとって、どちらも初めて見る道具だったはずです。</dd></div>
+<div><dt id="v7c2n2"><span class="note-name">二　<ruby>昨夢斎<rp>（</rp><rt>さくむさい</rt><rp>）</rp></ruby></span><a class="back-ref" href="#ref-v7c2n2" aria-label="注釈 二　昨夢斎 の本文へ">本文へ</a></dt>
+<dd><span class="tag hist">史料</span><ruby>今井宗久<rp>（</rp><rt>いまいそうきゅう</rt><rp>）</rp></ruby>は、「昨夢斎」「寿林」などの号を名のっていました。</dd></div>
+<div><dt id="v7c2n3"><span class="note-name">三　六十粒のコーヒー</span><a class="back-ref" href="#ref-v7c2n3" aria-label="注釈 三　六十粒のコーヒー の本文へ">本文へ</a></dt>
+<dd><span class="tag lore">伝承</span>晩年のベートーヴェンの秘書をつとめたシンドラーは、ベートーヴェンが朝のコーヒーを一杯につき豆六十粒と決め、客のいる前でも自分で数えていた、と書きのこしています。シンドラーの書いたものには脚色が多いことも知られていて、たしかな話とは言いきれません。</dd></div>
+<div><dt id="v7c2n4"><span class="note-name">四　「鼻」と漱石の手紙</span><a class="back-ref" href="#ref-v7c2n4" aria-label="注釈 四　「鼻」と漱石の手紙 の本文へ">本文へ</a></dt>
+<dd><span class="tag hist">史料</span>「鼻」は大正五年（一九一六）、芥川たちの同人誌『新思潮』に載りました。夏目漱石はこれを読んで芥川に手紙を送り、「あゝいふものを是から二三十並べて御覧なさい」と励ましました。</dd></div>
+<div><dt id="v7c2n5"><span class="note-name">五　『<ruby>今昔物語集<rp>（</rp><rt>こんじゃくものがたりしゅう</rt><rp>）</rp></ruby>』巻二十八</span><a class="back-ref" href="#ref-v7c2n5" aria-label="注釈 五　『今昔物語集』巻二十八 の本文へ">本文へ</a></dt>
+<dd><span class="tag hist">史料</span>『今昔物語集』は、平安時代の終わりごろにまとめられた説話集です。巻二十八には、笑いをさそう話が集められています。「鼻」のもとになった池の尾の内供の話（『今昔』では「禅珍内供」、同じ話をのせる『宇治拾遺物語』では「禅智内供」）や、清原元輔が賀茂祭で冠を落とす話が、この巻に入っています。</dd></div>
+<div><dt id="v7c2n6"><span class="note-name">六　席の煙</span><a class="back-ref" href="#ref-v7c2n6" aria-label="注釈 六　席の煙 の本文へ">本文へ</a></dt>
+<dd><span class="tag hist">時代考証</span>煙草が日本に伝わったのは、十六世紀の終わりから十七世紀の初めごろとされ、<ruby>宗久<rp>（</rp><rt>そうきゅう</rt><rp>）</rp></ruby>の生きた時代には、まだほとんど知られていませんでした。宗久は煙草そのものを知らず、香のほかの煙や匂いを席へ持ちこむことを、とがめています。</dd></div>
+<div><dt id="v7c2n7"><span class="note-name">七　<ruby>宗易<rp>（</rp><rt>そうえき</rt><rp>）</rp></ruby></span><a class="back-ref" href="#ref-v7c2n7" aria-label="注釈 七　宗易 の本文へ">本文へ</a></dt>
+<dd><span class="tag hist">史料</span><ruby>千利休<rp>（</rp><rt>せんのりきゅう</rt><rp>）</rp></ruby>は、はじめ「宗易」と名のっていました。「利休」は、天正十三年（一五八五）、秀吉が宮中で茶会を開いたときに、正親町天皇から授かった居士号です。</dd></div>
+</dl>
+</div>
+</details>
+</section>
+<section class="chapter" aria-labelledby="heading-3">
+<h2 id="heading-3"><span class="part">第三話</span>　<span class="chapter-title">松風</span></h2>
+<p class="strip-help">右から左へ。横スクロールか ← → キーで読み進めます。</p>
+<div class="reading-strip prose-strip" id="chapter-3" role="region" aria-labelledby="heading-3" tabindex="0">
+<div class="prose vertical-flow">
+<p class="prose-title" aria-hidden="true">第三話　松風</p>
+<p class="scene">一</p>
+<p><ruby>宗久<rp>（</rp><rt>そうきゅう</rt><rp>）</rp></ruby>は、<ruby>懐紙<rp>（</rp><rt>かいし</rt><rp>）</rp></ruby>の上の<ruby>茶杓<rp>（</rp><rt>ちゃしゃく</rt><rp>）</rp></ruby>を、指の腹で、そっとなぞった。</p>
+<p>節の下から、櫂先へ。削りあとのひとすじひとすじを、たしかめるように。竹の肌は、薪の煤をわずかに残して、ところどころ、くすんだ色をしていた。</p>
+<figure class="illust-img"><img width="1280" height="720" src="assets/art/vol-7-06.jpg" alt="利休の茶杓を指でなぞる今井宗久" loading="lazy" decoding="async"><figcaption aria-hidden="true">利休の茶杓を指でなぞる今井宗久</figcaption></figure>
+<p>芥川が、そっとたずねた。</p>
+<p class="dialogue">「<ruby>宗易<rp>（</rp><rt>そうえき</rt><rp>）</rp></ruby>というと……<ruby>千利休<rp>（</rp><rt>せんのりきゅう</rt><rp>）</rp></ruby>ですか」</p>
+<p class="dialogue">「利休居士、と、今はそう呼ぶ者が多うござる。わしには、いつまでも宗易じゃ」</p>
+<p>宗久は、茶杓から目をはなさずに言った。</p>
+<p class="dialogue">「信長公のころ、わしと、宗易と、天王寺屋の<ruby>宗及<rp>（</rp><rt>そうぎゅう</rt><rp>）</rp></ruby>と、三人そろって、茶頭をつとめた。わしは、名物を集めた。<ruby>唐物<rp>（</rp><rt>からもの</rt><rp>）</rp></ruby>の壺、茄子の<ruby>茶入<rp>（</rp><rt>ちゃいれ</rt><rp>）</rp></ruby>。目の利く者が見れば、ひと目で値の分かる道具でござる。<ruby>紹鷗<rp>（</rp><rt>じょうおう</rt><rp>）</rp></ruby>さまの<ruby>茶壺<rp>（</rp><rt>ちゃつぼ</rt><rp>）</rp></ruby>も、茄子も、わしが譲り受けて、信長公に差し上げた」<sup><a class="note-ref" id="ref-v7c3n1" href="#v7c3n1" aria-label="注釈 一　紹鷗の茶壺と茄子">一</a></sup></p>
+<p>宗久の口もとに、少しだけ、商人の得意が浮かんだ。それは、すぐに消えた。</p>
+<p class="dialogue">「宗易は、ちがう。名もない竹を削る。名もない瓦師に、黒い碗を焼かせる。わしは、あれを見て、腹を立てたこともござる。値のつかぬものを、なぜ、ありがたがるのかと」</p>
+<p class="dialogue">「それで、どうなさったんです」</p>
+<p class="dialogue">「張り合うた。茶会のたびに、こちらは名物、あちらは竹一本。それを、何年も」</p>
+<p>宗久は、茶杓を灯にかざした。</p>
+<p class="dialogue">「あの男の杓は、細うて、愛想がない。だが、ひとたび手に持てば、置きとうなくなる。……値のつけようが、ござらぬ」</p>
+<p>ばくが、客の座から小さな声で言った。</p>
+<p class="dialogue">「それね、ここで削ってくれたんだよぉ。茶杓がないって言ったら、そこの薪の竹から」</p>
+<p>宗久は、目を見ひらいた。それから、肩をふるわせて笑った。</p>
+<p class="dialogue">「薪から。……ああ、あの男らしい」</p>
+<p>笑いがおさまると、宗久は、しばらく黙った。</p>
+<p class="dialogue">「宗易は、太閤殿下のご勘気をこうむって、もう、この世におり申さぬ」<sup><a class="note-ref" id="ref-v7c3n2" href="#v7c3n2" aria-label="注釈 二　宗易のその後">二</a></sup></p>
+<p>だれも、何も言わなかった。芥川は、その言葉を、ゆっくりと帳面に書いた。ベートーヴェンは、それを読むと、太い指を組んで、目を伏せた。</p>
+<p class="dialogue">「わしも、とうに隠居の身でござる。家は、倅の宗薫に任せてある。あれは、わしより、よほど行儀がよい」</p>
+<p>宗久は茶杓を懐紙ごと両手で棚へもどした。もとあった場所に、ほんのわずかの狂いもなく。それから、もう一度、<ruby>鉄瓶<rp>（</rp><rt>てつびん</rt><rp>）</rp></ruby>の前に座りなおした。</p>
+<p class="scene">二</p>
+<p>鉄瓶が、また鳴りはじめていた。</p>
+<p>宗久は、片手を上げて、みなを静かにさせた。そして、目を半分とじて、湯の音に耳をかたむけた。</p>
+<p class="dialogue">「湯の煮えには、声がござる」</p>
+<p>芥川が鉛筆を持ちなおした。</p>
+<p class="dialogue">「はじめは、土の中で<ruby>蚯蚓<rp>（</rp><rt>みみず</rt><rp>）</rp></ruby>が鳴くような、かすかな声。蚯音と申す。それから、底に小さな泡が立つ。蟹の目のような泡じゃによって、蟹眼。泡が大きゅうなれば、魚の目。そして、そのあとに」</p>
+<p>宗久は、鉄瓶のほうへ、少しだけ顔を寄せた。</p>
+<p class="dialogue">「松の林を、風がわたっていくような音になる。これを、松風と申す。湯は、そこで汲むのが、いちばんよい。<ruby>唐土<rp>（</rp><rt>もろこし</rt><rp>）</rp></ruby>の詩にも、蟹眼すでに過ぎて魚眼生じ、颼颼として松風の鳴らんと欲す、とござる」<sup><a class="note-ref" id="ref-v7c3n3" href="#v7c3n3" aria-label="注釈 三　湯の声の名">三</a></sup></p>
+<p>芥川はひとことも落とさずに書いた。ベートーヴェンは帳面を受けとると、一行ずつ、指でたどるようにして読んだ。読みおえると、鉄瓶を見た。湯気が立っている。ふたが、かすかにふるえている。</p>
+<p>ベートーヴェンは、首を振った。</p>
+<p class="dialogue">「わたしには、聞こえない」</p>
+<p>この夜はじめて、その声は、大きくなかった。</p>
+<p class="scene">三</p>
+<p>宗久は、しばらく、ベートーヴェンの顔を見ていた。</p>
+<p>それから、<ruby>囲炉裏<rp>（</rp><rt>いろり</rt><rp>）</rp></ruby>の灰に差してあった<ruby>火箸<rp>（</rp><rt>ひばし</rt><rp>）</rp></ruby>を、一本ぬいた。茶屋の、ありふれた鉄の火箸である。宗久は、懐紙でその片端をていねいにぬぐうと、ベートーヴェンの前へ、膝でにじりよった。</p>
+<p class="dialogue">「紹鷗さまは、火箸ひとつの置きようにも、うるそうござった」</p>
+<p>宗久は、ぬぐったほうの端を、ベートーヴェンの口もとへ差し出した。そして、自分の歯を、かちりと噛みあわせてみせた。</p>
+<p>ベートーヴェンは、けげんな顔をしたまま、火箸の端を歯でくわえた。宗久は、もう片方の端を、鉄瓶の縁に、そっと当てた。</p>
+<p>ベートーヴェンの目が、大きくなった。</p>
+<p>くわえたまま、ベートーヴェンは、くぐもった声で言った。</p>
+<p class="dialogue">「……ピアノで、こうしていた。細い棒をくわえて、もう片方を、ピアノの箱に当てて」<sup><a class="note-ref" id="ref-v7c3n4" href="#v7c3n4" aria-label="注釈 四　棒をくわえて聞く">四</a></sup></p>
+<p>そして、目をとじた。</p>
+<p>歯から、顎へ。顎から、耳の奥の骨へ。鉄瓶の中の湯のふるえが、火箸をつたって、まっすぐにのぼってくる。</p>
+<p>ベートーヴェンは、動かなかった。むくんだ顔の上で、ぼさぼさの眉だけが、ときおり、かすかに上がったり下がったりした。宗久は、火箸の端を指でささえたまま、息をひそめて、その顔を見守っていた。</p>
+<figure class="illust-img"><img width="1280" height="720" src="assets/art/vol-7-07.jpg" alt="火箸をくわえ、鉄瓶の音を聞くベートーヴェン" loading="lazy" decoding="async"><figcaption aria-hidden="true">火箸をくわえ、鉄瓶の音を聞くベートーヴェン</figcaption></figure>
+<p>ばくは、客の座で、両の前足をひざにそろえていた。芥川は、鉛筆を持っていたが、何も書かなかった。書くことが、何もなかった。</p>
+<p>どのくらい、そうしていたろうか。</p>
+<p>ベートーヴェンが、目をとじたまま、ゆっくりと火箸を口からはなした。</p>
+<p class="dialogue">「聞こえる」</p>
+<p>低い声だった。</p>
+<p class="dialogue">「低いところで、ずっと鳴っている。その上で、細かいものが、ざわざわと揺れている。……松の林だ」</p>
+<p>宗久は、ひとつ、深くうなずいた。そして、だれにも聞こえないような声で、つぶやいた。</p>
+<p class="dialogue">「ようござった」</p>
+<p class="scene">四</p>
+<p>夜は、もうずいぶん更けていた。</p>
+<p>ベートーヴェンは、手の甲で口をぬぐうと、囲炉裏の火を見つめたまま、話しはじめた。</p>
+<p class="dialogue">「大きな交響曲を書いた。九つ目だ。終わりに、合唱をつけた。ウィーンで、初めて演奏した夜のことだ」<sup><a class="note-ref" id="ref-v7c3n5" href="#v7c3n5" aria-label="注釈 五　第九の初演">五</a></sup></p>
+<p>芥川が、顔を上げた。</p>
+<p class="dialogue">「わたしは、舞台に立っていた。楽譜をめくって、拍子をとって、最後まで振っていた。……振っている、つもりだった。曲が終わっても、わたしは、まだ楽譜を見ていた。何も聞こえないのだから、終わったことも分からない」</p>
+<p>ベートーヴェンは、太い指で、ひざの上で、上着のすそをつかんだ。</p>
+<p class="dialogue">「すると、アルトを歌った若い娘が、わたしの袖を引いて、客席のほうへ向けてくれた。帽子が、揺れていた。ハンカチが、揺れていた。みんな、立ちあがっていた。拍手が、目に見えた」<sup><a class="note-ref" id="ref-v7c3n6" href="#v7c3n6" aria-label="注釈 六　目に見えた拍手">六</a></sup></p>
+<p>ベートーヴェンは、少しだけ笑った。</p>
+<p class="dialogue">「だが、わたしは、あの拍手を、一度も聞いたことがない」</p>
+<p>芥川は、帳面を膝に引きよせた。</p>
+<p>鉛筆の先が、紙の上で、一度だけ迷った。それから、芥川は、ゆっくりと、ていねいな字で書いた。いつもの速い字ではなかった。</p>
+<p class="dialogue">「その拍手は、まだ終わっていません。百年たっても、海の向こうの僕の国でも、あなたの曲は鳴っています」<sup><a class="note-ref" id="ref-v7c3n7" href="#v7c3n7" aria-label="注釈 七　日本で鳴っていた曲">七</a></sup></p>
+<p>芥川は、帳面をベートーヴェンのひざにのせた。</p>
+<p>ベートーヴェンは、それを読んだ。もう一度読んだ。</p>
+<p class="dialogue">「……海の、向こう」</p>
+<p>それきり、言葉にならなかった。ベートーヴェンは、大きな両手で、顔をおおった。広い肩が、ゆっくりと、何度もゆれた。</p>
+<p>宗久は、黙って立ち上がった。</p>
+<p>戸棚から、粉の茶の小さな壺と、穂先のすり切れた古い<ruby>茶筅<rp>（</rp><rt>ちゃせん</rt><rp>）</rp></ruby>と、大ぶりの碗をひとつ出す。それから、棚の前で、ほんの少しだけためらって、さっきの茶杓を、もう一度とった。</p>
+<p class="dialogue">「宗易。借りるぞ」</p>
+<p>宗久は、鉄瓶の湯の声をたしかめてから、湯を汲んだ。茶杓でひとすくい、粉の茶を碗に落とし、湯をそそぎ、茶筅を振る。迷いのない、短い手つきだった。点ておえると、茶杓をぬぐって棚にもどし、碗を、ベートーヴェンの前へ、すっと置いた。</p>
+<p>ベートーヴェンは、顔から手をはなした。目のまわりが、赤かった。碗を両手で持ちあげ、ひと口飲んで、顔をしかめた。</p>
+<p class="dialogue">「苦い」</p>
+<p>そして、もうひと口、飲んだ。</p>
+<p class="dialogue">「……だが、うまい」</p>
+<p>ベートーヴェンは、碗を置くと、ぐいと背すじをのばした。目に、子どものような光がもどっていた。</p>
+<p class="dialogue">「ロンドンの協会が、病のわたしに、金を送ってよこしたのだ。礼をせねばならん。……ならば帰ったら、ロンドンの人々に、新しい交響曲を書く。もう、頭の中では鳴っているのだ」<sup><a class="note-ref" id="ref-v7c3n8" href="#v7c3n8" aria-label="注釈 八　ロンドンへの交響曲">八</a></sup></p>
+<p>ばくは、客の座で、自分の碗を両手で包んでいた。口もとへ運びかけていた、その碗が、鼻の下で、止まった。</p>
+<p>止まったまま、動かなかった。</p>
+<p>芥川は、返事を書こうとして、鉛筆を紙に当てたところだった。目のはしで、それを見た。ばくの手を見た。それから、ばくの顔を見た。</p>
+<p>鉛筆は、紙の上で、それ以上は進まなかった。</p>
+<p>宗久は、目を半分とじて、鉄瓶の音を聞いていた。ベートーヴェンは、帳面の、芥川の書いた一行を、まだ見つめていた。だれも、ばくの手のことに気づいてはいなかった。</p>
+<p>芥川は、そっと目をそらした。囲炉裏の上の鉄瓶のほうへ。湯気が、ゆっくりとのぼっていく。帳面は、何も書き足されないまま、芥川の膝の上にあった。</p>
+<p>ベートーヴェンは、もう一度、両手で顔をおおった。今度は、その手の向こうで、笑っているのが分かった。</p>
+<figure class="illust-img"><img width="1280" height="720" src="assets/art/vol-7-08.jpg" alt="碗を口もとで止めたばくと、その手元を見る芥川龍之介" loading="lazy" decoding="async"><figcaption aria-hidden="true">碗を口もとで止めたばくと、その手元を見る芥川龍之介</figcaption></figure>
+<p>窓の障子が、いつのまにか、ほんのわずかに青みはじめていた。</p>
+<a class="chapter-continuation" href="#chapter-4">
+  <span>次の話へ</span><strong>鼻の先</strong>
+</a>
+</div>
+</div>
+<details class="chapter-notes" open>
+<summary><span class="notes-title">第三話の注釈</span><span class="note-count">（8件）</span></summary>
+<div class="reading-strip notes-strip" role="region" aria-label="章末の注釈" tabindex="0">
+<dl class="vertical-flow">
+<div><dt id="v7c3n1"><span class="note-name">一　<ruby>紹鷗<rp>（</rp><rt>じょうおう</rt><rp>）</rp></ruby>の<ruby>茶壺<rp>（</rp><rt>ちゃつぼ</rt><rp>）</rp></ruby>と茄子</span><a class="back-ref" href="#ref-v7c3n1" aria-label="注釈 一　紹鷗の茶壺と茄子 の本文へ">本文へ</a></dt>
+<dd><span class="tag hist">史料</span>『信長公記』によると、永禄十一年（一五六八）、信長が京に入ったとき、<ruby>宗久<rp>（</rp><rt>そうきゅう</rt><rp>）</rp></ruby>は、名物の茶壺「松島」と、紹鷗の持っていた<ruby>茶入<rp>（</rp><rt>ちゃいれ</rt><rp>）</rp></ruby>「紹鷗茄子」を信長に献じました。これをきっかけに、宗久は信長に重く用いられるようになります。</dd></div>
+<div><dt id="v7c3n2"><span class="note-name">二　<ruby>宗易<rp>（</rp><rt>そうえき</rt><rp>）</rp></ruby>のその後</span><a class="back-ref" href="#ref-v7c3n2" aria-label="注釈 二　宗易のその後 の本文へ">本文へ</a></dt>
+<dd><span class="tag hist">史料</span><ruby>千利休<rp>（</rp><rt>せんのりきゅう</rt><rp>）</rp></ruby>は、天正十九年（一五九一）旧暦二月二十八日、秀吉の怒りにふれて自刃しました。数えで七十歳でした。怒りのわけについては、いくつもの説があり、はっきりしていません。</dd></div>
+<div><dt id="v7c3n3"><span class="note-name">三　湯の声の名</span><a class="back-ref" href="#ref-v7c3n3" aria-label="注釈 三　湯の声の名 の本文へ">本文へ</a></dt>
+<dd><span class="tag hist">時代考証</span>湯の煮える泡を「蟹眼」「魚眼」にたとえ、煮え音を松風になぞらえる言い方は、中国の<ruby>宋<rp>（</rp><rt>そう</rt><rp>）</rp></ruby>の時代から見られます。<ruby>宗久<rp>（</rp><rt>そうきゅう</rt><rp>）</rp></ruby>が口にした詩句は、<ruby>蘇軾<rp>（</rp><rt>そしょく</rt><rp>）</rp></ruby>の「試院煎茶」の一節です。日本の茶の湯では、釜の煮え音を「松風」と呼び、のちの茶書には「蚯音」「蟹眼」「魚目」「松風」などと段階を分けて呼ぶ言い方も見えます。宗久の時代に、この呼び分けがどこまで使われていたかは、はっきりしません。</dd></div>
+<div><dt id="v7c3n4"><span class="note-name">四　棒をくわえて聞く</span><a class="back-ref" href="#ref-v7c3n4" aria-label="注釈 四　棒をくわえて聞く の本文へ">本文へ</a></dt>
+<dd><span class="tag lore">伝承</span>耳が遠くなってからのベートーヴェンは、細い木の棒の片端を歯でくわえ、もう片端をピアノに当てて、響きを骨で感じとっていた、と伝えられています。</dd></div>
+<div><dt id="v7c3n5"><span class="note-name">五　第九の初演</span><a class="back-ref" href="#ref-v7c3n5" aria-label="注釈 五　第九の初演 の本文へ">本文へ</a></dt>
+<dd><span class="tag hist">史料</span>合唱つきの交響曲第九番は、一八二四年五月七日（西暦）、ウィーンのケルントナー門劇場で初めて演奏されました。ベートーヴェンは舞台に立って拍子を示しましたが、実際に楽団をまとめていたのは、別の楽長でした。</dd></div>
+<div><dt id="v7c3n6"><span class="note-name">六　目に見えた拍手</span><a class="back-ref" href="#ref-v7c3n6" aria-label="注釈 六　目に見えた拍手 の本文へ">本文へ</a></dt>
+<dd><span class="tag lore">伝承</span>演奏が終わっても拍手に気づかないベートーヴェンを、アルトの歌い手カロリーネ・ウンガーが客席のほうへ向かせた、という話が伝わっています。客席の人々は、聞こえない作曲家のために、帽子やハンカチを振ったといいます。</dd></div>
+<div><dt id="v7c3n7"><span class="note-name">七　日本で鳴っていた曲</span><a class="back-ref" href="#ref-v7c3n7" aria-label="注釈 七　日本で鳴っていた曲 の本文へ">本文へ</a></dt>
+<dd><span class="tag hist">時代考証</span>大正七年（一九一八）には、徳島の板東俘虜収容所で、ドイツ兵の捕虜たちが第九を全曲演奏しました。大正十三年（一九二四）には東京音楽学校の演奏会でも第九がとりあげられています。芥川の生きた大正から昭和のはじめには、演奏会のほか、レコードでもベートーヴェンの曲が聴かれていました。</dd></div>
+<div><dt id="v7c3n8"><span class="note-name">八　ロンドンへの交響曲</span><a class="back-ref" href="#ref-v7c3n8" aria-label="注釈 八　ロンドンへの交響曲 の本文へ">本文へ</a></dt>
+<dd><span class="tag hist">史料</span>ロンドンのフィルハーモニック協会は、病の床にあったベートーヴェンに百ポンドを贈りました。ベートーヴェンは一八二七年三月（西暦）の手紙で、協会のために新しい交響曲を書くつもりであり、そのスケッチはすでに机の中にある、と伝えています。この交響曲は完成せず、いくつかのスケッチだけが残されました。</dd></div>
+</dl>
+</div>
+</details>
+</section>
+<section class="chapter" aria-labelledby="heading-4">
+<h2 id="heading-4"><span class="part">終章</span>　<span class="chapter-title">鼻の先</span></h2>
+<p class="strip-help">右から左へ。横スクロールか ← → キーで読み進めます。</p>
+<div class="reading-strip prose-strip" id="chapter-4" role="region" aria-labelledby="heading-4" tabindex="0">
+<div class="prose vertical-flow">
+<p class="prose-title" aria-hidden="true">終章　鼻の先</p>
+<p class="scene">一</p>
+<p>夜明けが、近づいていた。</p>
+<p>窓の障子が、青から白へ、少しずつ色を変えていく。<ruby>囲炉裏<rp>（</rp><rt>いろり</rt><rp>）</rp></ruby>の火は低くなり、茶屋の中はまだうす暗かった。</p>
+<p>その暗がりの中で、ひとつだけ、光っているものがあった。</p>
+<p>ばくの鼻の先だった。客の座から、いちばん前へ突き出しているその先っぽだけが、窓の白みをうけて、ぽつんと、明るく浮かんでいる。</p>
+<p>芥川は、それを見た。</p>
+<p>しばらく、見ていた。それから、こらえきれなくなったように、肩をふるわせ、とうとう、声を出して笑いだした。長い指で目のはしをぬぐいながら、芥川は、なかなか笑いやまなかった。</p>
+<p>ばくは、鼻を寄り目で見ようとして、首をかしげた。</p>
+<p class="dialogue">「ぼくの鼻、そんなにおかしいかい」</p>
+<p class="dialogue">「いや」</p>
+<p>芥川は、息をととのえて、首を振った。</p>
+<p class="dialogue">「いい鼻だ。内供に見せてやりたい」</p>
+<p>ベートーヴェンが、帳面を芥川の前へ突き出した。何を笑っている、書け、という顔である。芥川が、ばくの鼻を指さしながら何か書きつけると、ベートーヴェンは、それを読み、ばくの鼻の先を見て、天井がゆれるほどの声で笑った。<ruby>宗久<rp>（</rp><rt>そうきゅう</rt><rp>）</rp></ruby>は、もう耳をふさがなかった。扇で口もとを隠して、肩をゆらしていた。</p>
+<p class="scene">二</p>
+<p>宗久は<ruby>鉄瓶<rp>（</rp><rt>てつびん</rt><rp>）</rp></ruby>の前で居ずまいを正すと、使っていた碗をきれいにぬぐい、ばくの前へ、両手で差し出した。</p>
+<p class="dialogue">「亭主の座は、やはり、主殿のものでござる」</p>
+<p>そう言って、宗久は、膝をすべらせて、客の座へもどった。</p>
+<p>ばくは、碗を受けとると、少しのあいだ、それを見つめていた。それから、そろそろと、もとの座へもどった。</p>
+<p>鉄瓶が鳴っている。ばくは、耳をすませた。手桶から<ruby>柄杓<rp>（</rp><rt>ひしゃく</rt><rp>）</rp></ruby>で水をすくい、宗久がしたように、ほんの少しだけ、差した。鳴る声が、すうっと低くなる。ひと息おいて、<ruby>急須<rp>（</rp><rt>きゅうす</rt><rp>）</rp></ruby>へ湯をそそいだ。</p>
+<p>三つの碗に、茶が分けられた。</p>
+<p>宗久は碗を手の上で一度だけ回し、ひと口ふくんだ。</p>
+<p class="dialogue">「ちょうどよい」</p>
+<p>ばくの鼻が、ゆっくりと、上を向いた。そのまま、なかなか下りてこなかった。</p>
+<p class="scene">三</p>
+<p>ベートーヴェンが、上着の隠しをさぐった。</p>
+<p>出てきたのは、帳面ではなく、短くなった鉛筆だった。何度も小刀で削られて、木の軸は指の長さほどしか残っていない。ベートーヴェンは、それを、ばくの前足に押しつけた。</p>
+<p class="dialogue">「書けなくても、持っていなさい」</p>
+<p class="dialogue">「でも、これがないと、帳面に書いてもらえないよぉ」</p>
+<p class="dialogue">「家には、鉛筆くらい、いくらでもある」<sup><a class="note-ref" id="ref-v7c4n1" href="#v7c4n1" aria-label="注釈 一　木の軸の鉛筆">一</a></sup></p>
+<p>ベートーヴェンは、大きな声で言って、ぷいと横を向いた。ばくの、あのかしいだ字のことを言っているのだと、芥川には分かった。</p>
+<p>ばくは、鉛筆を両の前足で持って、壁ぎわの棚の前に立った。</p>
+<p>赤い落ち葉。たたんだ手ぬぐい。伏せた紙の切れ端。竹の<ruby>茶杓<rp>（</rp><rt>ちゃしゃく</rt><rp>）</rp></ruby>。小さな赤いチョークのかけら。にじんだ札。ばくは、その端に、鉛筆を、そっと置いた。</p>
+<p>宗久が、客の座から、それを見ていた。茶杓から、鉛筆まで、ゆっくりと目を動かし、目を細めた。</p>
+<p class="dialogue">「削った竹に、削った木。……よい並びでござる」</p>
+<p class="scene">四</p>
+<p>窓が、すっかり白くなった。</p>
+<p>宗久が、まず立ちあがった。十徳の裾をととのえ、棚の茶杓に、もう一度だけ目をやって、ばくに頭を下げた。</p>
+<p class="dialogue">「よい席でござった。客の座も、たまには、ようござろう」</p>
+<p class="dialogue">「うん。待つの、むずかしかったよぉ」</p>
+<p>宗久は、からからと笑って、のれんの向こうへ出ていった。背すじは、はじめに見たときと同じように、まっすぐだった。</p>
+<p>ベートーヴェンは帳面を隠しにしまうと、のっそりと立ちあがった。のれんの前で、一度だけ振りかえり、鉄瓶のほうを見た。湯気が、まっすぐにのぼっていた。</p>
+<p>ベートーヴェンは、ばくに向かって、片手を上げた。何も言わなかった。それから、大きな背中をかがめて、のれんをくぐっていった。</p>
+<p>芥川が、最後だった。</p>
+<p>芥川は、のれんに手をかけたところで、ふと、懐へ手をやりかけ、苦笑して、その手を下ろした。</p>
+<p class="dialogue">「今夜は、聞いてばかりでした。……いい話を、たくさん聞きました」</p>
+<p class="dialogue">「芥川さんの話も、ぼく、たくさん聞いたよぉ」</p>
+<p>芥川は、大きな目で、もう一度だけ、ばくの鼻の先を見た。そして、口もとをゆるめると、長い体を折るようにして、のれんの向こうへ消えた。</p>
+<p>だれもいなくなった茶屋で、ばくは碗を三つ洗って、盆に伏せた。</p>
+<p>棚の上では、短い鉛筆が、竹の茶杓や札と並んで、朝の光をうけていた。</p>
+<figure class="illust-img"><img width="1280" height="720" src="assets/art/vol-7-09.jpg" alt="白い光の窓の前、品々の並ぶ茶屋の棚" loading="lazy" decoding="async"><figcaption aria-hidden="true">白い光の窓の前、品々の並ぶ茶屋の棚</figcaption></figure>
+<p>ばくは、鉄瓶の前に座った。</p>
+<p>炭をひとつ足して、目をとじ、耳をすませる。</p>
+<p>はじめは、かすかな声。それから、底のほうで、小さな泡が立つ気配。やがて、鉄瓶の中で、遠い林を、風がわたっていく音がした。</p>
+<p class="dialogue">「松風、だねぇ」</p>
+<p>ばくは、目をあけた。鼻をひとつ持ち上げて、のれんのほうを見やる。</p>
+<p class="dialogue">「次は、どなたかねぇ」</p>
+<p class="scene">（第七巻　了）</p>
+<a class="chapter-continuation" href="yumeutsutsu_vol8.html#chapter-1">
+  <span>次の巻へ</span><strong>八の巻　種明かしの夜</strong>
+</a>
+</div>
+</div>
+<details class="chapter-notes" open>
+<summary><span class="notes-title">終章の注釈</span><span class="note-count">（1件）</span></summary>
+<div class="reading-strip notes-strip" role="region" aria-label="章末の注釈" tabindex="0">
+<dl class="vertical-flow">
+<div><dt id="v7c4n1"><span class="note-name">一　木の軸の鉛筆</span><a class="back-ref" href="#ref-v7c4n1" aria-label="注釈 一　木の軸の鉛筆 の本文へ">本文へ</a></dt>
+<dd><span class="tag hist">時代考証</span><ruby>黒鉛<rp>（</rp><rt>こくえん</rt><rp>）</rp></ruby>の芯を木の軸にはさんだ鉛筆は、十七世紀ごろからドイツのニュルンベルクなどで作られていました。一七九五年には、黒鉛に粘土をまぜて焼く芯の作り方がフランスで考えだされ、ベートーヴェンの時代には、鉛筆は、ありふれた書き道具になっていました。</dd></div>
+</dl>
+</div>
+</details>
+</section>
+    </article>
+  </div>
+</main>
+<footer class="volume-end"><div class="volume-end-inner"><a class="next-volume" href="yumeutsutsu_vol8.html"><small>次の巻</small><strong>八の巻　種明かしの夜</strong></a><a class="library-link" href="index.html#library"><span class="library-icon" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span>巻の一覧</span></a></div></footer>
+<dialog class="note-dialog" aria-labelledby="note-title"><div class="note-dialog-inner">
+  <div class="note-tools"><p class="note-context"></p><button type="button" class="close-note" autofocus>本文に戻る</button></div>
+  <div class="reading-strip note-strip" role="region" aria-labelledby="note-title" tabindex="0">
+    <div class="note-copy vertical-flow"><h2 id="note-title"></h2><div class="note-content"></div></div>
+  </div>
+</div></dialog>
+</body>
+</html>
